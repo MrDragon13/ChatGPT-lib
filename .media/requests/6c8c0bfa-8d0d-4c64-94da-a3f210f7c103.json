@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "operation_id": "6c8c0bfa-8d0d-4c64-94da-a3f210f7c103",
+  "operation": "set_semantic_fingerprint",
+  "work_ref": {
+    "id": "the-world-s-fastest-indian-2005"
+  },
+  "traits": [
+    {
+      "term": "genre.adventure",
+      "source": "external_source",
+      "confidence": "exact"
+    },
+    {
+      "term": "genre.drama",
+      "source": "external_source",
+      "confidence": "exact"
+    },
+    {
+      "term": "story.problem_solving",
+      "source": "llm_inferred",
+      "confidence": "high"
+    },
+    {
+      "term": "characters.charisma",
+      "source": "llm_inferred",
+      "confidence": "high"
+    },
+    {
+      "term": "characters.depth",
+      "source": "llm_inferred",
+      "confidence": "high"
+    },
+    {
+      "term": "tone.light",
+      "source": "llm_inferred",
+      "confidence": "medium"
+    },
+    {
+      "term": "atmosphere.immersive",
+      "source": "llm_inferred",
+      "confidence": "high"
+    },
+    {
+      "term": "pacing.moderate",
+      "source": "llm_inferred",
+      "confidence": "medium"
+    }
+  ]
+}
