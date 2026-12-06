@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "operation_id": "3c5768db-e6e3-4818-9cca-dd12071eaadd",
+  "operation": "set_semantic_fingerprint",
+  "work_ref": {
+    "id": "free-guy-2021"
+  },
+  "traits": [
+    {
+      "term": "genre.adventure",
+      "source": "external_source",
+      "confidence": "exact"
+    },
+    {
+      "term": "genre.comedy",
+      "source": "external_source",
+      "confidence": "exact"
+    },
+    {
+      "term": "genre.science_fiction",
+      "source": "external_source",
+      "confidence": "exact"
+    },
+    {
+      "term": "tone.light",
+      "source": "llm_inferred",
+      "confidence": "high"
+    },
+    {
+      "term": "action.strong",
+      "source": "llm_inferred",
+      "confidence": "high"
+    },
+    {
+      "term": "visuals.strong",
+      "source": "llm_inferred",
+      "confidence": "high"
+    },
+    {
+      "term": "worldbuilding.strong",
+      "source": "llm_inferred",
+      "confidence": "medium"
+    },
+    {
+      "term": "humor.witty",
+      "source": "llm_inferred",
+      "confidence": "medium"
+    }
+  ]
+}
