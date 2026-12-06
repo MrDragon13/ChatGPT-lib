@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import re
 from datetime import datetime, timezone
 from typing import Any, Callable, Mapping
 from urllib.parse import urlencode
@@ -39,6 +40,31 @@ def _default_request_json(url: str, headers: Mapping[str, str]) -> Mapping[str, 
     if not isinstance(payload, dict):
         raise ValueError("TMDB response must be an object")
     return payload
+
+
+def _image_path(value: Any) -> bool:
+    return isinstance(value, str) and re.fullmatch(r"/[A-Za-z0-9_-]+\.(?:jpg|jpeg|png|webp)", value, re.IGNORECASE) is not None
+
+
+def _select_trailer(videos: list[Mapping[str, Any]], original_language: str | None) -> dict[str, Any] | None:
+    candidates = [
+        item for item in videos
+        if item.get("site") == "YouTube" and item.get("type") == "Trailer"
+        and isinstance(item.get("key"), str)
+        and re.fullmatch(r"[A-Za-z0-9_-]{11}", item["key"])
+    ]
+    if not candidates:
+        return None
+
+    def rank(item: Mapping[str, Any]) -> tuple[int, bool, str]:
+        language = item.get("iso_639_1")
+        priority = 0 if language == "ru" else 1 if language == "en" else 2 if language and language == original_language else 3
+        return priority, item.get("official") is not True, item["key"]
+
+    selected = min(candidates, key=rank)
+    language = selected.get("iso_639_1")
+    return {"provider": "youtube", "key": selected["key"],
+            "language": language if isinstance(language, str) and re.fullmatch(r"[a-z]{2}", language) else None}
 
 
 class TMDBProvider:
@@ -106,7 +132,7 @@ class TMDBProvider:
         return candidates
 
     def fetch_work(self, media_type: str, provider_id: int) -> CanonicalMetadata:
-        payload = self._get(f"/{media_type}/{provider_id}", {"language": "ru-RU", "append_to_response": "external_ids,credits,release_dates,content_ratings"})
+        payload = self._get(f"/{media_type}/{provider_id}", {"language": "ru-RU", "append_to_response": "external_ids,credits,release_dates,content_ratings,images,videos", "include_image_language": "null", "include_video_language": "ru,en,null"})
         localized = payload.get("title") if media_type == "movie" else payload.get("name")
         original = payload.get("original_title") if media_type == "movie" else payload.get("original_name")
         date_value = payload.get("release_date") if media_type == "movie" else payload.get("first_air_date")
@@ -153,6 +179,21 @@ class TMDBProvider:
             external["assets"]["poster"] = {"provider": "tmdb", "path": payload["poster_path"]}
         if payload.get("backdrop_path"):
             external["assets"]["backdrop"] = {"provider": "tmdb", "path": payload["backdrop_path"]}
+        gallery = []
+        seen = {payload.get("backdrop_path")}
+        for image in (payload.get("images") or {}).get("backdrops") or []:
+            path = image.get("file_path")
+            if image.get("iso_639_1") is not None or not _image_path(path) or path in seen:
+                continue
+            seen.add(path)
+            gallery.append({"provider": "tmdb", "path": path})
+            if len(gallery) == 8:
+                break
+        if gallery:
+            external["assets"]["gallery"] = gallery
+        trailer = _select_trailer((payload.get("videos") or {}).get("results") or [], payload.get("original_language"))
+        if trailer:
+            external["assets"]["trailer"] = trailer
         if not external["assets"]:
             external.pop("assets")
         return CanonicalMetadata(identity=identity, external=external, unmapped_genre_ids=unmapped_genre_ids)
@@ -162,6 +203,8 @@ class TMDBProvider:
         result: dict[str, Any] = {"name": str(person.get("name") or "")}
         if character:
             result["character"] = person.get("character") or None
+        if _image_path(person.get("profile_path")):
+            result["profile_path"] = person["profile_path"]
         if isinstance(person.get("id"), int):
             result["external_ids"] = {"tmdb": person["id"]}
         return result
