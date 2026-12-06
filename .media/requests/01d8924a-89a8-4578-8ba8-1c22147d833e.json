@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "operation_id": "01d8924a-89a8-4578-8ba8-1c22147d833e",
+  "operation": "set_semantic_fingerprint",
+  "work_ref": {
+    "id": "moneyball-2011"
+  },
+  "traits": [
+    {
+      "term": "genre.drama",
+      "source": "external_source",
+      "confidence": "exact"
+    },
+    {
+      "term": "story.problem_solving",
+      "source": "llm_inferred",
+      "confidence": "high"
+    },
+    {
+      "term": "characters.depth",
+      "source": "llm_inferred",
+      "confidence": "high"
+    },
+    {
+      "term": "dialogue.strong",
+      "source": "llm_inferred",
+      "confidence": "high"
+    },
+    {
+      "term": "story.intrigue",
+      "source": "llm_inferred",
+      "confidence": "medium"
+    },
+    {
+      "term": "pacing.moderate",
+      "source": "llm_inferred",
+      "confidence": "high"
+    },
+    {
+      "term": "tone.serious",
+      "source": "llm_inferred",
+      "confidence": "high"
+    }
+  ]
+}
