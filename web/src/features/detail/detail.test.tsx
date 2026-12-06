@@ -1,4 +1,4 @@
-import { render, screen } from "@testing-library/react";
+import { fireEvent, render, screen } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 
 import type { WebManifest, WebWork } from "../../data/types";
@@ -195,7 +195,7 @@ it("renders real portraits, gallery and a language-labelled trailer without load
 
 it("shows the related film's own poster, preserving the selected target and note", () => {
   const item = work({ similarities: { primary: [
-    { other: { kind: "canonical", id: "the-martian-2015", title_ru: "Марсианин", title_original: "The Martian", year: 2015 }, terms: ["genre.science_fiction"], note: "Похожая история." },
+    { other: { kind: "canonical", id: "the-martian-2015", title_ru: "Марсианин", title_original: "The Martian", year: 2015 }, terms: ["genre.science_fiction"], note: "Похожая история.", updated_at: "2026-12-07", provenance: { source: "explicit" } },
   ] } });
   const related = work({ id: "the-martian-2015", metadata: { external: { assets: { poster: { provider: "tmdb", path: "/martian.jpg" } } } } });
   const data = manifest(item);
@@ -206,12 +206,15 @@ it("shows the related film's own poster, preserving the selected target and note
   expect(container.querySelector(".detail-similarities__list img")).toHaveAttribute("src", "https://image.tmdb.org/t/p/w185/martian.jpg");
   expect(screen.getByRole("link", { name: /Марсианин/ })).toHaveAttribute("href", "#/work/the-martian-2015?target=primary");
   expect(screen.getByText("Похожая история.")).toBeInTheDocument();
+  fireEvent.error(container.querySelector(".detail-similarities__list img")!);
+  expect(container.querySelector(".detail-similarities__list img")).toBeNull();
+  expect(screen.getByRole("link", { name: /Марсианин/ })).toBeInTheDocument();
 });
 
 it("keeps a readable related-film entry when artwork is missing or external", () => {
   const item = work({ similarities: { primary: [
-    { other: { kind: "canonical", id: "no-art", title_ru: "Без постера", title_original: "No art", year: 2015 }, terms: [], note: null },
-    { other: { kind: "external", provider: "tmdb", id: 123, title: "Внешний фильм", year: 2020 }, terms: [], note: null },
+    { other: { kind: "canonical", id: "no-art", title_ru: "Без постера", title_original: "No art", year: 2015 }, terms: [], note: null, updated_at: "2026-12-07", provenance: { source: "explicit" } },
+    { other: { kind: "external", provider: "tmdb", id: 123, title: "Внешний фильм", year: 2020 }, terms: [], note: null, updated_at: "2026-12-07", provenance: { source: "explicit" } },
   ] } });
   const view = buildWorkDetailView(manifest(item), item.id, "primary")!;
   expect(view.similarities.map((entry) => entry.posterUrl)).toEqual([null, null]);
