@@ -1,0 +1,146 @@
+schema_version: 4
+id: the-franchise-2024
+entity_type: work
+identity:
+  format: series
+  title_original: The Franchise
+  title_ru: Франшиза
+  year: 2024
+  release_date: '2024-10-06'
+  external_ids:
+    tmdb:
+      media_type: tv
+      id: 216619
+    imdb: tt21614420
+metadata:
+  external:
+    genres:
+    - genre.comedy
+    runtime_min: null
+    original_language: en
+    countries:
+    - GB
+    - US
+    production_status: cancelled
+    synopsis_short: 'Съемочная группа, отчаянно пытающаяся возродить угасающую франшизу,
+      сталкивается с нескончаемыми проблемами на всех этапах производства. Плохие
+      сценарии, разногласия между продюсерами, режиссером и актерами, бюджетные ограничения
+      и технологические сбои угрожают сорвать съёмки. Чтобы всё усложнить, некоторые
+      участники команды теряют интерес, на фоне чего начинаются внутренние конфликты,
+      саботаж и полное творческое выгорание. Каждый день съемок — это новая катастрофа:
+      от смены режиссеров и массовых пересъемок до технических сбоев, вызывающих панику
+      и раздражение. Атмосфера накаляется, но, несмотря на все трудности, им приходится
+      работать сообща, чтобы довести дело до конца, понимая, что это может стать последним
+      шансом спасти как франшизу, так и их собственные карьеры.'
+    directors: []
+    writers: []
+    main_cast:
+    - name: Химеш Патель
+      character: Daniel Kumar
+      external_ids:
+        tmdb: 1227717
+    - name: Ая Кэш
+      character: Anita Yarnell
+      external_ids:
+        tmdb: 133451
+    - name: Джессика Хайнс
+      character: Steph Mundun
+      external_ids:
+        tmdb: 47730
+    - name: Билли Магнуссен
+      character: Adam Randolph
+      external_ids:
+        tmdb: 141034
+    - name: Лолли Адефоп
+      character: Dagmara 'Dag' Nwaeze
+      external_ids:
+        tmdb: 1627501
+    - name: Даррен Гольдштейн
+      character: Pat Shannon
+      external_ids:
+        tmdb: 164242
+    - name: Айзек Пауэлл
+      character: Bryson Hird
+      external_ids:
+        tmdb: 2564137
+    - name: Ричард Э. Грант
+      character: Peter Fairchild
+      external_ids:
+        tmdb: 20766
+    - name: Даниэль Брюль
+      character: Eric Bouchard
+      external_ids:
+        tmdb: 3872
+    assets:
+      poster:
+        provider: tmdb
+        path: /qFotBiLQLRvq4aHK0a3YW9TEXPR.jpg
+      backdrop:
+        provider: tmdb
+        path: /5bkxQ4fXDMhfF8CAToNxmz0gC7O.jpg
+    external_metrics:
+      tmdb:
+        score: 6.33
+        votes: 88
+        observed_at: '2026-12-06'
+    provenance:
+      provider: tmdb
+      provider_id: 216619
+      fetched_at: '2026-12-06T20:04:00.976436Z'
+  semantic:
+    traits:
+    - term: genre.comedy
+      source: external_source
+      confidence: exact
+    - term: humor.absurd
+      source: llm_inferred
+      confidence: high
+    - term: humor.witty
+      source: llm_inferred
+      confidence: medium
+    - term: structure.ensemble
+      source: llm_inferred
+      confidence: high
+    - term: tone.light
+      source: llm_inferred
+      confidence: medium
+    input_digest: sha256:e7497e68b5548aa42b56806d6554a18da63bd68ab2a3629572aa73fda575dd90
+    vocabulary_digest: sha256:3a84ed82cd767ea408ae0bd3a08e264bcc82fbc4f7e7c12d4c05b4a26b50c493
+    algorithm_version: media-semantic-v1
+provenance:
+  created_at: '2026-12-06'
+  updated_at: '2026-12-06'
+viewer_signals:
+  primary:
+    viewing: &id001
+      status: watched
+    rating: &id002
+      score: 7
+      source: explicit
+      confidence: exact
+    reaction: &id003
+      value: liked
+      source: explicit
+      confidence: high
+    feedback: &id004
+      summary: 'Посмотрел на прошлой неделе весь первый сезон «Франшизы», фактически
+        за два дня. В целом было интересно: предполагаю, что примерно такой сюр действительно
+        творится на съёмках в реальной киноиндустрии. При этом сериал звёзд с неба
+        не хватает. Если выйдет второй сезон, буду смотреть, хотя сомневаюсь, что
+        его выпустят. 7/10.'
+      signals:
+      - term: entertainment.engaging
+        sentiment: positive
+        strength: 2
+        source: explicit
+        confidence: high
+    history:
+    - at: '2026-12-06T20:04:01.187113Z'
+      previous: {}
+      current:
+        viewing: *id001
+        rating: *id002
+        reaction: *id003
+        feedback: *id004
+      event_id: 4df1616c-3a2f-4b8c-9121-c8114ef375b0
+      material_evidence: true

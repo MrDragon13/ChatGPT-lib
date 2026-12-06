@@ -279,9 +279,9 @@ affinities:
       confidence: high
       weight: 2.7
   entertainment.engaging:
-    score: 0.714286
+    score: 0.727273
     confidence: high
-    evidence_count: 18
+    evidence_count: 19
     evidence:
     - entity_id: backrooms-2026
       source_target: primary
@@ -396,6 +396,14 @@ affinities:
       confidence: high
       weight: 2.7
     - entity_id: source-code-2011
+      source_target: primary
+      source_kind: feedback
+      sentiment: positive
+      strength: 2
+      source: explicit
+      confidence: high
+      weight: 1.8
+    - entity_id: the-franchise-2024
       source_target: primary
       source_kind: feedback
       sentiment: positive
@@ -557,7 +565,7 @@ affinities:
   genre.comedy:
     score: 1.0
     confidence: medium
-    evidence_count: 6
+    evidence_count: 7
     evidence:
     - entity_id: chef-2014
       source_target: primary
@@ -603,6 +611,15 @@ affinities:
       trait_source: external_source
       trait_confidence: exact
       weight: 0.1875
+    - entity_id: the-franchise-2024
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 7.0
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: external_source
+      trait_confidence: exact
+      weight: 0.125
     - entity_id: the-sheep-detectives-2026
       source_target: primary
       source_kind: rating_trait
@@ -914,10 +931,19 @@ affinities:
       trait_confidence: exact
       weight: 0.111562
   humor.absurd:
-    score: -1.0
+    score: -0.882353
     confidence: low
-    evidence_count: 1
+    evidence_count: 2
     evidence:
+    - entity_id: the-franchise-2024
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 7.0
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.1125
     - entity_id: the-grand-budapest-hotel-2014
       source_target: primary
       source_kind: feedback
@@ -929,7 +955,7 @@ affinities:
   humor.witty:
     score: 1.0
     confidence: high
-    evidence_count: 5
+    evidence_count: 6
     evidence:
     - entity_id: free-guy-2021
       source_target: primary
@@ -957,6 +983,15 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: high
       weight: 0.28125
+    - entity_id: the-franchise-2024
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 7.0
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: medium
+      weight: 0.0875
     - entity_id: the-martian-2015
       source_target: primary
       source_kind: feedback
@@ -1466,9 +1501,18 @@ affinities:
   structure.ensemble:
     score: 1.0
     confidence: low
-    evidence_count: 2
+    evidence_count: 3
     evidence:
     - entity_id: inside-man-2006
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 7.0
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.1125
+    - entity_id: the-franchise-2024
       source_target: primary
       source_kind: rating_trait
       rating_score: 7.0
@@ -1562,7 +1606,7 @@ affinities:
   tone.light:
     score: 1.0
     confidence: high
-    evidence_count: 9
+    evidence_count: 10
     evidence:
     - entity_id: chef-2014
       source_target: primary
@@ -1617,6 +1661,15 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: medium
       weight: 0.35
+    - entity_id: the-franchise-2024
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 7.0
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: medium
+      weight: 0.0875
     - entity_id: the-martian-2015
       source_target: primary
       source_kind: rating_trait
@@ -1952,12 +2005,12 @@ rules:
   confidence: exact
 constraints: []
 summary:
-  ratings_count: 21
-  reactions_count: 17
+  ratings_count: 22
+  reactions_count: 18
   relations_count: 0
-  viewing_count: 21
+  viewing_count: 22
 evidence:
-  entity_count: 24
+  entity_count: 25
 inferred_preferences:
 - id: rich-science-fiction
   statement: Особенно ценит продуманные научно-фантастические миры, убедительные технологические
@@ -2175,7 +2228,7 @@ inferred_preferences:
 reanalysis:
   target: primary
   threshold: 5
-  outstanding_count: 3
+  outstanding_count: 4
   due: false
   checkpoint_valid: true
-  current_evidence_digest: sha256:0d816df013c05b632b2f64e701b4bc8c4e0ddae30234e569a49339e73601dcc7
+  current_evidence_digest: sha256:4fc56a0ea53f96f283351ff5b99e18f4475db589e0f625b5a1f533b730973553
