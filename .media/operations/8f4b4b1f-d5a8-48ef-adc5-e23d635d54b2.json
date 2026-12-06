@@ -1,0 +1,19 @@
+{
+  "applied_at": "2026-12-06T23:04:27.291364+00:00",
+  "changed_entities": [
+    "project-hail-mary-2026"
+  ],
+  "changed_files": [
+    "media/data/works/project-hail-mary-2026.yaml",
+    ".media/operations/8f4b4b1f-d5a8-48ef-adc5-e23d635d54b2.json"
+  ],
+  "details": {
+    "expected_work_digest": "sha256:b60395a0ad5225c96218f2141935e1b1c7b3436705f6891adec3e1e3f1fdfd80",
+    "unmapped_genre_ids": [],
+    "work_digest": "sha256:9f37d8e007fb39e63f7db2935870f48f8701b9349d3d934685cddea1b2f5c78a",
+    "work_id": "project-hail-mary-2026"
+  },
+  "operation": "refresh_work_metadata",
+  "operation_id": "8f4b4b1f-d5a8-48ef-adc5-e23d635d54b2",
+  "status": "applied"
+}

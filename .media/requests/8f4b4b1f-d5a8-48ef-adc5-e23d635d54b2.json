@@ -1,9 +1,0 @@
-{
-  "schema_version": 1,
-  "operation_id": "8f4b4b1f-d5a8-48ef-adc5-e23d635d54b2",
-  "operation": "refresh_work_metadata",
-  "work_ref": {
-    "id": "project-hail-mary-2026"
-  },
-  "expected_work_digest": "sha256:b60395a0ad5225c96218f2141935e1b1c7b3436705f6891adec3e1e3f1fdfd80"
-}
