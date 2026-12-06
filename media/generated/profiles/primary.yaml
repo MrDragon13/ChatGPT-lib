@@ -1620,7 +1620,7 @@ summary:
   relations_count: 0
   viewing_count: 18
 evidence:
-  entity_count: 23
+  entity_count: 24
 inferred_preferences:
 - id: rich-science-fiction
   statement: Особенно ценит продуманные научно-фантастические миры, убедительные технологические
