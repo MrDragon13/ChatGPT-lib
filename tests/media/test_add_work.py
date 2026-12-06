@@ -32,3 +32,63 @@ def test_multiple_plausible_results_are_ambiguous(tmp_path):
 def test_provider_failure_blocks_only_new_provider_dependent_add(tmp_path):
     root=copy_fixture_repo(tmp_path)
     with pytest.raises(ProviderUnavailableError): execute_command(root,add("Brand New",2030),provider=FakeProvider(fail=True))
+
+
+def test_today_pool_adds_neutral_candidate_without_taste_evidence_and_excludes_watched(tmp_path):
+    from media.domain.digests import compute_viewer_digest
+    from media.service.reanalysis_status import snapshot_evidence
+    from media.service.web_export import build_web_manifest
+
+    root = copy_fixture_repo(tmp_path)
+    media_root = root / "media"
+
+    class NewProvider(FakeProvider):
+        def fetch_work(self, media_type, provider_id):
+            return CanonicalMetadata(
+                identity={
+                    "format": "movie",
+                    "title_original": "Today Candidate",
+                    "title_ru": "Кандидат на сегодня",
+                    "year": 2025,
+                    "external_ids": {"tmdb": {"media_type": "movie", "id": 777}},
+                },
+                external={
+                    "runtime_min": 101,
+                    "provenance": {"provider": "tmdb", "provider_id": 777, "fetched_at": "2026-10-01T00:00:00Z"},
+                },
+            )
+
+    before = snapshot_evidence(media_root, "primary")
+    command = parse_command({
+        "schema_version": 1,
+        "operation_id": UUID1,
+        "operation": "add_work",
+        "work_ref": {"tmdb_media_type": "movie", "tmdb_id": 777},
+    })
+    result = execute_command(root, command, provider=NewProvider())
+    assert result.status == "applied"
+
+    work_id = "today-candidate-2025"
+    work = load_yaml(media_root / "data/works" / f"{work_id}.yaml")
+    assert not work.get("viewer_signals")
+    assert not work.get("target_states")
+    assert snapshot_evidence(media_root, "primary") == before
+    manifest = build_web_manifest(media_root)
+    candidates = manifest["recommendations"]["primary"]["candidates"]
+    candidate = next(item for item in candidates if item["id"] == work_id)
+    assert candidate["evidence"]["viewing"]["primary"] is None
+    assert candidate["ranking_basis"] == "none"
+
+    feedback = parse_command({
+        "schema_version": 1,
+        "operation_id": UUID2,
+        "idempotency_key": "123e4567-e89b-42d3-a456-426614174103",
+        "operation": "record_media_entry",
+        "work_ref": {"id": work_id},
+        "create_if_missing": False,
+        "target_updates": [{"target": "primary", "viewing": {"status": "watched"}}],
+        "preconditions": {"expected_viewer_digests": {"primary": compute_viewer_digest(work, "primary")}},
+    })
+    assert execute_command(root, feedback).status == "applied"
+    after = build_web_manifest(media_root)
+    assert work_id not in {item["id"] for item in after["recommendations"]["primary"]["candidates"]}
