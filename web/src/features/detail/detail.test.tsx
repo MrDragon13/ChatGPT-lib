@@ -191,3 +191,32 @@ it("renders real portraits, gallery and a language-labelled trailer without load
   expect(screen.getByRole("link", { name: "Трейлер на YouTube (русский)" })).toHaveAttribute("href", "https://www.youtube.com/watch?v=russian0001");
   expect(container.querySelector("iframe")).toBeNull();
 });
+
+
+it("shows the related film's own poster, preserving the selected target and note", () => {
+  const item = work({ similarities: { primary: [
+    { other: { kind: "canonical", id: "the-martian-2015", title_ru: "Марсианин", title_original: "The Martian", year: 2015 }, terms: ["genre.science_fiction"], note: "Похожая история." },
+  ] } });
+  const related = work({ id: "the-martian-2015", metadata: { external: { assets: { poster: { provider: "tmdb", path: "/martian.jpg" } } } } });
+  const data = manifest(item);
+  data.works.push(related);
+  const view = buildWorkDetailView(data, item.id, "primary")!;
+  expect(view.similarities[0].posterUrl).toBe("https://image.tmdb.org/t/p/w185/martian.jpg");
+  const { container } = render(<WorkDetailView view={view} activeTarget="primary" />);
+  expect(container.querySelector(".detail-similarities__list img")).toHaveAttribute("src", "https://image.tmdb.org/t/p/w185/martian.jpg");
+  expect(screen.getByRole("link", { name: /Марсианин/ })).toHaveAttribute("href", "#/work/the-martian-2015?target=primary");
+  expect(screen.getByText("Похожая история.")).toBeInTheDocument();
+});
+
+it("keeps a readable related-film entry when artwork is missing or external", () => {
+  const item = work({ similarities: { primary: [
+    { other: { kind: "canonical", id: "no-art", title_ru: "Без постера", title_original: "No art", year: 2015 }, terms: [], note: null },
+    { other: { kind: "external", provider: "tmdb", id: 123, title: "Внешний фильм", year: 2020 }, terms: [], note: null },
+  ] } });
+  const view = buildWorkDetailView(manifest(item), item.id, "primary")!;
+  expect(view.similarities.map((entry) => entry.posterUrl)).toEqual([null, null]);
+  const { container } = render(<WorkDetailView view={view} activeTarget="primary" />);
+  expect(container.querySelector(".detail-similarities__list img")).toBeNull();
+  expect(screen.getByText("Внешний фильм")).toBeInTheDocument();
+  expect(screen.getByRole("link", { name: /Без постера/ })).toBeInTheDocument();
+});
