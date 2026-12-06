@@ -1,0 +1,17 @@
+{
+  "applied_at": "2026-12-06T19:46:55.478104+00:00",
+  "changed_entities": [
+    "ford-v-ferrari-2019"
+  ],
+  "changed_files": [
+    "media/data/works/ford-v-ferrari-2019.yaml",
+    "media/generated/index.jsonl",
+    "media/generated/profiles/couple.yaml",
+    "media/generated/profiles/partner.yaml",
+    "media/generated/profiles/primary.yaml",
+    ".media/operations/8e3947b0-1868-48ef-b4df-a17259041915.json"
+  ],
+  "operation": "add_work",
+  "operation_id": "8e3947b0-1868-48ef-b4df-a17259041915",
+  "status": "applied"
+}
