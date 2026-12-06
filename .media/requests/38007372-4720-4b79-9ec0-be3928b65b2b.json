@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "operation_id": "38007372-4720-4b79-9ec0-be3928b65b2b",
+  "operation": "set_semantic_fingerprint",
+  "work_ref": {
+    "id": "minority-report-2002"
+  },
+  "traits": [
+    {
+      "term": "genre.action",
+      "source": "external_source",
+      "confidence": "exact"
+    },
+    {
+      "term": "genre.science_fiction",
+      "source": "external_source",
+      "confidence": "exact"
+    },
+    {
+      "term": "genre.thriller",
+      "source": "external_source",
+      "confidence": "exact"
+    },
+    {
+      "term": "story.intrigue",
+      "source": "llm_inferred",
+      "confidence": "high"
+    },
+    {
+      "term": "story.problem_solving",
+      "source": "llm_inferred",
+      "confidence": "high"
+    },
+    {
+      "term": "story.twists",
+      "source": "llm_inferred",
+      "confidence": "high"
+    },
+    {
+      "term": "worldbuilding.strong",
+      "source": "llm_inferred",
+      "confidence": "high"
+    },
+    {
+      "term": "action.strong",
+      "source": "llm_inferred",
+      "confidence": "high"
+    },
+    {
+      "term": "visuals.strong",
+      "source": "llm_inferred",
+      "confidence": "high"
+    },
+    {
+      "term": "structure.mystery",
+      "source": "llm_inferred",
+      "confidence": "high"
+    },
+    {
+      "term": "tone.serious",
+      "source": "llm_inferred",
+      "confidence": "high"
+    }
+  ]
+}
