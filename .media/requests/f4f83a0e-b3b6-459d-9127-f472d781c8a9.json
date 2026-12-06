@@ -1,0 +1,328 @@
+{
+  "schema_version": 1,
+  "operation_id": "f4f83a0e-b3b6-459d-9127-f472d781c8a9",
+  "operation": "set_inferred_preferences",
+  "target": "primary",
+  "hypotheses": [
+    {
+      "id": "rich-science-fiction",
+      "statement": "Особенно ценит продуманные научно-фантастические миры, убедительные технологические идеи и внутреннюю логику. Одного интересного допущения недостаточно, если реализация поверхностна.",
+      "affinity": 0.91,
+      "confidence": "high",
+      "terms": [
+        "genre.science_fiction",
+        "worldbuilding.strong"
+      ],
+      "evidence": [
+        {
+          "entity_id": "interstellar-2014",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "ready-player-one-2018",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "source-code-2011",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "backrooms-2026",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        }
+      ]
+    },
+    {
+      "id": "cinematic-action-choreography",
+      "statement": "Высоко ценит стильный, тщательно поставленный экшен: хореографию, ракурсы, визуальную цельность и темп. «Эквилибриум» служит личным ориентиром.",
+      "affinity": 0.95,
+      "confidence": "high",
+      "terms": [
+        "action.strong",
+        "visuals.strong"
+      ],
+      "evidence": [
+        {
+          "entity_id": "equilibrium-2002",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "edge-of-tomorrow-2014",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        }
+      ]
+    },
+    {
+      "id": "witty-problem-solving",
+      "statement": "Любит изобретательных героев, которые последовательно решают сложные задачи, и остроумный юмор, естественно встроенный в историю.",
+      "affinity": 0.9,
+      "confidence": "high",
+      "terms": [
+        "humor.witty",
+        "story.problem_solving"
+      ],
+      "evidence": [
+        {
+          "entity_id": "the-martian-2015",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "project-hail-mary-2026",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        }
+      ]
+    },
+    {
+      "id": "time-loop-narratives",
+      "statement": "Временные петли и расследования с играми со временем привлекают, но не гарантируют высокий балл: глубина и развитие истории остаются важны.",
+      "affinity": 0.75,
+      "confidence": "high",
+      "terms": [
+        "narrative.time_loop",
+        "story.intrigue"
+      ],
+      "evidence": [
+        {
+          "entity_id": "edge-of-tomorrow-2014",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "deja-vu-2006",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "source-code-2011",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        }
+      ]
+    },
+    {
+      "id": "logic-and-payoff",
+      "statement": "Ценит последовательную внутреннюю логику и заслуженную развязку. Снижает оценку за неправдоподобные допущения и загадочность, которая не приводит к содержательным ответам.",
+      "affinity": 0.86,
+      "confidence": "high",
+      "terms": [
+        "story.logic",
+        "story.payoff"
+      ],
+      "evidence": [
+        {
+          "entity_id": "backrooms-2026",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "inside-man-2006",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "deja-vu-2006",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        }
+      ]
+    },
+    {
+      "id": "engaging-viewing",
+      "statement": "Увлекательность и удовольствие от просмотра важнее ажиотажа или одного технического мастерства; негативный эмоциональный опыт может перечеркнуть достоинства постановки.",
+      "affinity": 0.78,
+      "confidence": "high",
+      "terms": [
+        "entertainment.engaging"
+      ],
+      "evidence": [
+        {
+          "entity_id": "obsession-2026",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "backrooms-2026",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "the-sheep-detectives-2026",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "green-book-2018",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        }
+      ]
+    },
+    {
+      "id": "meaningful-relationships",
+      "statement": "Тёплые истории привлекают, когда отношения героев убедительно развиваются и вызывают эмоциональный интерес. Сам по себе добрый тон не компенсирует слабое личное вовлечение.",
+      "affinity": 0.77,
+      "confidence": "high",
+      "terms": [
+        "characters.depth",
+        "emotion.impact",
+        "entertainment.engaging"
+      ],
+      "evidence": [
+        {
+          "entity_id": "green-book-2018",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "intouchables-2011",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "chef-2014",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        }
+      ]
+    },
+    {
+      "id": "pacing-dragging-negative",
+      "statement": "Затянутость снижает оценку даже интересного фильма, особенно при большой длительности. Медленный темп допустим, когда оправдан содержанием.",
+      "affinity": -0.77,
+      "confidence": "high",
+      "terms": [
+        "reaction.pacing_dragging"
+      ],
+      "evidence": [
+        {
+          "entity_id": "project-hail-mary-2026",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "the-odyssey-2026",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "backrooms-2026",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        }
+      ]
+    },
+    {
+      "id": "absurd-humor-context-dependent",
+      "statement": "Абсурдный юмор может не совпадать с личным вкусом даже при признании достоинств постановки; пока это гипотеза по одному фильму, а не запрет.",
+      "affinity": -0.55,
+      "confidence": "low",
+      "terms": [
+        "humor.absurd"
+      ],
+      "evidence": [
+        {
+          "entity_id": "the-grand-budapest-hotel-2014",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        }
+      ]
+    },
+    {
+      "id": "gamer-references-future-tech",
+      "statement": "Особенно радуют узнаваемые игровые и поп-культурные отсылки в историях о виртуальных мирах и будущих технологиях.",
+      "affinity": 0.73,
+      "confidence": "medium",
+      "terms": [
+        "worldbuilding.strong",
+        "genre.science_fiction"
+      ],
+      "evidence": [
+        {
+          "entity_id": "ready-player-one-2018",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        }
+      ]
+    },
+    {
+      "id": "coherent-fantastic-tone",
+      "statement": "Реализм и сказочность не обязаны исключать друг друга, но зрителю важна цельность выбранного мира: компромисс, при котором обе стороны выглядят неубедительно, снижает впечатление.",
+      "affinity": 0.72,
+      "confidence": "medium",
+      "terms": [
+        "worldbuilding.strong",
+        "story.logic"
+      ],
+      "evidence": [
+        {
+          "entity_id": "the-odyssey-2026",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "interstellar-2014",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "source-code-2011",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        }
+      ]
+    },
+    {
+      "id": "immersive-visual-atmosphere",
+      "statement": "Выразительная визуальная часть и атмосфера усиливают впечатление, но работают лучше в сочетании с интересной историей.",
+      "affinity": 0.8,
+      "confidence": "high",
+      "terms": [
+        "visuals.strong",
+        "atmosphere.immersive"
+      ],
+      "evidence": [
+        {
+          "entity_id": "interstellar-2014",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "equilibrium-2002",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "project-hail-mary-2026",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "green-book-2018",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "the-grand-budapest-hotel-2014",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        }
+      ]
+    }
+  ],
+  "analysis": {
+    "evidence_checkpoint": {
+      "material_event_count": 19,
+      "material_event_prefix_digest": "sha256:631a4e5997aa4186322c8047c12abc33778d116d75542794ef9e10e32c70f3c1"
+    },
+    "evidence_digest": "sha256:514938b4a3eeef1a107772491ad7e7cd98b5a6359827a99b3b7e2b2df44d996f",
+    "algorithm_version": "media-taste-v1"
+  }
+}
