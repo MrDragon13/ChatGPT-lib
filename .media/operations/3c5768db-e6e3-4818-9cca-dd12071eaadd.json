@@ -1,0 +1,17 @@
+{
+  "applied_at": "2026-12-06T19:50:29.612431+00:00",
+  "changed_entities": [
+    "free-guy-2021"
+  ],
+  "changed_files": [
+    "media/data/works/free-guy-2021.yaml",
+    "media/generated/index.jsonl",
+    ".media/operations/3c5768db-e6e3-4818-9cca-dd12071eaadd.json"
+  ],
+  "details": {
+    "work_id": "free-guy-2021"
+  },
+  "operation": "set_semantic_fingerprint",
+  "operation_id": "3c5768db-e6e3-4818-9cca-dd12071eaadd",
+  "status": "applied"
+}
