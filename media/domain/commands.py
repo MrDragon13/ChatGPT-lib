@@ -17,6 +17,7 @@ class RecordMediaEntryCommand:
     creation_context: CreationContext | None
     semantic_snapshot: SemanticSnapshot | None
     preconditions: MediaEntryPreconditions
+    season_number: int | None = None
 
 
 @dataclass(frozen=True)
@@ -25,6 +26,8 @@ class EditViewingFeedbackCommand:
     operation_id: str
     work_ref: WorkRef
     target_edits: tuple[TargetEdit, ...]
+    season_number: int | None = None
+    preconditions: MediaEntryPreconditions | None = None
 
 
 @dataclass(frozen=True)
@@ -82,6 +85,7 @@ class SetSemanticFingerprintCommand:
     operation_id: str
     work_ref: WorkRef
     traits: tuple[Mapping[str, Any], ...]
+    season_number: int | None = None
 
 
 @dataclass(frozen=True)
@@ -122,6 +126,7 @@ class MediaEntryContextRequest:
     schema_version: int
     work_ref: WorkRef
     target: str
+    season_number: int | None = None
 
 
 @dataclass(frozen=True)

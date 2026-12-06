@@ -7,6 +7,7 @@ from typing import Any
 from media.domain.commands import MediaEntryContextRequest
 from media.domain.digests import compute_viewer_digest
 from media.domain.errors import NotFoundError
+from media.domain.seasons import find_season
 from media.domain.freshness import evaluate_metadata_freshness
 from media.repository.yaml_repo import YamlRepository
 from media.service.resolve import resolve_target_kind, resolve_work
@@ -89,15 +90,22 @@ def build_media_entry_context(
 
     document = dict(record.data)
     metadata = effective_metadata(document)
+    scope = document
+    season_info = {}
+    if request.season_number is not None:
+        season = find_season(document, request.season_number)
+        scope = season or {}
+        season_info = {"season_number": request.season_number, "season_exists": season is not None}
     interest = (((document.get("target_states") or {}).get(request.target) or {}).get("interest"))
     return {
         "schema_version": 1,
         "exists": True,
         "target": request.target,
         "identity": _identity_view(document),
+        **season_info,
         "viewer": {
-            "state": _target_state(document, target_kind, request.target),
-            "digest": compute_viewer_digest(document, request.target),
+            "state": _target_state(scope, target_kind, request.target),
+            "digest": compute_viewer_digest(scope, request.target),
         },
         "metadata_freshness": dict(evaluate_metadata_freshness(document)),
         "facts": {
@@ -105,6 +113,7 @@ def build_media_entry_context(
             for key in ("runtime_min", "genres", "original_language")
             if key in metadata
         },
-        "semantic": _semantic_view(document),
+        "semantic": _semantic_view(scope),
+        **({"seasons": [{"number": item["number"], "viewer": _target_state(item, target_kind, request.target), "digest": compute_viewer_digest(item, request.target)} for item in document.get("seasons") or []]} if document.get("seasons") else {}),
         "interest": copy.deepcopy(interest) if interest is not None else None,
     }

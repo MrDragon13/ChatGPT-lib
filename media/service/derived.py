@@ -50,12 +50,13 @@ def _semantic_rating_targets(repo: YamlRepository, plan: MutationPlan) -> set[st
         if record is None:
             continue
         document = record.data
-        for target, signal in (document.get("viewer_signals") or {}).items():
-            if _has_numeric_rating(signal):
-                result.update(_profile_targets_for(repo, target))
-        for target, signal in (document.get("group_signals") or {}).items():
-            if _has_numeric_rating(signal):
-                result.add(target)
+        for scope in [document, *(document.get("seasons") or [])]:
+            for target, signal in (scope.get("viewer_signals") or {}).items():
+                if _has_numeric_rating(signal):
+                    result.update(_profile_targets_for(repo, target))
+            for target, signal in (scope.get("group_signals") or {}).items():
+                if _has_numeric_rating(signal):
+                    result.add(target)
     return result
 
 

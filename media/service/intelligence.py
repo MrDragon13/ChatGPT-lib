@@ -7,6 +7,7 @@ from typing import Any
 from media.domain.changeset import MutationPlan
 from media.domain.commands import SetSemanticFingerprintCommand
 from media.domain.errors import CommandValidationError
+from media.domain.seasons import find_season, replace_season
 from media.repository.yaml_repo import YamlRepository
 from media.service.resolve import resolve_work
 from media.tools.common import load_yaml
@@ -60,12 +61,20 @@ def plan_set_semantic_fingerprint(
         traits.append(copy.deepcopy(dict(item)))
 
     doc = copy.deepcopy(dict(record.data))
-    metadata = doc.setdefault("metadata", {})
+    scope = doc
+    if command.season_number is not None:
+        scope = find_season(doc, command.season_number)
+        if scope is None:
+            raise CommandValidationError("season not found; record it first")
+    metadata = scope.setdefault("metadata", {})
     semantic = metadata.setdefault("semantic", {})
     changed = semantic.get("traits") != traits
     if changed:
         semantic["traits"] = traits
-        doc.setdefault("provenance", {})["updated_at"] = _date(now)
+        if command.season_number is not None:
+            doc = replace_season(doc, scope, _date(now))
+        else:
+            doc.setdefault("provenance", {})["updated_at"] = _date(now)
 
     path = str(record.path.relative_to(repo.media_root.parent)).replace("\\", "/")
     return MutationPlan(
