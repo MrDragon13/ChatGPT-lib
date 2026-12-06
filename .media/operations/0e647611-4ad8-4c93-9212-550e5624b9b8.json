@@ -1,0 +1,17 @@
+{
+  "applied_at": "2026-12-06T19:48:42.097398+00:00",
+  "changed_entities": [
+    "minority-report-2002"
+  ],
+  "changed_files": [
+    "media/data/works/minority-report-2002.yaml",
+    "media/generated/index.jsonl",
+    "media/generated/profiles/couple.yaml",
+    "media/generated/profiles/partner.yaml",
+    "media/generated/profiles/primary.yaml",
+    ".media/operations/0e647611-4ad8-4c93-9212-550e5624b9b8.json"
+  ],
+  "operation": "add_work",
+  "operation_id": "0e647611-4ad8-4c93-9212-550e5624b9b8",
+  "status": "applied"
+}
