@@ -5,7 +5,7 @@ affinities:
   action.strong:
     score: 1.0
     confidence: high
-    evidence_count: 6
+    evidence_count: 8
     evidence:
     - entity_id: edge-of-tomorrow-2014
       source_target: primary
@@ -32,6 +32,23 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: high
       weight: 0.3375
+    - entity_id: ford-v-ferrari-2019
+      source_target: primary
+      source_kind: feedback
+      sentiment: positive
+      strength: 2
+      source: explicit
+      confidence: high
+      weight: 1.8
+    - entity_id: ford-v-ferrari-2019
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.5
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.28125
     - entity_id: free-guy-2021
       source_target: primary
       source_kind: rating_trait
@@ -59,9 +76,9 @@ affinities:
       confidence: high
       weight: 0.9
   atmosphere.immersive:
-    score: 0.971164
+    score: 0.972441
     confidence: high
-    evidence_count: 5
+    evidence_count: 6
     evidence:
     - entity_id: backrooms-2026
       source_target: primary
@@ -72,6 +89,15 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: medium
       weight: 0.0875
+    - entity_id: ford-v-ferrari-2019
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.5
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.28125
     - entity_id: green-book-2018
       source_target: primary
       source_kind: feedback
@@ -106,10 +132,24 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: medium
       weight: 0.13125
+  characters.charisma:
+    score: 1.0
+    confidence: low
+    evidence_count: 1
+    evidence:
+    - entity_id: ford-v-ferrari-2019
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.5
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.28125
   characters.depth:
     score: 1.0
     confidence: high
-    evidence_count: 7
+    evidence_count: 8
     evidence:
     - entity_id: chef-2014
       source_target: primary
@@ -137,6 +177,15 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: medium
       weight: 0.2625
+    - entity_id: ford-v-ferrari-2019
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.5
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.28125
     - entity_id: green-book-2018
       source_target: primary
       source_kind: feedback
@@ -230,9 +279,9 @@ affinities:
       confidence: high
       weight: 2.7
   entertainment.engaging:
-    score: 0.7
+    score: 0.714286
     confidence: high
-    evidence_count: 17
+    evidence_count: 18
     evidence:
     - entity_id: backrooms-2026
       source_target: primary
@@ -259,6 +308,14 @@ affinities:
       confidence: high
       weight: 2.7
     - entity_id: equilibrium-2002
+      source_target: primary
+      source_kind: feedback
+      sentiment: positive
+      strength: 2
+      source: explicit
+      confidence: high
+      weight: 1.8
+    - entity_id: ford-v-ferrari-2019
       source_target: primary
       source_kind: feedback
       sentiment: positive
@@ -372,8 +429,8 @@ affinities:
       weight: 1.8
   genre.action:
     score: 1.0
-    confidence: low
-    evidence_count: 6
+    confidence: medium
+    evidence_count: 7
     evidence:
     - entity_id: deja-vu-2006
       source_target: primary
@@ -402,6 +459,15 @@ affinities:
       trait_source: external_source
       trait_confidence: exact
       weight: 0.375
+    - entity_id: ford-v-ferrari-2019
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.5
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: external_source
+      trait_confidence: exact
+      weight: 0.3125
     - entity_id: minority-report-2002
       source_target: primary
       source_kind: rating_trait
@@ -562,8 +628,8 @@ affinities:
       weight: 0.125
   genre.drama:
     score: 1.0
-    confidence: low
-    evidence_count: 7
+    confidence: medium
+    evidence_count: 8
     evidence:
     - entity_id: chef-2014
       source_target: primary
@@ -574,6 +640,15 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: high
       weight: 0.05625
+    - entity_id: ford-v-ferrari-2019
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.5
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: external_source
+      trait_confidence: exact
+      weight: 0.3125
     - entity_id: green-book-2018
       source_target: primary
       source_kind: rating_trait
@@ -1257,7 +1332,7 @@ affinities:
   story.problem_solving:
     score: 1.0
     confidence: high
-    evidence_count: 10
+    evidence_count: 11
     evidence:
     - entity_id: deja-vu-2006
       source_target: primary
@@ -1277,6 +1352,15 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: high
       weight: 0.3375
+    - entity_id: ford-v-ferrari-2019
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.5
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.28125
     - entity_id: inside-man-2006
       source_target: primary
       source_kind: rating_trait
@@ -1562,7 +1646,7 @@ affinities:
   tone.serious:
     score: 1.0
     confidence: low
-    evidence_count: 6
+    evidence_count: 7
     evidence:
     - entity_id: deja-vu-2006
       source_target: primary
@@ -1573,6 +1657,15 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: high
       weight: 0.16875
+    - entity_id: ford-v-ferrari-2019
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.5
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.28125
     - entity_id: inside-man-2006
       source_target: primary
       source_kind: rating_trait
@@ -1619,9 +1712,9 @@ affinities:
       trait_confidence: high
       weight: 0.129094
   visuals.strong:
-    score: 0.635535
+    score: 0.674797
     confidence: high
-    evidence_count: 15
+    evidence_count: 17
     evidence:
     - entity_id: deja-vu-2006
       source_target: primary
@@ -1656,6 +1749,23 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: high
       weight: 0.3375
+    - entity_id: ford-v-ferrari-2019
+      source_target: primary
+      source_kind: feedback
+      sentiment: positive
+      strength: 3
+      source: explicit
+      confidence: high
+      weight: 2.7
+    - entity_id: ford-v-ferrari-2019
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.5
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.28125
     - entity_id: free-guy-2021
       source_target: primary
       source_kind: rating_trait
@@ -1842,10 +1952,10 @@ rules:
   confidence: exact
 constraints: []
 summary:
-  ratings_count: 20
-  reactions_count: 16
+  ratings_count: 21
+  reactions_count: 17
   relations_count: 0
-  viewing_count: 20
+  viewing_count: 21
 evidence:
   entity_count: 24
 inferred_preferences:
@@ -2065,7 +2175,7 @@ inferred_preferences:
 reanalysis:
   target: primary
   threshold: 5
-  outstanding_count: 2
+  outstanding_count: 3
   due: false
   checkpoint_valid: true
-  current_evidence_digest: sha256:f39d787307dcc943cd29ae3fe40f5644a35fd127f07cb8de96a5f9669ba35b28
+  current_evidence_digest: sha256:0d816df013c05b632b2f64e701b4bc8c4e0ddae30234e569a49339e73601dcc7

@@ -1,0 +1,22 @@
+{
+  "applied_at": "2026-12-06T20:01:43.746766+00:00",
+  "changed_entities": [
+    "ford-v-ferrari-2019"
+  ],
+  "changed_files": [
+    "media/data/works/ford-v-ferrari-2019.yaml",
+    "media/generated/index.jsonl",
+    "media/generated/profiles/couple.yaml",
+    "media/generated/profiles/primary.yaml",
+    ".media/operations/cafab284-7e13-47d9-9b77-2efc29641ef4.json"
+  ],
+  "details": {
+    "created": false,
+    "work_id": "ford-v-ferrari-2019"
+  },
+  "idempotency_key": "4d1e7060-c88c-42d7-a13a-5f30c8d6ca24",
+  "operation": "record_media_entry",
+  "operation_id": "cafab284-7e13-47d9-9b77-2efc29641ef4",
+  "request_digest": "sha256:97c474b702a643e97671b0745e8ff58a033b8a8b5b92da55c7bc0692cef655a7",
+  "status": "applied"
+}
