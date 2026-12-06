@@ -1,0 +1,17 @@
+{
+  "applied_at": "2026-12-06T20:15:26.575736+00:00",
+  "changed_entities": [
+    "the-world-s-fastest-indian-2005"
+  ],
+  "changed_files": [
+    "media/data/works/the-world-s-fastest-indian-2005.yaml",
+    "media/generated/index.jsonl",
+    ".media/operations/6c8c0bfa-8d0d-4c64-94da-a3f210f7c103.json"
+  ],
+  "details": {
+    "work_id": "the-world-s-fastest-indian-2005"
+  },
+  "operation": "set_semantic_fingerprint",
+  "operation_id": "6c8c0bfa-8d0d-4c64-94da-a3f210f7c103",
+  "status": "applied"
+}
