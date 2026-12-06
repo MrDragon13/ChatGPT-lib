@@ -1,0 +1,17 @@
+{
+  "applied_at": "2026-12-06T20:14:57.770588+00:00",
+  "changed_entities": [
+    "the-fall-guy-2024"
+  ],
+  "changed_files": [
+    "media/data/works/the-fall-guy-2024.yaml",
+    "media/generated/index.jsonl",
+    ".media/operations/6c8c0bfa-8d0d-4c64-94da-a3f210f7c102.json"
+  ],
+  "details": {
+    "work_id": "the-fall-guy-2024"
+  },
+  "operation": "set_semantic_fingerprint",
+  "operation_id": "6c8c0bfa-8d0d-4c64-94da-a3f210f7c102",
+  "status": "applied"
+}
