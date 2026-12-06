@@ -62,7 +62,7 @@ export function HistoryView({ items, target, reduceMotion }: HistoryViewProps) {
             <li key={item.id}>
               <motion.a
                 className="history-item"
-                href={workHref(item.id, target)}
+                href={workHref(item.workId ?? item.id, target)}
                 whileHover={reduceMotion ? undefined : cardMotion.hover}
                 whileTap={reduceMotion ? undefined : cardMotion.tap}
                 transition={reduceMotion ? { duration: 0 } : cardMotion.transition}

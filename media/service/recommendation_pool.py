@@ -25,10 +25,6 @@ def filter_eligible_candidate_rows(
     members = groups.get(target, [])
     result: list[dict[str, Any]] = []
     for row in rows:
-        runtime = row.get("runtime_min")
-        if runtime_max is not None and runtime is not None and runtime > runtime_max:
-            continue
-
         interest = (row.get("interest") or {}).get(target) or {}
         if not include_not_interested and interest.get("state") == "not_interested":
             continue
@@ -67,6 +63,9 @@ def filter_eligible_candidate_rows(
                        "year": season.get("release_year"), "traits": season.get("traits") or [],
                        "runtime_min": None, "viewer": season.get("viewer") or {},
                        "groups": season.get("groups") or {}}
+        runtime = row.get("runtime_min")
+        if runtime_max is not None and runtime is not None and runtime > runtime_max:
+            continue
         result.append(row)
 
     return result

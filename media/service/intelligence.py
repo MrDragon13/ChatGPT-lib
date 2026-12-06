@@ -77,11 +77,12 @@ def plan_set_semantic_fingerprint(
             doc.setdefault("provenance", {})["updated_at"] = _date(now)
 
     path = str(record.path.relative_to(repo.media_root.parent)).replace("\\", "/")
+    domains = ("work.semantics",) if command.season_number is None else ("work.metadata", *(f"viewer:{target}" for target in sorted(_rating_targets(scope))))
     return MutationPlan(
         command.operation_id,
         "set_semantic_fingerprint",
         (record.id,) if changed else (),
         {path: doc} if changed else {},
-        ("work.semantics",) if changed else (),
+        domains if changed else (),
         details={"work_id": record.id},
     )

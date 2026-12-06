@@ -86,6 +86,7 @@ def build_media_entry_context(
             "exists": False,
             "target": request.target,
             "requested_identity": _requested_identity(request),
+            **({"season_number": request.season_number, "season_exists": False} if request.season_number is not None else {}),
         }
 
     document = dict(record.data)
@@ -108,11 +109,11 @@ def build_media_entry_context(
             "digest": compute_viewer_digest(scope, request.target),
         },
         "metadata_freshness": dict(evaluate_metadata_freshness(document)),
-        "facts": {
-            key: copy.deepcopy(metadata[key])
-            for key in ("runtime_min", "genres", "original_language")
-            if key in metadata
-        },
+        "facts": (
+            {key: copy.deepcopy(scope[key]) for key in ("number", "title", "release_year", "episode_count") if key in scope}
+            if request.season_number is not None else
+            {key: copy.deepcopy(metadata[key]) for key in ("runtime_min", "genres", "original_language") if key in metadata}
+        ),
         "semantic": _semantic_view(scope),
         **({"seasons": [{"number": item["number"], "viewer": _target_state(item, target_kind, request.target), "digest": compute_viewer_digest(item, request.target)} for item in document.get("seasons") or []]} if document.get("seasons") else {}),
         "interest": copy.deepcopy(interest) if interest is not None else None,

@@ -198,6 +198,8 @@ def build_taste_context(media_root: Path, request: TasteContextRequest) -> dict[
         "limitations":[],
         "reanalysis":reanalysis,
     }
+    if any(not item["traits"] and any(isinstance(signal.get("rating"), (int, float)) for signal in [*item["viewer"].values(), item["group"] or {}]) for item in season_evidence):
+        result["limitations"].append("season_semantic_coverage_partial")
     if reanalysis["due"]:
         result["limitations"].append("taste_reanalysis_due")
     if int((profile.get("evidence") or {}).get("entity_count") or 0) == 0:

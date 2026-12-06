@@ -142,13 +142,14 @@ function candidateToView(
   const concerns = stringArray(evidence?.concerns);
   const candidateGenres = stringArray(candidate?.genres);
   const genres = candidateGenres.length ? candidateGenres : stringArray(external(work).genres);
-  const signal = targetSignal(manifest, work, target);
+  const season = typeof candidate?.season_number === "number" ? work.seasons?.find((item) => item.number === candidate.season_number) : undefined;
+  const signal = season ? record((manifest.targets.viewers.includes(target) ? season.viewer_signals : season.group_signals)?.[target]) : targetSignal(manifest, work, target);
 
   return {
     id: work.id,
     title: titleFor(work, candidate),
     titleOriginal: stringValue(work.identity.title_original),
-    year: numberValue(candidate?.year) ?? numberValue(work.identity.year),
+    year: typeof candidate?.season_number === "number" ? numberValue(candidate?.year) : numberValue(candidate?.year) ?? numberValue(work.identity.year),
     runtimeMin: typeof candidate?.season_number === "number" ? null : numberValue(candidate?.runtime_min) ?? numberValue(external(work).runtime_min),
     posterUrl: tmdbImageUrl(assetPath(work, "poster"), "w500"),
     backdropUrl: tmdbImageUrl(assetPath(work, "backdrop"), "w1280"),

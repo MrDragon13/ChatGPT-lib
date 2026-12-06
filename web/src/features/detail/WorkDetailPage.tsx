@@ -206,7 +206,7 @@ export function WorkDetailView({
           <div className="detail-section-heading">
             <p className="eyebrow">Просмотр по сезонам</p>
             <h2 id="detail-seasons-title">Сезоны</h2>
-            <p>Оценки сезонов не заменяют общую оценку сериала.</p>
+            <p>Оценки сезонов не заменяют общую оценку сериала. Из известных сезонов просмотрено: {view.seasons.filter((season) => season.signals[activeTarget]?.viewingStatus === "watched").length} из {view.seasons.length}.</p>
           </div>
           {view.seasons.map((season) => (
             <section key={season.number} aria-label={`Сезон ${season.number}`} style={{ marginBottom: "1.5rem" }}>

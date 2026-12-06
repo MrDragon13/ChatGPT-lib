@@ -91,3 +91,50 @@ def test_season_index_profile_and_web_projection(tmp_path):
     assert work["seasons"][0]["viewer_signals"]["primary"]["rating"]["score"] == 6.5
     assert not work["viewer_signals"]
     assert row["id"] not in {c["id"] for c in manifest["recommendations"]["primary"]["candidates"]}
+
+
+def test_season_edits_and_semantics_use_independent_scope(tmp_path):
+    root, path = series_repo(tmp_path)
+    assert execute_command(root, parse_command(command(4))).status == "applied"
+    work = load_yaml(path)
+    season = work["seasons"][0]
+    before = snapshot_evidence(root / "media", "primary")
+    edit = {
+        "schema_version": 1, "operation": "edit_viewing_feedback",
+        "operation_id": str(uuid4()), "work_ref": {"id": work["id"]}, "season_number": 4,
+        "target_edits": [{"target": "primary", "set": {"rating": {"score": 8, "source": "explicit", "confidence": "exact"}}}],
+        "preconditions": {"expected_viewer_digests": {"primary": compute_viewer_digest(season, "primary")}},
+    }
+    assert execute_command(root, parse_command(edit)).status == "applied"
+    after = snapshot_evidence(root / "media", "primary")
+    assert after.checkpoint.material_event_count == before.checkpoint.material_event_count + 1
+    edit["operation_id"] = str(uuid4())
+    with pytest.raises(CommandValidationError):
+        execute_command(root, parse_command(edit))
+    semantic = {
+        "schema_version": 1, "operation": "set_semantic_fingerprint",
+        "operation_id": str(uuid4()), "work_ref": {"id": work["id"]}, "season_number": 4,
+        "traits": [{"term": "story.intrigue", "source": "llm_inferred", "confidence": "high"}],
+    }
+    assert execute_command(root, parse_command(semantic)).status == "applied"
+    work = load_yaml(path)
+    assert not work.get("metadata")
+    assert not work.get("viewer_signals")
+    assert snapshot_evidence(root / "media", "primary") == after
+    profile = build_profile(root / "media", "primary")
+    assert any(e.get("entity_id") == "sample-series-2025#season-4" for e in profile["affinities"]["story.intrigue"]["evidence"])
+
+
+def test_season_continuation_is_explicit_and_never_uses_watched_season(tmp_path):
+    root, path = series_repo(tmp_path)
+    assert execute_command(root, parse_command(command(4))).status == "applied"
+    next_season = command(5)
+    next_season["target_updates"] = [{"target": "primary", "viewing": {"status": "unwatched"}}]
+    assert execute_command(root, parse_command(next_season)).status == "applied"
+    manifest = build_web_manifest(root / "media")
+    candidate = next(c for c in manifest["recommendations"]["primary"]["candidates"] if c["id"] == "sample-series-2025")
+    assert candidate["season_number"] == 5
+    assert candidate["title_ru"].endswith("сезон 5")
+    assert candidate["traits"] == []
+    assert candidate["evidence"]["viewing"]["primary"] == "unwatched"
+    assert not load_yaml(path).get("viewer_signals")

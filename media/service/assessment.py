@@ -4,6 +4,7 @@ from pathlib import Path
 from typing import Any
 
 from media.domain.commands import AssessCandidateRequest, TasteContextRequest
+from media.domain.seasons import evidence_entities
 from media.domain.errors import CommandValidationError, NotFoundError
 from media.domain.types import WorkRef
 from media.repository.yaml_repo import YamlRepository, WorkRecord
@@ -72,6 +73,10 @@ def _supporting_work_ids(taste_context: dict[str, Any], canonical_work_ids: set[
         work_id = item.get("id") if isinstance(item, dict) else None
         if work_id in canonical_work_ids:
             result.add(work_id)
+    for item in taste_context.get("season_evidence") or []:
+        work_id = item.get("id") if isinstance(item, dict) else None
+        if work_id in canonical_work_ids:
+            result.add(work_id)
     representative = taste_context.get("representative") or {}
     for bucket in ("high", "low"):
         for item in representative.get(bucket) or []:
@@ -123,7 +128,7 @@ def _assessment_coverage(
 ) -> tuple[dict[str, Any], list[str]]:
     viewers, groups = repo.configured_targets()
     members = list(groups.get(target, [])) if target in groups else []
-    works = {record.id: record.data for record in repo.iter_works()}
+    works = {document["id"]: document for document in evidence_entities(record.data for record in repo.iter_works())}
     canonical_work_ids = set(works)
 
     traits = _candidate_trait_terms(candidate)

@@ -3,6 +3,8 @@ import type { TargetId, WebManifest, WebWork } from "../../data/types";
 
 export type HistoryItemModel = {
   id: string;
+  workId?: string;
+  seasonNumber?: number;
   title: string;
   year: number | null;
   posterUrl: string | null;
@@ -105,13 +107,20 @@ export function buildHistoryItems(manifest: WebManifest, target: TargetId): Hist
   const viewerTarget = manifest.targets.viewers.includes(target);
   return manifest.works
     .flatMap((work) => {
-      const signal = targetSignal(manifest, work, target);
+      const scopes = [{ signal: targetSignal(manifest, work, target), seasonNumber: undefined as number | undefined, year: numberValue(work.identity.year) },
+        ...(work.seasons ?? []).map((season) => ({
+          signal: record((viewerTarget ? season.viewer_signals : season.group_signals)?.[target]),
+          seasonNumber: season.number,
+          year: numberValue(season.release_year),
+        }))];
+      return scopes.flatMap(({ signal, seasonNumber, year }) => {
       if (!eligible(signal, viewerTarget)) return [];
       const activity = activityFor(work, signal);
       const item: HistoryItemModel & { sortTime: number } = {
-        id: work.id,
-        title: titleFor(work),
-        year: numberValue(work.identity.year),
+        id: seasonNumber === undefined ? work.id : `${work.id}#season-${seasonNumber}`,
+        ...(seasonNumber === undefined ? {} : { workId: work.id, seasonNumber }),
+        title: seasonNumber === undefined ? titleFor(work) : `${titleFor(work)} — сезон ${seasonNumber}`,
+        year,
         posterUrl: tmdbImageUrl(assetPath(work), "w500"),
         rating: numberValue(record(signal.rating)?.score),
         reaction: reactionFor(signal),
@@ -121,6 +130,7 @@ export function buildHistoryItems(manifest: WebManifest, target: TargetId): Hist
         sortTime: activity.sortTime,
       };
       return [item];
+      });
     })
     .sort((left, right) => right.sortTime - left.sortTime || left.id.localeCompare(right.id))
     .map(({ sortTime: _sortTime, ...item }) => item);
