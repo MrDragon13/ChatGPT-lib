@@ -1,0 +1,17 @@
+{
+  "applied_at": "2026-12-06T19:51:35.225558+00:00",
+  "changed_entities": [
+    "hidden-figures-2016"
+  ],
+  "changed_files": [
+    "media/data/works/hidden-figures-2016.yaml",
+    "media/generated/index.jsonl",
+    ".media/operations/95e06895-37d1-434c-93e6-846d0e01f947.json"
+  ],
+  "details": {
+    "work_id": "hidden-figures-2016"
+  },
+  "operation": "set_semantic_fingerprint",
+  "operation_id": "95e06895-37d1-434c-93e6-846d0e01f947",
+  "status": "applied"
+}
