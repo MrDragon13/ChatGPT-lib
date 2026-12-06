@@ -74,3 +74,29 @@ viewer_signals:
         feedback: *id001
       event_id: eb1da7b4-9a9d-4c16-b92d-c31cd2dd6e89
       material_evidence: false
+seasons:
+- number: 4
+  viewer_signals:
+    primary:
+      viewing: &id002
+        status: watched
+      rating: &id003
+        score: 6.5
+        source: explicit
+        confidence: exact
+      feedback: &id004
+        summary: Четвёртый сезон «Любовь, смерть и роботы» просмотрен полностью. Оценка
+          именно четвёртого сезона — 6,5/10, не оценка сериала в целом. Из всех эпизодов
+          понравились только «Паучья роза», «Другая большая штука», «Голгофа», «Крик
+          тираннозавра», «Умная техника и глупые владельцы» и «Потому что он может
+          красться». В целом по впечатлению зрителя это, пожалуй, самый слабый сезон
+          антологии.
+      history:
+      - at: '2026-12-06T21:05:18.669082Z'
+        previous: {}
+        current:
+          viewing: *id002
+          rating: *id003
+          feedback: *id004
+        event_id: 1c22edb9-9d26-490e-8a01-d88074a720e4
+        material_evidence: true

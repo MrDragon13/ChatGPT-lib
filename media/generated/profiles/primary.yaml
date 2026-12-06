@@ -2005,10 +2005,10 @@ rules:
   confidence: exact
 constraints: []
 summary:
-  ratings_count: 22
+  ratings_count: 23
   reactions_count: 18
   relations_count: 0
-  viewing_count: 22
+  viewing_count: 23
 evidence:
   entity_count: 31
 inferred_preferences:
@@ -2228,7 +2228,7 @@ inferred_preferences:
 reanalysis:
   target: primary
   threshold: 5
-  outstanding_count: 4
-  due: false
+  outstanding_count: 5
+  due: true
   checkpoint_valid: true
-  current_evidence_digest: sha256:4fc56a0ea53f96f283351ff5b99e18f4475db589e0f625b5a1f533b730973553
+  current_evidence_digest: sha256:47cc43c26ec4ab2d3e16638ed025249f5127d5b0ef1b8b6028c352cc1332e0da
