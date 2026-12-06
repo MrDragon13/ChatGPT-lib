@@ -1,0 +1,23 @@
+{
+  "applied_at": "2026-12-06T20:08:17.713399+00:00",
+  "changed_entities": [
+    "love-death-robots-2019"
+  ],
+  "changed_files": [
+    "media/data/works/love-death-robots-2019.yaml",
+    "media/generated/index.jsonl",
+    "media/generated/profiles/couple.yaml",
+    "media/generated/profiles/partner.yaml",
+    "media/generated/profiles/primary.yaml",
+    ".media/operations/aeeb9653-7be6-4d3e-968c-4c5c9204e44b.json"
+  ],
+  "details": {
+    "created": true,
+    "work_id": "love-death-robots-2019"
+  },
+  "idempotency_key": "eb1da7b4-9a9d-4c16-b92d-c31cd2dd6e89",
+  "operation": "record_media_entry",
+  "operation_id": "aeeb9653-7be6-4d3e-968c-4c5c9204e44b",
+  "request_digest": "sha256:7acf37c3695a0b25f56dd933daab05e37fa6a24859a287623c7fb51cd6915c0d",
+  "status": "applied"
+}
