@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "operation_id": "db04dd16-c174-42fa-b072-10c8c0d26c28",
+  "operation": "add_work",
+  "work_ref": {
+    "tmdb_media_type": "movie",
+    "tmdb_id": 550988,
+    "title": "Free Guy",
+    "year": 2021
+  }
+}
