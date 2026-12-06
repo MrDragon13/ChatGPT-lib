@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "operation_id": "e4e74b50-8092-41d8-b60e-a5c950c61732",
+  "idempotency_key": "5f1abe25-5416-4d51-97f6-6dca5c3c5a02",
+  "operation": "record_media_entry",
+  "work_ref": {
+    "id": "minority-report-2002"
+  },
+  "create_if_missing": false,
+  "target_updates": [
+    {
+      "target": "primary",
+      "viewing": {
+        "status": "watched"
+      },
+      "rating": {
+        "score": 8.5,
+        "source": "explicit",
+        "confidence": "exact"
+      },
+      "reaction": {
+        "value": "liked",
+        "source": "explicit",
+        "confidence": "high"
+      },
+      "feedback": {
+        "summary": "Недавно пересматривал «Особое мнение». Хороший фильм, до сих пор не постарел ни визуально, ни концептуально. Особенно интересна концепция предрешённости будущего и свободы выбора. На мой взгляд, одна из лучших работ с Томом Крузом. 8,5/10.",
+        "signals": [
+          {
+            "term": "visuals.strong",
+            "sentiment": "positive",
+            "strength": 3,
+            "source": "explicit",
+            "confidence": "high"
+          },
+          {
+            "term": "genre.science_fiction",
+            "sentiment": "positive",
+            "strength": 3,
+            "source": "explicit",
+            "confidence": "high"
+          },
+          {
+            "term": "worldbuilding.strong",
+            "sentiment": "positive",
+            "strength": 2,
+            "source": "inferred",
+            "confidence": "medium"
+          },
+          {
+            "term": "entertainment.engaging",
+            "sentiment": "positive",
+            "strength": 2,
+            "source": "explicit",
+            "confidence": "high"
+          }
+        ]
+      }
+    }
+  ],
+  "preconditions": {
+    "expected_viewer_digests": {
+      "primary": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    }
+  }
+}
