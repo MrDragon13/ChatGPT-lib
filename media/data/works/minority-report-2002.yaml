@@ -150,3 +150,51 @@ metadata:
 provenance:
   created_at: '2026-12-06'
   updated_at: '2026-12-06'
+viewer_signals:
+  primary:
+    viewing: &id001
+      status: watched
+    rating: &id002
+      score: 8.5
+      source: explicit
+      confidence: exact
+    reaction: &id003
+      value: liked
+      source: explicit
+      confidence: high
+    feedback: &id004
+      summary: Недавно пересматривал «Особое мнение». Хороший фильм, до сих пор не
+        постарел ни визуально, ни концептуально. Особенно интересна концепция предрешённости
+        будущего и свободы выбора. На мой взгляд, одна из лучших работ с Томом Крузом.
+        8,5/10.
+      signals:
+      - term: visuals.strong
+        sentiment: positive
+        strength: 3
+        source: explicit
+        confidence: high
+      - term: genre.science_fiction
+        sentiment: positive
+        strength: 3
+        source: explicit
+        confidence: high
+      - term: worldbuilding.strong
+        sentiment: positive
+        strength: 2
+        source: inferred
+        confidence: medium
+      - term: entertainment.engaging
+        sentiment: positive
+        strength: 2
+        source: explicit
+        confidence: high
+    history:
+    - at: '2026-12-06T20:00:45.876040Z'
+      previous: {}
+      current:
+        viewing: *id001
+        rating: *id002
+        reaction: *id003
+        feedback: *id004
+      event_id: 5f1abe25-5416-4d51-97f6-6dca5c3c5a02
+      material_evidence: true

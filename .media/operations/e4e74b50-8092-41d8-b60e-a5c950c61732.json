@@ -1,0 +1,22 @@
+{
+  "applied_at": "2026-12-06T20:00:47.350628+00:00",
+  "changed_entities": [
+    "minority-report-2002"
+  ],
+  "changed_files": [
+    "media/data/works/minority-report-2002.yaml",
+    "media/generated/index.jsonl",
+    "media/generated/profiles/couple.yaml",
+    "media/generated/profiles/primary.yaml",
+    ".media/operations/e4e74b50-8092-41d8-b60e-a5c950c61732.json"
+  ],
+  "details": {
+    "created": false,
+    "work_id": "minority-report-2002"
+  },
+  "idempotency_key": "5f1abe25-5416-4d51-97f6-6dca5c3c5a02",
+  "operation": "record_media_entry",
+  "operation_id": "e4e74b50-8092-41d8-b60e-a5c950c61732",
+  "request_digest": "sha256:78d9a3b96c0713e8d0a9f6654462a18f6921bf8c5c574f77b75b0a768d7bffdd",
+  "status": "applied"
+}
