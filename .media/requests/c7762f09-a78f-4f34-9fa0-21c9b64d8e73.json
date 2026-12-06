@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "operation_id": "c7762f09-a78f-4f34-9fa0-21c9b64d8e73",
+  "idempotency_key": "f2318e7c-5f94-4e8f-91db-c0c122a98d72",
+  "operation": "record_media_entry",
+  "work_ref": {
+    "tmdb_media_type": "movie",
+    "tmdb_id": 212778,
+    "title": "Chef",
+    "year": 2014
+  },
+  "create_if_missing": true,
+  "target_updates": [
+    {
+      "target": "primary",
+      "viewing": {
+        "status": "watched"
+      },
+      "rating": {
+        "score": 6.5,
+        "source": "explicit",
+        "confidence": "exact"
+      },
+      "feedback": {
+        "summary": "Оценка 6,5/10. Химия между персонажами особо не зацепила.",
+        "signals": [
+          {
+            "term": "emotion.impact",
+            "sentiment": "negative",
+            "strength": 2,
+            "source": "inferred",
+            "confidence": "medium"
+          }
+        ]
+      }
+    }
+  ],
+  "creation_context": {
+    "provider_identity": {
+      "media_type": "movie",
+      "id": 212778
+    }
+  },
+  "semantic_snapshot": {
+    "traits": [
+      {
+        "term": "genre.comedy",
+        "source": "external_source",
+        "confidence": "exact"
+      },
+      {
+        "term": "genre.drama",
+        "source": "llm_inferred",
+        "confidence": "high"
+      },
+      {
+        "term": "tone.light",
+        "source": "llm_inferred",
+        "confidence": "high"
+      },
+      {
+        "term": "characters.depth",
+        "source": "llm_inferred",
+        "confidence": "medium"
+      },
+      {
+        "term": "pacing.moderate",
+        "source": "llm_inferred",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "preconditions": {
+    "expected_viewer_digests": {}
+  }
+}
