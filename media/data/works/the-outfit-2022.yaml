@@ -105,6 +105,41 @@ metadata:
       provider: tmdb
       provider_id: 799876
       fetched_at: '2026-12-06T20:11:27.794264Z'
+  semantic:
+    traits:
+    - term: genre.crime
+      source: external_source
+      confidence: exact
+    - term: genre.drama
+      source: external_source
+      confidence: exact
+    - term: genre.mystery
+      source: external_source
+      confidence: exact
+    - term: genre.thriller
+      source: external_source
+      confidence: exact
+    - term: story.intrigue
+      source: llm_inferred
+      confidence: high
+    - term: story.twists
+      source: llm_inferred
+      confidence: high
+    - term: story.problem_solving
+      source: llm_inferred
+      confidence: high
+    - term: dialogue.strong
+      source: llm_inferred
+      confidence: high
+    - term: structure.mystery
+      source: llm_inferred
+      confidence: high
+    - term: tone.serious
+      source: llm_inferred
+      confidence: high
+    - term: pacing.moderate
+      source: llm_inferred
+      confidence: medium
 provenance:
   created_at: '2026-12-06'
   updated_at: '2026-12-06'
