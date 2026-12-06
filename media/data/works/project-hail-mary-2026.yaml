@@ -30,80 +30,116 @@ metadata:
       не придётся искать в одиночку.
     directors:
     - name: Фил Лорд
+      profile_path: /2MagibFHZxky3FmMubyABUnf4lw.jpg
       external_ids:
         tmdb: 107446
     - name: Крис Миллер
+      profile_path: /dr2yCgYtmNmO5vzjk9KNbjTpbzO.jpg
       external_ids:
         tmdb: 155267
     writers:
     - name: Дрю Годдард
+      profile_path: /2ff2wbCu0kc61JDHgBiPSqtb3e3.jpg
       external_ids:
         tmdb: 47506
     main_cast:
     - name: Райан Гослинг
       character: Ryland Grace
+      profile_path: /9VNFtyuhEe1yx2uG5ZIjF4EFbLS.jpg
       external_ids:
         tmdb: 30614
     - name: Сандра Хюллер
       character: Eva Stratt
+      profile_path: /gDiFGzVbpjFU44QJGKsEVk8WuVw.jpg
       external_ids:
         tmdb: 7152
     - name: Джеймс Ортис
       character: Rocky (voice)
+      profile_path: /unzBwVsoq8rAH8BAYlPR1zsWQ4E.jpg
       external_ids:
         tmdb: 2096164
     - name: Лайонел Бойс
       character: Carl
+      profile_path: /hpIxX5nkfA3pWCW8rYkEUCSBVyS.jpg
       external_ids:
         tmdb: 2320708
     - name: Милана Вайнтруб
       character: Olesya Ilyukhina
+      profile_path: /i5Cou9ExwTZvRRtl79V75CsI7oC.jpg
       external_ids:
         tmdb: 1454946
     - name: Кен Люн
       character: Yao
+      profile_path: /hpatUP6u74gkpDRmn9voNY9V43O.jpg
       external_ids:
         tmdb: 2131
     - name: Прия Кансара
       character: Mary (voice)
+      profile_path: /uW3HD0tbOSZD0UtudHGKeQilWy5.jpg
       external_ids:
         tmdb: 3554544
     - name: Миа Сотерье
       character: Dr. Browne
+      profile_path: /bU4Twfk4as290gPFouByj7Wjd2.jpg
       external_ids:
         tmdb: 1749206
     - name: Аннель Олалейе
       character: Olivia
+      profile_path: /V0UqW30EQaHjGhwDnb6dT0AWmz.jpg
       external_ids:
         tmdb: 3074054
     - name: Майя Эва Хосейн
       character: Rekha
+      profile_path: /lDHbsnyUoBzmtbMevNl4F2n8B8B.jpg
       external_ids:
         tmdb: 6080198
     - name: Бастиан Антонио Фуэнтес
       character: Parker
+      profile_path: /u7SDAocZ7ZCMOCejLRZtZFdb2Bl.jpg
       external_ids:
         tmdb: 3144892
     - name: Элис Бриттен
       character: Hardware Store Cashier
+      profile_path: /qOlSX2GtTU1Rhn5iYf4K0bqQJgu.jpg
       external_ids:
         tmdb: 3796265
     assets:
       poster:
         provider: tmdb
-        path: /lGNWODvZnfiocvegYSw1bYnm6pt.jpg
+        path: /jucD9FzLjVsFfBiFcSdoLa6rPOl.jpg
       backdrop:
         provider: tmdb
+        path: /2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg
+      gallery:
+      - provider: tmdb
         path: /8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg
+      - provider: tmdb
+        path: /qL4dBGLkWOVP5vImN7EEoqJQYd8.jpg
+      - provider: tmdb
+        path: /o2xLxY1LdwBMsrGD9hjIaOrIQm6.jpg
+      - provider: tmdb
+        path: /ckgitpsGKUFVO8yHinQdKSSyrFC.jpg
+      - provider: tmdb
+        path: /fFyLcR22R4ynrecqjMniKXm0UTp.jpg
+      - provider: tmdb
+        path: /xQRNN12LePQqqIbhP6xP5X212HG.jpg
+      - provider: tmdb
+        path: /y8vQKqARUYPktoQTp1kLuHqBZkh.jpg
+      - provider: tmdb
+        path: /6BI8cpbzCjwZRoLxiFILrzMIxtZ.jpg
+      trailer:
+        provider: youtube
+        key: gF6_ZwY6u3I
+        language: ru
     external_metrics:
       tmdb:
-        score: 8.635
-        votes: 8353
-        observed_at: '2026-10-18'
+        score: 8.6
+        votes: 9167
+        observed_at: '2026-12-06'
     provenance:
       provider: tmdb
       provider_id: 687163
-      fetched_at: '2026-10-18T16:19:52.009158Z'
+      fetched_at: '2026-12-06T23:04:25.489937Z'
   semantic:
     traits:
     - term: genre.science_fiction
@@ -135,7 +171,7 @@ metadata:
     algorithm_version: media-semantic-v1
 provenance:
   created_at: '2026-10-18'
-  updated_at: '2026-10-18'
+  updated_at: '2026-12-06'
 viewer_signals:
   primary:
     viewing: &id001
