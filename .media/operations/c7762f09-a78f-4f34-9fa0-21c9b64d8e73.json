@@ -1,0 +1,23 @@
+{
+  "applied_at": "2026-12-06T19:36:31.128755+00:00",
+  "changed_entities": [
+    "chef-2014"
+  ],
+  "changed_files": [
+    "media/data/works/chef-2014.yaml",
+    "media/generated/index.jsonl",
+    "media/generated/profiles/couple.yaml",
+    "media/generated/profiles/partner.yaml",
+    "media/generated/profiles/primary.yaml",
+    ".media/operations/c7762f09-a78f-4f34-9fa0-21c9b64d8e73.json"
+  ],
+  "details": {
+    "created": true,
+    "work_id": "chef-2014"
+  },
+  "idempotency_key": "f2318e7c-5f94-4e8f-91db-c0c122a98d72",
+  "operation": "record_media_entry",
+  "operation_id": "c7762f09-a78f-4f34-9fa0-21c9b64d8e73",
+  "request_digest": "sha256:f8f28406afb1563170b02b2af7bf01bf13e1c21244e1161ca8bd6b21f7bd9877",
+  "status": "applied"
+}
