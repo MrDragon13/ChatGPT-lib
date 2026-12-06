@@ -1,0 +1,17 @@
+{
+  "applied_at": "2026-12-06T19:46:21.420858+00:00",
+  "changed_entities": [
+    "arrival-2016"
+  ],
+  "changed_files": [
+    "media/data/works/arrival-2016.yaml",
+    "media/generated/index.jsonl",
+    "media/generated/profiles/couple.yaml",
+    "media/generated/profiles/partner.yaml",
+    "media/generated/profiles/primary.yaml",
+    ".media/operations/41027ef4-5731-4d05-b2f4-bc2809a9cb28.json"
+  ],
+  "operation": "add_work",
+  "operation_id": "41027ef4-5731-4d05-b2f4-bc2809a9cb28",
+  "status": "applied"
+}
