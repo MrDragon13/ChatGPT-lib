@@ -1,4 +1,4 @@
-import { Clock, PencilSimple, Plus, Star } from "@phosphor-icons/react";
+import { Clock, PencilSimple, Play, Plus, Star, User } from "@phosphor-icons/react";
 import { motion, useReducedMotion } from "motion/react";
 import { Fragment, useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
@@ -102,6 +102,37 @@ function SignalPanel({
       )}
       {editAction ? <div className="signal-panel__action">{editAction}</div> : null}
     </article>
+  );
+}
+
+function CreditPerson({ person }: { person: WorkDetailModel["cast"][number] }) {
+  const [failed, setFailed] = useState(false);
+  return (
+    <li className="credit-person">
+      <span className="credit-person__portrait" aria-hidden="true">
+        {person.portraitUrl && !failed ? <img src={person.portraitUrl} alt="" loading="lazy" onError={() => setFailed(true)} /> : <User weight="thin" />}
+      </span>
+      <span className="credit-person__copy">
+        <span>{person.name}</span>
+        {person.character ? <small>{person.character}</small> : null}
+      </span>
+    </li>
+  );
+}
+
+function Trailer({ trailer }: { trailer: NonNullable<WorkDetailModel["trailer"]> }) {
+  const [playing, setPlaying] = useState(false);
+  return (
+    <div className="detail-trailer">
+      {playing ? (
+        <iframe title={`Трейлер (${trailer.label})`} src={`https://www.youtube-nocookie.com/embed/${trailer.key}?autoplay=1`} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" />
+      ) : (
+        <button type="button" className="detail-trailer__play" onClick={() => setPlaying(true)}>
+          <Play weight="fill" aria-hidden="true" /> Смотреть трейлер <small>{trailer.label}</small>
+        </button>
+      )}
+      <a href={trailer.url} target="_blank" rel="noopener noreferrer">Трейлер на YouTube ({trailer.label})</a>
+    </div>
   );
 }
 
@@ -301,6 +332,25 @@ export function WorkDetailView({
         </motion.section>
       ) : null}
 
+      {view.gallery.length || view.trailer ? (
+        <section className="detail-media" aria-labelledby="detail-media-title">
+          <div className="detail-section-heading">
+            <p className="eyebrow">Материалы</p>
+            <h2 id="detail-media-title">{view.gallery.length && view.trailer ? "Кадры и трейлер" : view.gallery.length ? "Кадры" : "Трейлер"}</h2>
+          </div>
+          {view.trailer ? <Trailer key={view.trailer.key} trailer={view.trailer} /> : null}
+          {view.gallery.length ? <ul className="detail-gallery">
+            {view.gallery.map((image, index) => (
+              <li key={image.fullUrl}>
+                <a href={image.fullUrl} target="_blank" rel="noopener noreferrer" aria-label={`Открыть кадр ${index + 1}`}>
+                  <img src={image.previewUrl} alt={`Кадр ${index + 1} — ${view.title}`} loading="lazy" />
+                </a>
+              </li>
+            ))}
+          </ul> : null}
+        </section>
+      ) : null}
+
       {hasCredits ? (
         <motion.section
           className="detail-credits"
@@ -312,23 +362,20 @@ export function WorkDetailView({
         >
           <div className="detail-section-heading">
             <p className="eyebrow">Создатели</p>
-            <h2 id="detail-credits-title">Кто сделал фильм</h2>
+            <h2 id="detail-credits-title">{view.format === "series" || view.format === "miniseries" ? "Кто сделал сериал" : "Кто сделал фильм"}</h2>
           </div>
           {view.directors.length ? (
             <div className="credit-block">
               <h3>Режиссура</h3>
-              <p>{view.directors.map((person) => person.name).join(", ")}</p>
+              <ul>{view.directors.map((person, index) => <CreditPerson key={`${person.name}-${index}`} person={person} />)}</ul>
             </div>
           ) : null}
           {view.cast.length ? (
             <div className="credit-block">
               <h3>В ролях</h3>
               <ul>
-                {view.cast.slice(0, 10).map((person) => (
-                  <li key={`${person.name}-${person.character ?? ""}`}>
-                    <span>{person.name}</span>
-                    {person.character ? <small>{person.character}</small> : null}
-                  </li>
+                {view.cast.slice(0, 12).map((person, index) => (
+                  <CreditPerson key={`${person.name}-${person.character ?? ""}-${index}`} person={person} />
                 ))}
               </ul>
             </div>

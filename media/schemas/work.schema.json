@@ -38,6 +38,10 @@
               "pattern": "^nm[0-9]+$"
             }
           }
+        },
+        "profile_path": {
+          "type": "string",
+          "pattern": "^/[A-Za-z0-9_-]+\\.(jpg|jpeg|png|webp|JPG|JPEG|PNG|WEBP)$"
         }
       }
     },
@@ -170,6 +174,53 @@
           },
           "backdrop": {
             "$ref": "#/$defs/assetRef"
+          },
+          "gallery": {
+            "type": "array",
+            "maxItems": 8,
+            "uniqueItems": true,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "provider",
+                "path"
+              ],
+              "properties": {
+                "provider": {
+                  "const": "tmdb"
+                },
+                "path": {
+                  "type": "string",
+                  "pattern": "^/[A-Za-z0-9_-]+\\.(jpg|jpeg|png|webp|JPG|JPEG|PNG|WEBP)$"
+                }
+              }
+            }
+          },
+          "trailer": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "provider",
+              "key",
+              "language"
+            ],
+            "properties": {
+              "provider": {
+                "const": "youtube"
+              },
+              "key": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9_-]{11}$"
+              },
+              "language": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^[a-z]{2}$"
+              }
+            }
           }
         }
       }

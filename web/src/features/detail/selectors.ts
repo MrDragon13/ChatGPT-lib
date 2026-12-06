@@ -14,6 +14,7 @@ export type DetailSignal = {
 export type DetailPerson = {
   name: string;
   character: string | null;
+  portraitUrl: string | null;
 };
 
 export type DetailFingerprintTrait = {
@@ -47,6 +48,8 @@ export type WorkDetailModel = {
   backdropUrl: string | null;
   directors: DetailPerson[];
   cast: DetailPerson[];
+  gallery: { previewUrl: string; fullUrl: string }[];
+  trailer: { key: string; language: string | null; label: string; url: string } | null;
   activeSignal: DetailSignal | null;
   signals: Record<TargetId, DetailSignal | null>;
   seasons?: { number: number; title: string | null; signals: Record<TargetId, DetailSignal | null> }[];
@@ -79,13 +82,38 @@ function assetPath(external: UnknownRecord, kind: "poster" | "backdrop"): string
   return stringValue(asset?.path);
 }
 
+function safeImagePath(value: unknown): string | null {
+  return typeof value === "string" && /^\/[A-Za-z0-9_-]+\.(jpg|jpeg|png|webp)$/i.test(value) ? value : null;
+}
+
+function galleryFor(external: UnknownRecord): WorkDetailModel["gallery"] {
+  const raw = record(external.assets)?.gallery;
+  if (!Array.isArray(raw)) return [];
+  const paths = new Set<string>();
+  for (const item of raw) {
+    const entry = record(item);
+    const path = safeImagePath(entry?.path);
+    if (entry?.provider === "tmdb" && path) paths.add(path);
+    if (paths.size >= 8) break;
+  }
+  return [...paths].map((path) => ({ previewUrl: tmdbImageUrl(path, "w780")!, fullUrl: tmdbImageUrl(path, "w1280")! }));
+}
+
+function trailerFor(external: UnknownRecord): WorkDetailModel["trailer"] {
+  const entry = record(record(external.assets)?.trailer);
+  if (entry?.provider !== "youtube" || typeof entry.key !== "string" || !/^[A-Za-z0-9_-]{11}$/.test(entry.key)) return null;
+  const language = typeof entry.language === "string" && /^[a-z]{2}$/.test(entry.language) ? entry.language : null;
+  const label = language === "ru" ? "русский" : language === "en" ? "английский" : language ? (new Intl.DisplayNames(["ru"], { type: "language" }).of(language) ?? language) : "язык не указан";
+  return { key: entry.key, language, label, url: `https://www.youtube.com/watch?v=${entry.key}` };
+}
+
 function people(value: unknown): DetailPerson[] {
   if (!Array.isArray(value)) return [];
   return value.flatMap((item) => {
     const entry = record(item);
     const name = stringValue(entry?.name);
     if (!name) return [];
-    return [{ name, character: stringValue(entry?.character) }];
+    return [{ name, character: stringValue(entry?.character), portraitUrl: tmdbImageUrl(safeImagePath(entry?.profile_path), "w185") }];
   });
 }
 
@@ -198,6 +226,8 @@ export function buildWorkDetailView(
     backdropUrl: tmdbImageUrl(assetPath(external, "backdrop"), "w1280"),
     directors: people(external.directors),
     cast: people(external.main_cast),
+    gallery: galleryFor(external),
+    trailer: trailerFor(external),
     activeSignal: signals[activeTarget] ?? null,
     signals,
     seasons: (work.seasons ?? []).map((season) => ({ number: season.number, title: season.title ?? null, signals: Object.fromEntries(targets.map((target) => [target, signalFor(season, manifest, target)])) })),
