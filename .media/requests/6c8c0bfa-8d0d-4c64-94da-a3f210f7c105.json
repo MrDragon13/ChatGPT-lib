@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "operation_id": "6c8c0bfa-8d0d-4c64-94da-a3f210f7c105",
+  "operation": "set_semantic_fingerprint",
+  "work_ref": {
+    "id": "the-imitation-game-2014"
+  },
+  "traits": [
+    {
+      "term": "genre.drama",
+      "source": "external_source",
+      "confidence": "exact"
+    },
+    {
+      "term": "genre.thriller",
+      "source": "external_source",
+      "confidence": "exact"
+    },
+    {
+      "term": "story.problem_solving",
+      "source": "llm_inferred",
+      "confidence": "high"
+    },
+    {
+      "term": "story.intrigue",
+      "source": "llm_inferred",
+      "confidence": "high"
+    },
+    {
+      "term": "characters.depth",
+      "source": "llm_inferred",
+      "confidence": "high"
+    },
+    {
+      "term": "tone.serious",
+      "source": "llm_inferred",
+      "confidence": "high"
+    },
+    {
+      "term": "dialogue.strong",
+      "source": "llm_inferred",
+      "confidence": "high"
+    },
+    {
+      "term": "pacing.moderate",
+      "source": "llm_inferred",
+      "confidence": "medium"
+    }
+  ]
+}
