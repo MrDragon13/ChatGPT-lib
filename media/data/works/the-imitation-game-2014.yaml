@@ -1,0 +1,110 @@
+schema_version: 4
+id: the-imitation-game-2014
+entity_type: work
+identity:
+  format: movie
+  title_original: The Imitation Game
+  title_ru: Игра в имитацию
+  year: 2014
+  release_date: '2014-11-14'
+  external_ids:
+    tmdb:
+      media_type: movie
+      id: 205596
+    imdb: tt2084970
+metadata:
+  external:
+    genres:
+    - genre.drama
+    - genre.thriller
+    runtime_min: 113
+    original_language: en
+    countries:
+    - US
+    - GB
+    production_status: completed
+    synopsis_short: '1941 год. Британская разведка безуспешно бьется над расшифровкой
+      кода шифровальной машины «Энигма», разработанной немцами. Для достижения результатов
+      наняты лучшие специалисты в области дешифровки, среди которых математик Алан
+      Тьюринг — ученый блестящий, но не от мира сего. Добиться расположения коллег
+      ему поможет Джоан Кларк (Кира Найтли) — единственная девушка, оказавшаяся в
+      мужской команде, работающей над «Энигмой». Они с Аланом даже успеют обручиться,
+      поскольку беспредельно уважают друг друга, но до свадьбы дело не дойдет. Тьюринг
+      не хочет мучить девушку, поскольку не в силах пойти против своей природы: он
+      гей, а геев в Великобритании преследовали по закону.'
+    directors:
+    - name: Мортен Тильдум
+      external_ids:
+        tmdb: 77965
+    writers:
+    - name: Graham Moore
+      external_ids:
+        tmdb: 221850
+    main_cast:
+    - name: Бенедикт Камбербэтч
+      character: Alan Turing
+      external_ids:
+        tmdb: 71580
+    - name: Кира Найтли
+      character: Joan Clarke
+      external_ids:
+        tmdb: 116
+    - name: Мэтью Гуд
+      character: Hugh Alexander
+      external_ids:
+        tmdb: 1247
+    - name: Рори Киннир
+      character: Detective Robert Nock
+      external_ids:
+        tmdb: 139549
+    - name: Аллен Лич
+      character: John Cairncross
+      external_ids:
+        tmdb: 85718
+    - name: Мэттью Бирд
+      character: Peter Hilton
+      external_ids:
+        tmdb: 213394
+    - name: Чарльз Дэнс
+      character: Commander Denniston
+      external_ids:
+        tmdb: 4391
+    - name: Марк Стронг
+      character: Stewart Menzies
+      external_ids:
+        tmdb: 2983
+    - name: Джеймс Норткот
+      character: Jack Good
+      external_ids:
+        tmdb: 1362119
+    - name: Том Гудман-Хилл
+      character: Sergeant Staehl
+      external_ids:
+        tmdb: 43034
+    - name: Стивен Вэддингтон
+      character: Superintendent Smith
+      external_ids:
+        tmdb: 27764
+    - name: Илан Гудман
+      character: Keith Furman
+      external_ids:
+        tmdb: 1121975
+    assets:
+      poster:
+        provider: tmdb
+        path: /uJpPm9i2z9tckfxiKFGwGER3l3x.jpg
+      backdrop:
+        provider: tmdb
+        path: /8FCHJ21JBQOgATY2WI8vwYAiXg8.jpg
+    external_metrics:
+      tmdb:
+        score: 7.975
+        votes: 18761
+        observed_at: '2026-12-06'
+    provenance:
+      provider: tmdb
+      provider_id: 205596
+      fetched_at: '2026-12-06T20:13:53.452428Z'
+provenance:
+  created_at: '2026-12-06'
+  updated_at: '2026-12-06'
