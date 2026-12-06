@@ -91,8 +91,17 @@ affinities:
   characters.depth:
     score: 1.0
     confidence: high
-    evidence_count: 6
+    evidence_count: 7
     evidence:
+    - entity_id: chef-2014
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 6.5
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: medium
+      weight: 0.04375
     - entity_id: equilibrium-2002
       source_target: primary
       source_kind: feedback
@@ -191,10 +200,18 @@ affinities:
       trait_confidence: high
       weight: 0.3375
   emotion.impact:
-    score: 0.0
+    score: -0.266304
     confidence: medium
-    evidence_count: 1
+    evidence_count: 2
     evidence:
+    - entity_id: chef-2014
+      source_target: primary
+      source_kind: feedback
+      sentiment: negative
+      strength: 2
+      source: inferred
+      confidence: medium
+      weight: 0.98
     - entity_id: obsession-2026
       source_target: primary
       source_kind: feedback
@@ -448,8 +465,17 @@ affinities:
   genre.comedy:
     score: 1.0
     confidence: low
-    evidence_count: 4
+    evidence_count: 5
     evidence:
+    - entity_id: chef-2014
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 6.5
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: external_source
+      trait_confidence: exact
+      weight: 0.0625
     - entity_id: green-book-2018
       source_target: primary
       source_kind: rating_trait
@@ -503,8 +529,17 @@ affinities:
   genre.drama:
     score: 1.0
     confidence: low
-    evidence_count: 7
+    evidence_count: 8
     evidence:
+    - entity_id: chef-2014
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 6.5
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.05625
     - entity_id: green-book-2018
       source_target: primary
       source_kind: rating_trait
@@ -905,8 +940,17 @@ affinities:
   pacing.moderate:
     score: 1.0
     confidence: low
-    evidence_count: 2
+    evidence_count: 3
     evidence:
+    - entity_id: chef-2014
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 6.5
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: medium
+      weight: 0.04375
     - entity_id: green-book-2018
       source_target: primary
       source_kind: rating_trait
@@ -1414,8 +1458,17 @@ affinities:
   tone.light:
     score: 1.0
     confidence: medium
-    evidence_count: 8
+    evidence_count: 9
     evidence:
+    - entity_id: chef-2014
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 6.5
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.05625
     - entity_id: green-book-2018
       source_target: primary
       source_kind: rating_trait
@@ -1727,9 +1780,9 @@ explicit_preferences: []
 rules: []
 constraints: []
 summary:
-  ratings_count: 19
+  ratings_count: 20
   reactions_count: 16
   relations_count: 0
-  viewing_count: 19
+  viewing_count: 20
 evidence:
-  entity_count: 16
+  entity_count: 17

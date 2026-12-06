@@ -1,0 +1,148 @@
+schema_version: 4
+id: chef-2014
+entity_type: work
+identity:
+  format: movie
+  title_original: Chef
+  title_ru: Повар на колесах
+  year: 2014
+  release_date: '2014-05-08'
+  external_ids:
+    tmdb:
+      media_type: movie
+      id: 212778
+    imdb: tt2883512
+metadata:
+  external:
+    genres:
+    - genre.comedy
+    runtime_min: 114
+    original_language: en
+    countries:
+    - US
+    production_status: completed
+    synopsis_short: Сюжет фильма развернётся вокруг шеф-повара Карла Каспера, потерявшего
+      работу в известном ресторане Лос-Анджелеса. Он решает организовать сеть закусочных
+      на колёсах, чтобы отыскать потерянное кулинарное вдохновение и попутно наладить
+      отношения с семьей.
+    directors:
+    - name: Джон Фавро
+      external_ids:
+        tmdb: 15277
+    writers:
+    - name: Джон Фавро
+      external_ids:
+        tmdb: 15277
+    main_cast:
+    - name: Джон Фавро
+      character: Carl Casper
+      external_ids:
+        tmdb: 15277
+    - name: Джон Легуизамо
+      character: Martin
+      external_ids:
+        tmdb: 5723
+    - name: Бобби Каннавале
+      character: Tony
+      external_ids:
+        tmdb: 21127
+    - name: Эмджей Энтони
+      character: Percy
+      external_ids:
+        tmdb: 1259762
+    - name: Скарлетт Йоханссон
+      character: Molly
+      external_ids:
+        tmdb: 1245
+    - name: Дастин Хоффман
+      character: Riva
+      external_ids:
+        tmdb: 4483
+    - name: София Вергара
+      character: Inez
+      external_ids:
+        tmdb: 63522
+    - name: Оливер Платт
+      character: Ramsey Michel
+      external_ids:
+        tmdb: 17485
+    - name: Эми Седарис
+      character: Jen
+      external_ids:
+        tmdb: 12110
+    - name: Роберт Дауни мл.
+      character: Marvin
+      external_ids:
+        tmdb: 3223
+    - name: Расселл Питерс
+      character: Miami Cop
+      external_ids:
+        tmdb: 82417
+    - name: Chase Grimm
+      character: Vendor
+      external_ids:
+        tmdb: 1317000
+    assets:
+      poster:
+        provider: tmdb
+        path: /v3NXVpo3Do2NSrKzmc72aMeH3v7.jpg
+      backdrop:
+        provider: tmdb
+        path: /igVNCpS132rOqrnDsrVYW5HCIsM.jpg
+    external_metrics:
+      tmdb:
+        score: 7.111
+        votes: 3878
+        observed_at: '2026-12-06'
+    provenance:
+      provider: tmdb
+      provider_id: 212778
+      fetched_at: '2026-12-06T19:36:29.558249Z'
+  semantic:
+    traits:
+    - term: genre.comedy
+      source: external_source
+      confidence: exact
+    - term: genre.drama
+      source: llm_inferred
+      confidence: high
+    - term: tone.light
+      source: llm_inferred
+      confidence: high
+    - term: characters.depth
+      source: llm_inferred
+      confidence: medium
+    - term: pacing.moderate
+      source: llm_inferred
+      confidence: medium
+    input_digest: sha256:44d3a38eb8a8dc0da1f6450f67099f3cf45738851259a020aec36b866a0c1a24
+    vocabulary_digest: sha256:3a84ed82cd767ea408ae0bd3a08e264bcc82fbc4f7e7c12d4c05b4a26b50c493
+    algorithm_version: media-semantic-v1
+provenance:
+  created_at: '2026-12-06'
+  updated_at: '2026-12-06'
+viewer_signals:
+  primary:
+    viewing: &id001
+      status: watched
+    rating: &id002
+      score: 6.5
+      source: explicit
+      confidence: exact
+    feedback: &id003
+      summary: Оценка 6,5/10. Химия между персонажами особо не зацепила.
+      signals:
+      - term: emotion.impact
+        sentiment: negative
+        strength: 2
+        source: inferred
+        confidence: medium
+    history:
+    - at: '2026-12-06T19:36:29.713305Z'
+      previous: {}
+      current:
+        viewing: *id001
+        rating: *id002
+        feedback: *id003
+      event_id: f2318e7c-5f94-4e8f-91db-c0c122a98d72
+      material_evidence: true
