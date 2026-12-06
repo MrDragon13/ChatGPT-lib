@@ -1,0 +1,17 @@
+{
+  "applied_at": "2026-12-06T20:11:30.107557+00:00",
+  "changed_entities": [
+    "the-outfit-2022"
+  ],
+  "changed_files": [
+    "media/data/works/the-outfit-2022.yaml",
+    "media/generated/index.jsonl",
+    "media/generated/profiles/couple.yaml",
+    "media/generated/profiles/partner.yaml",
+    "media/generated/profiles/primary.yaml",
+    ".media/operations/ad1e5c27-67bc-4e8d-90d4-0a6e279c1d41.json"
+  ],
+  "operation": "add_work",
+  "operation_id": "ad1e5c27-67bc-4e8d-90d4-0a6e279c1d41",
+  "status": "applied"
+}
