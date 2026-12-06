@@ -99,6 +99,29 @@ metadata:
       provider: tmdb
       provider_id: 381284
       fetched_at: '2026-12-06T19:48:13.466987Z'
+  semantic:
+    traits:
+    - term: genre.drama
+      source: external_source
+      confidence: exact
+    - term: story.problem_solving
+      source: llm_inferred
+      confidence: high
+    - term: characters.depth
+      source: llm_inferred
+      confidence: high
+    - term: characters.charisma
+      source: llm_inferred
+      confidence: high
+    - term: tone.serious
+      source: llm_inferred
+      confidence: high
+    - term: structure.ensemble
+      source: llm_inferred
+      confidence: high
+    - term: story.intrigue
+      source: llm_inferred
+      confidence: medium
 provenance:
   created_at: '2026-12-06'
   updated_at: '2026-12-06'
