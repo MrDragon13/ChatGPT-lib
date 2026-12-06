@@ -1,0 +1,104 @@
+schema_version: 4
+id: the-fall-guy-2024
+entity_type: work
+identity:
+  format: movie
+  title_original: The Fall Guy
+  title_ru: Каскадёры
+  year: 2024
+  release_date: '2024-04-24'
+  external_ids:
+    tmdb:
+      media_type: movie
+      id: 746036
+    imdb: tt1684562
+metadata:
+  external:
+    genres:
+    - genre.action
+    - genre.comedy
+    runtime_min: 127
+    original_language: en
+    countries:
+    - US
+    - AU
+    production_status: completed
+    synopsis_short: Потрёпанный жизнью каскадёр Колт нехотя возвращается в профессию,
+      чтобы помочь бывшей девушке Джоди снять первый фильм — блокбастер с многомиллионным
+      бюджетом. Ситуация осложняется пропажей исполнителя главной роли.
+    directors:
+    - name: Дэвид Литч
+      external_ids:
+        tmdb: 40684
+    writers:
+    - name: Дрю Пирс
+      external_ids:
+        tmdb: 1239407
+    main_cast:
+    - name: Райан Гослинг
+      character: Colt Seavers
+      external_ids:
+        tmdb: 30614
+    - name: Эмили Блант
+      character: Jody Moreno
+      external_ids:
+        tmdb: 5081
+    - name: Аарон Тейлор-Джонсон
+      character: Tom Ryder
+      external_ids:
+        tmdb: 27428
+    - name: Ханна Уоддингем
+      character: Gail Meyer
+      external_ids:
+        tmdb: 1278487
+    - name: Тереза Палмер
+      character: Iggy Starr
+      external_ids:
+        tmdb: 20374
+    - name: Стефани Сюй
+      character: Alma Milan
+      external_ids:
+        tmdb: 1381186
+    - name: Уинстон Дьюк
+      character: Dan Tucker
+      external_ids:
+        tmdb: 1447932
+    - name: Бен Найт
+      character: Dressler
+      external_ids:
+        tmdb: 2295806
+    - name: Матусе Пас
+      character: Doone
+      external_ids:
+        tmdb: 3054747
+    - name: Адам Данн
+      character: Nigel
+      external_ids:
+        tmdb: 3430988
+    - name: Зара Майклз
+      character: Venti Kushner
+      external_ids:
+        tmdb: 1673717
+    - name: Иоан Саула
+      character: Birdie the PA
+      external_ids:
+        tmdb: 2917826
+    assets:
+      poster:
+        provider: tmdb
+        path: /jHHjtzJiDwmOptwUOU2Np5ovj0X.jpg
+      backdrop:
+        provider: tmdb
+        path: /2rjI2uXmjitMAaXVO21r9ao7v2j.jpg
+    external_metrics:
+      tmdb:
+        score: 6.942
+        votes: 4255
+        observed_at: '2026-12-06'
+    provenance:
+      provider: tmdb
+      provider_id: 746036
+      fetched_at: '2026-12-06T20:12:12.515498Z'
+provenance:
+  created_at: '2026-12-06'
+  updated_at: '2026-12-06'
