@@ -1,0 +1,17 @@
+{
+  "applied_at": "2026-12-06T20:12:16.764984+00:00",
+  "changed_entities": [
+    "the-fall-guy-2024"
+  ],
+  "changed_files": [
+    "media/data/works/the-fall-guy-2024.yaml",
+    "media/generated/index.jsonl",
+    "media/generated/profiles/couple.yaml",
+    "media/generated/profiles/partner.yaml",
+    "media/generated/profiles/primary.yaml",
+    ".media/operations/bd1e5c27-67bc-4e8d-90d4-0a6e279c1d42.json"
+  ],
+  "operation": "add_work",
+  "operation_id": "bd1e5c27-67bc-4e8d-90d4-0a6e279c1d42",
+  "status": "applied"
+}
