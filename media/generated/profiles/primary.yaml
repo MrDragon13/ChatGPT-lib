@@ -212,9 +212,9 @@ affinities:
       confidence: high
       weight: 2.7
   entertainment.engaging:
-    score: 0.636364
+    score: 0.657143
     confidence: high
-    evidence_count: 14
+    evidence_count: 15
     evidence:
     - entity_id: backrooms-2026
       source_target: primary
@@ -320,6 +320,14 @@ affinities:
       source: explicit
       confidence: high
       weight: 1.8
+    - entity_id: the-odyssey-2026
+      source_target: primary
+      source_kind: feedback
+      sentiment: positive
+      strength: 2
+      source: explicit
+      confidence: high
+      weight: 1.8
     - entity_id: the-sheep-detectives-2026
       source_target: primary
       source_kind: feedback
@@ -331,7 +339,7 @@ affinities:
   genre.action:
     score: 1.0
     confidence: low
-    evidence_count: 4
+    evidence_count: 5
     evidence:
     - entity_id: deja-vu-2006
       source_target: primary
@@ -369,10 +377,19 @@ affinities:
       trait_source: external_source
       trait_confidence: exact
       weight: 0.5
+    - entity_id: the-odyssey-2026
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 7.5
+      rating_source: explicit_approx
+      rating_confidence: high
+      trait_source: external_source
+      trait_confidence: exact
+      weight: 0.143437
   genre.adventure:
     score: 1.0
     confidence: low
-    evidence_count: 4
+    evidence_count: 5
     evidence:
     - entity_id: interstellar-2014
       source_target: primary
@@ -410,6 +427,15 @@ affinities:
       trait_source: external_source
       trait_confidence: exact
       weight: 0.375
+    - entity_id: the-odyssey-2026
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 7.5
+      rating_source: explicit_approx
+      rating_confidence: high
+      trait_source: external_source
+      trait_confidence: exact
+      weight: 0.143437
   genre.comedy:
     score: 1.0
     confidence: low
@@ -863,10 +889,24 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: medium
       weight: 0.2625
-  reaction.pacing_dragging:
-    score: -1.0
+  pacing.slow:
+    score: 1.0
     confidence: low
     evidence_count: 1
+    evidence:
+    - entity_id: the-odyssey-2026
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 7.5
+      rating_source: explicit_approx
+      rating_confidence: high
+      trait_source: llm_inferred
+      trait_confidence: medium
+      weight: 0.100406
+  reaction.pacing_dragging:
+    score: -1.0
+    confidence: medium
+    evidence_count: 2
     evidence:
     - entity_id: project-hail-mary-2026
       source_target: primary
@@ -876,6 +916,14 @@ affinities:
       source: explicit
       confidence: high
       weight: 1.8
+    - entity_id: the-odyssey-2026
+      source_target: primary
+      source_kind: feedback
+      sentiment: negative
+      strength: 3
+      source: explicit
+      confidence: high
+      weight: 2.7
   story.intrigue:
     score: 0.723967
     confidence: high
@@ -1348,7 +1396,7 @@ affinities:
   tone.serious:
     score: 1.0
     confidence: low
-    evidence_count: 4
+    evidence_count: 5
     evidence:
     - entity_id: deja-vu-2006
       source_target: primary
@@ -1386,6 +1434,15 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: medium
       weight: 0.078094
+    - entity_id: the-odyssey-2026
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 7.5
+      rating_source: explicit_approx
+      rating_confidence: high
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.129094
   visuals.strong:
     score: 0.581152
     confidence: high
@@ -1490,9 +1547,9 @@ affinities:
       confidence: high
       weight: 1.8
   worldbuilding.strong:
-    score: 1.0
+    score: 0.738623
     confidence: high
-    evidence_count: 5
+    evidence_count: 6
     evidence:
     - entity_id: interstellar-2014
       source_target: primary
@@ -1537,6 +1594,14 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: high
       weight: 0.45
+    - entity_id: the-odyssey-2026
+      source_target: primary
+      source_kind: feedback
+      sentiment: negative
+      strength: 2
+      source: inferred
+      confidence: medium
+      weight: 0.98
 explicit_preferences:
 - id: genre-secondary-to-execution
   statement: Жанр сам по себе вторичен; качество реализации важнее жанровой принадлежности.
@@ -1550,12 +1615,12 @@ rules:
   confidence: exact
 constraints: []
 summary:
-  ratings_count: 17
-  reactions_count: 13
+  ratings_count: 18
+  reactions_count: 14
   relations_count: 0
-  viewing_count: 17
+  viewing_count: 18
 evidence:
-  entity_count: 17
+  entity_count: 18
 inferred_preferences:
 - id: rich-science-fiction
   statement: 'Сильный интерес к качественно реализованной научной фантастике: оригинальные
@@ -1736,7 +1801,7 @@ inferred_preferences:
 reanalysis:
   target: primary
   threshold: 5
-  outstanding_count: 4
-  due: false
+  outstanding_count: 5
+  due: true
   checkpoint_valid: true
-  current_evidence_digest: sha256:739db392d3ccc50889b7a716010e4cc90d3ac12e8150cd4c3e36db3e9a8447e6
+  current_evidence_digest: sha256:514938b4a3eeef1a107772491ad7e7cd98b5a6359827a99b3b7e2b2df44d996f

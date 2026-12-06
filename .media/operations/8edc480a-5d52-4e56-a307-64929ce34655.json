@@ -1,0 +1,23 @@
+{
+  "applied_at": "2026-12-06T19:38:08.653944+00:00",
+  "changed_entities": [
+    "the-odyssey-2026"
+  ],
+  "changed_files": [
+    "media/data/works/the-odyssey-2026.yaml",
+    "media/generated/index.jsonl",
+    "media/generated/profiles/couple.yaml",
+    "media/generated/profiles/partner.yaml",
+    "media/generated/profiles/primary.yaml",
+    ".media/operations/8edc480a-5d52-4e56-a307-64929ce34655.json"
+  ],
+  "details": {
+    "created": true,
+    "work_id": "the-odyssey-2026"
+  },
+  "idempotency_key": "2cd12d89-4ff7-4e26-a6dc-7a8e31f69904",
+  "operation": "record_media_entry",
+  "operation_id": "8edc480a-5d52-4e56-a307-64929ce34655",
+  "request_digest": "sha256:b78060a560e5c2f73b0b789ac0b4d0cba7f0d994925ca0d3dc9ddb9c114ec8f4",
+  "status": "applied"
+}

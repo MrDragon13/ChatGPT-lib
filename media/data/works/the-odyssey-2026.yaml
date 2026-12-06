@@ -1,0 +1,169 @@
+schema_version: 4
+id: the-odyssey-2026
+entity_type: work
+identity:
+  format: movie
+  title_original: The Odyssey
+  title_ru: Одиссея
+  year: 2026
+  release_date: '2026-07-15'
+  external_ids:
+    tmdb:
+      media_type: movie
+      id: 1368337
+    imdb: tt33764258
+metadata:
+  external:
+    genres:
+    - genre.adventure
+    - genre.action
+    runtime_min: 173
+    original_language: en
+    countries:
+    - GB
+    - US
+    production_status: completed
+    synopsis_short: Прошло уже восемь лет после падения Трои, а царица Итаки Пенелопа
+      всё ещё ждёт возвращения Одиссея из военного похода. Пока во дворце непрестанно
+      пируют претенденты на её руку, а также на пустующий трон, и требуют выбрать
+      одного из них, подросший принц Телемах отправляется к царю Спарты Менелаю, чтобы
+      разузнать что-нибудь об отце. Тем временем почти потерявший память Одиссей проводит
+      безмятежные дни на далёком острове нимфы Калипсо и мучительно вспоминает трагический
+      путь с остатками войска из Трои — путешествие, в котором выжил он один.
+    directors:
+    - name: Кристофер Нолан
+      external_ids:
+        tmdb: 525
+    writers:
+    - name: Кристофер Нолан
+      external_ids:
+        tmdb: 525
+    main_cast:
+    - name: Мэтт Деймон
+      character: Odysseus
+      external_ids:
+        tmdb: 1892
+    - name: Том Холланд
+      character: Telemachus
+      external_ids:
+        tmdb: 1136406
+    - name: Энн Хэтэуэй
+      character: Penelope
+      external_ids:
+        tmdb: 1813
+    - name: Роберт Паттинсон
+      character: Antinous
+      external_ids:
+        tmdb: 11288
+    - name: Химеш Патель
+      character: Eurylochus
+      external_ids:
+        tmdb: 1227717
+    - name: Шарлиз Терон
+      character: Calypso
+      external_ids:
+        tmdb: 6885
+    - name: Джон Легуизамо
+      character: Eumaeus
+      external_ids:
+        tmdb: 5723
+    - name: Трэвис Скотт
+      character: Bard
+      external_ids:
+        tmdb: 1978406
+    - name: Кори Ховкинс
+      character: Polybus
+      external_ids:
+        tmdb: 1154054
+    - name: Джаррет Дж. Мерц
+      character: Leodes
+      external_ids:
+        tmdb: 84706
+    - name: Нико Никотера
+      character: Peisander
+      external_ids:
+        tmdb: 1008750
+    - name: Эллиот Пейдж
+      character: Sinon
+      external_ids:
+        tmdb: 27578
+    assets:
+      poster:
+        provider: tmdb
+        path: /n7NR7SH7CyiiF70yN96r3d1jWr0.jpg
+      backdrop:
+        provider: tmdb
+        path: /CB00q3rBf09v8OC0FVNPlBtwmN.jpg
+    external_metrics:
+      tmdb:
+        score: 8.038
+        votes: 5855
+        observed_at: '2026-12-06'
+    provenance:
+      provider: tmdb
+      provider_id: 1368337
+      fetched_at: '2026-12-06T19:38:07.502505Z'
+  semantic:
+    traits:
+    - term: genre.adventure
+      source: external_source
+      confidence: exact
+    - term: genre.action
+      source: external_source
+      confidence: exact
+    - term: pacing.slow
+      source: llm_inferred
+      confidence: medium
+    - term: tone.serious
+      source: llm_inferred
+      confidence: high
+    input_digest: sha256:352b65fc11ebbee49133d8f966691a3600971198269377e1d5e439a2155bff36
+    vocabulary_digest: sha256:3a84ed82cd767ea408ae0bd3a08e264bcc82fbc4f7e7c12d4c05b4a26b50c493
+    algorithm_version: media-semantic-v1
+provenance:
+  created_at: '2026-12-06'
+  updated_at: '2026-12-06'
+viewer_signals:
+  primary:
+    viewing: &id001
+      status: watched
+    rating: &id002
+      score: 7.5
+      source: explicit_approx
+      confidence: high
+    reaction: &id003
+      value: liked
+      source: explicit
+      confidence: high
+    feedback: &id004
+      summary: Посмотрел «Одиссею» Кристофера Нолана. Хороший фильм, смотреть интересно,
+        но не поставил бы больше 7,5/10. Очень неспешный темп, особенно с учётом почти
+        трёхчасовой продолжительности. По впечатлению зрителя, авторы пытались найти
+        баланс между реализмом и мифологической сказкой, но в итоге не получилось
+        убедительно реализовать ни одно, ни другое.
+      signals:
+      - term: entertainment.engaging
+        sentiment: positive
+        strength: 2
+        source: explicit
+        confidence: high
+      - term: reaction.pacing_dragging
+        sentiment: negative
+        strength: 3
+        source: explicit
+        confidence: high
+      - term: worldbuilding.strong
+        sentiment: negative
+        strength: 2
+        source: inferred
+        confidence: medium
+    history:
+    - at: '2026-12-06T19:38:07.613417Z'
+      previous: {}
+      current:
+        viewing: *id001
+        rating: *id002
+        reaction: *id003
+        feedback: *id004
+      event_id: 2cd12d89-4ff7-4e26-a6dc-7a8e31f69904
+      material_evidence: true
