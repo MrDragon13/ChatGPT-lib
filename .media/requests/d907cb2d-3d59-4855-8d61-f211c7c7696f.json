@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "operation_id": "d907cb2d-3d59-4855-8d61-f211c7c7696f",
+  "operation": "add_work",
+  "work_ref": {
+    "tmdb_media_type": "movie",
+    "tmdb_id": 60308,
+    "title": "Moneyball",
+    "year": 2011
+  }
+}
