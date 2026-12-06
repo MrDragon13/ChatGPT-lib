@@ -148,7 +148,7 @@ export function WorkDetailView({
           {view.posterUrl ? <img src={view.posterUrl} alt="" /> : <span>Нет постера</span>}
         </div>
         <div className="detail-hero__copy">
-          <p className="eyebrow">Карточка фильма</p>
+          <p className="eyebrow">{view.format === "series" || view.format === "miniseries" ? "Карточка сериала" : "Карточка фильма"}</p>
           <h1>{view.title}</h1>
           {view.titleOriginal && view.titleOriginal !== view.title ? (
             <p className="detail-hero__original">{view.titleOriginal}</p>
@@ -200,6 +200,26 @@ export function WorkDetailView({
           </div>
         )) : null}
       </motion.section>
+
+      {view.seasons?.length ? (
+        <section className="detail-signals" aria-labelledby="detail-seasons-title">
+          <div className="detail-section-heading">
+            <p className="eyebrow">Просмотр по сезонам</p>
+            <h2 id="detail-seasons-title">Сезоны</h2>
+            <p>Оценки сезонов не заменяют общую оценку сериала.</p>
+          </div>
+          {view.seasons.map((season) => (
+            <section key={season.number} aria-label={`Сезон ${season.number}`} style={{ marginBottom: "1.5rem" }}>
+              <h3>{`Сезон ${season.number}`}{season.title ? ` · ${season.title}` : ""}</h3>
+              <div className={`signal-grid signal-grid--${signalColumnCount}`}>
+                {orderedTargets.map((target, index) => (
+                  <SignalPanel key={target} target={target} active={target === activeTarget} signal={season.signals[target] ?? null} column={index + 1} />
+                ))}
+              </div>
+            </section>
+          ))}
+        </section>
+      ) : null}
 
       {view.fingerprint.length ? (
         <motion.section

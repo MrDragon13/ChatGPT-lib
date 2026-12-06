@@ -149,7 +149,7 @@ function candidateToView(
     title: titleFor(work, candidate),
     titleOriginal: stringValue(work.identity.title_original),
     year: numberValue(candidate?.year) ?? numberValue(work.identity.year),
-    runtimeMin: numberValue(candidate?.runtime_min) ?? numberValue(external(work).runtime_min),
+    runtimeMin: typeof candidate?.season_number === "number" ? null : numberValue(candidate?.runtime_min) ?? numberValue(external(work).runtime_min),
     posterUrl: tmdbImageUrl(assetPath(work, "poster"), "w500"),
     backdropUrl: tmdbImageUrl(assetPath(work, "backdrop"), "w1280"),
     reasonLabels: vocabularyLabels(manifest, strengths),
@@ -220,10 +220,11 @@ function tasteEvidence(manifest: WebManifest, pointers: Array<{ entity_id?: stri
   return pointers.flatMap((pointer) => {
     const workId = stringValue(pointer.entity_id);
     if (!workId || seen.has(workId)) return [];
-    const work = works.get(workId);
+    const [parentId, season] = workId.split("#season-");
+    const work = works.get(parentId ?? workId);
     if (!work) return [];
     seen.add(workId);
-    return [{ workId, title: titleFor(work) }];
+    return [{ workId: work.id, title: season === undefined ? titleFor(work) : `${titleFor(work)} — сезон ${season}` }];
   });
 }
 

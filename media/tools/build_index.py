@@ -69,6 +69,20 @@ def build_index_rows(media_root: Path) -> list[dict[str, Any]]:
             interest = (state or {}).get('interest')
             if interest:
                 row['interest'][target] = interest
+        if work.get("seasons"):
+            row["seasons"] = [
+                {
+                    "number": season["number"],
+                    "title": season.get("title"),
+                    "release_year": season.get("release_year"),
+                    "episode_count": season.get("episode_count"),
+                    "traits": sorted({item["term"] for item in ((season.get("metadata") or {}).get("semantic") or {}).get("traits") or []}),
+                    "viewer": {target: compact_signal(signal) for target, signal in (season.get("viewer_signals") or {}).items() if compact_signal(signal)},
+                    "groups": {target: compact_signal(signal) for target, signal in (season.get("group_signals") or {}).items() if compact_signal(signal)},
+                    "viewer_digests": {target: compute_viewer_digest(season, target) for target in digest_targets},
+                }
+                for season in sorted(work["seasons"], key=lambda item: item["number"])
+            ]
         rows.append(row)
     rows.sort(key=lambda r: r['id'])
     return rows

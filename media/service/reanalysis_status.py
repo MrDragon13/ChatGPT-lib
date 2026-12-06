@@ -8,6 +8,7 @@ from pathlib import Path
 from typing import Any, Mapping
 
 from media.domain.digests import material_evidence_projection
+from media.domain.seasons import evidence_entities
 from media.domain.errors import UnknownTargetError
 from media.repository.yaml_repo import YamlRepository
 from media.tools.common import load_yaml
@@ -80,7 +81,7 @@ def _material_events_from_documents(
     target: str,
 ) -> list[_MaterialEvent]:
     events: list[_MaterialEvent] = []
-    for document in documents:
+    for document in evidence_entities(documents):
         work_id = document.get("id")
         if not isinstance(work_id, str):
             continue
@@ -120,7 +121,7 @@ def _current_material_state_from_documents(
     target: str,
 ) -> dict[str, dict[str, Any]]:
     state: dict[str, dict[str, Any]] = {}
-    for document in documents:
+    for document in evidence_entities(documents):
         work_id = document.get("id")
         if not isinstance(work_id, str):
             continue

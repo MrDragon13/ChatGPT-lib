@@ -5,6 +5,7 @@ from typing import Any
 
 from media.domain.commands import TasteContextRequest
 from media.domain.errors import UnknownTargetError
+from media.domain.seasons import season_entity_id
 from media.repository.index_repo import IndexRepository
 from media.repository.yaml_repo import YamlRepository
 from media.service.reanalysis_status import build_reanalysis_context
@@ -69,6 +70,14 @@ def _feedback_rows(repo: YamlRepository, target: str, members: list[str], limit:
                 "summary": feedback.get("summary"),
                 "signals": list(feedback.get("signals") or []),
             })
+        for season in data.get("seasons") or []:
+            selected = [(member, (season.get("viewer_signals") or {}).get(member)) for member in (members or [target])]
+            if members:
+                selected.append((target, (season.get("group_signals") or {}).get(target)))
+            for source_target, signal in selected:
+                feedback=(signal or {}).get("feedback") or {}
+                if feedback.get("summary") or feedback.get("signals"):
+                    rows.append({"id": season_entity_id(record.id,season["number"]), "work_id": record.id, "season_number": season["number"], "title_original": ident.get("title_original"), "title_ru": ident.get("title_ru"), "year": season.get("release_year"), "source_target": source_target, "updated_at": updated, "summary": feedback.get("summary"), "signals": list(feedback.get("signals") or [])})
     rows.sort(key=lambda item: (str(item.get("updated_at") or ""), item["id"], item["source_target"]), reverse=True)
     return rows[:limit]
 
@@ -124,7 +133,14 @@ def build_taste_context(media_root: Path, request: TasteContextRequest) -> dict[
         raise UnknownTargetError(f"unknown target: {request.target}")
     members=list(groups.get(request.target, [])); profile=build_profile(media_root, request.target)
     reanalysis=build_reanalysis_context(media_root,request.target)
-    rows=IndexRepository(media_root/"generated"/"index.jsonl").rows()
+    rows=list(IndexRepository(media_root/"generated"/"index.jsonl").rows())
+    season_evidence=[]
+    for row in rows:
+        for season in row.get("seasons") or []:
+            selected={key: value for key, value in (season.get("viewer") or {}).items() if key in (members or [request.target])}
+            direct=(season.get("groups") or {}).get(request.target)
+            if selected or direct:
+                season_evidence.append({**_title(row), "id": season_entity_id(row["id"],season["number"]), "work_id": row["id"], "season_number": season["number"], "viewer": selected, "group": direct, "traits": season.get("traits") or []})
     high=[]; low=[]; watched=[]; not_interested=[]; agreements=[]; disagreements=[]
     for row in rows:
         interest=(row.get("interest") or {}).get(request.target) or {}
@@ -176,6 +192,7 @@ def build_taste_context(media_root: Path, request: TasteContextRequest) -> dict[
             "low":[item[2] for item in low[:request.representative_limit]],
         },
         "recent_feedback":_feedback_rows(repo,request.target,members,request.recent_limit),
+        **({"season_evidence": season_evidence} if season_evidence else {}),
         "similarities":similarity_context(media_root,request.target),
         "exclusions":{"watched":sorted(watched),"not_interested":sorted(not_interested)},
         "limitations":[],

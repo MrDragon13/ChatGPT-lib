@@ -44,6 +44,29 @@ def filter_eligible_candidate_rows(
             ):
                 continue
 
+        # A series already started is not a new whole-series recommendation.
+        # Only an explicitly known unwatched season can stand for its continuation.
+        if only_unwatched and row.get("seasons"):
+            selected = [target] if target in viewers else members
+            seasons = row["seasons"]
+            has_watched = any(
+                (season.get("viewer", {}).get(member) or {}).get("viewing") in {"watched", "partial", "dropped"}
+                for season in seasons for member in selected
+            )
+            if has_watched:
+                known = [
+                    season for season in seasons
+                    if all((season.get("viewer", {}).get(member) or {}).get("viewing") != "watched" for member in selected)
+                    and any((season.get("viewer", {}).get(member) or {}).get("viewing") == "unwatched" for member in selected)
+                ]
+                if not known:
+                    continue
+                season = min(known, key=lambda item: item["number"])
+                row = {**row, "season_number": season["number"],
+                       "title_ru": f'{row.get("title_ru") or row.get("title_original") or row["id"]} — сезон {season["number"]}',
+                       "year": season.get("release_year"), "traits": season.get("traits") or [],
+                       "runtime_min": None, "viewer": season.get("viewer") or {},
+                       "groups": season.get("groups") or {}}
         result.append(row)
 
     return result
