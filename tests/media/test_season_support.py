@@ -160,3 +160,19 @@ def test_migration_of_summary_only_review_adds_one_season_event(tmp_path):
     assert doc["viewer_signals"]["primary"]["history"][0] == original["history"][0]
     assert doc["seasons"][0]["viewer_signals"]["primary"]["feedback"] == original["feedback"]
     assert snapshot_evidence(root / "media", "primary").checkpoint.material_event_count == before.checkpoint.material_event_count + 1
+
+
+def test_season_does_not_invalidate_existing_taste_checkpoint(tmp_path):
+    from dataclasses import asdict
+    from media.service.reanalysis_status import get_reanalysis_status
+    root, path = series_repo(tmp_path)
+    before = snapshot_evidence(root / "media", "primary")
+    dump_yaml(root / "media/preferences/inferred/primary.yaml", {
+        "schema_version": 1, "target": "primary", "hypotheses": [],
+        "analysis": {"evidence_checkpoint": asdict(before.checkpoint),
+                     "evidence_digest": before.evidence_digest, "algorithm_version": "media-taste-v1"},
+    })
+    assert execute_command(root, parse_command(command(4))).status == "applied"
+    status = get_reanalysis_status(root / "media", "primary")
+    assert status.checkpoint_valid
+    assert status.outstanding_count == 1

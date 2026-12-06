@@ -115,7 +115,7 @@ export function buildHistoryItems(manifest: WebManifest, target: TargetId): Hist
         }))];
       return scopes.flatMap(({ signal, seasonNumber, year }) => {
       if (!eligible(signal, viewerTarget)) return [];
-      const activity = activityFor(work, signal);
+      const activity = seasonNumber === undefined ? activityFor(work, signal) : exactActivity(signal) ?? { at: "", precision: "day" as const, sortTime: -Infinity };
       const item: HistoryItemModel & { sortTime: number } = {
         id: seasonNumber === undefined ? work.id : `${work.id}#season-${seasonNumber}`,
         ...(seasonNumber === undefined ? {} : { workId: work.id, seasonNumber }),
