@@ -1,0 +1,17 @@
+{
+  "applied_at": "2026-12-06T20:15:56.815896+00:00",
+  "changed_entities": [
+    "the-secret-life-of-walter-mitty-2013"
+  ],
+  "changed_files": [
+    "media/data/works/the-secret-life-of-walter-mitty-2013.yaml",
+    "media/generated/index.jsonl",
+    ".media/operations/6c8c0bfa-8d0d-4c64-94da-a3f210f7c104.json"
+  ],
+  "details": {
+    "work_id": "the-secret-life-of-walter-mitty-2013"
+  },
+  "operation": "set_semantic_fingerprint",
+  "operation_id": "6c8c0bfa-8d0d-4c64-94da-a3f210f7c104",
+  "status": "applied"
+}
