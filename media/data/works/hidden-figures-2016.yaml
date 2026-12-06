@@ -1,0 +1,104 @@
+schema_version: 4
+id: hidden-figures-2016
+entity_type: work
+identity:
+  format: movie
+  title_original: Hidden Figures
+  title_ru: Скрытые фигуры
+  year: 2016
+  release_date: '2016-12-10'
+  external_ids:
+    tmdb:
+      media_type: movie
+      id: 381284
+    imdb: tt4846340
+metadata:
+  external:
+    genres:
+    - genre.drama
+    runtime_min: 126
+    original_language: en
+    countries:
+    - US
+    production_status: completed
+    synopsis_short: Команда афро-американок проводит для НАСА ряд математических вычислений,
+      необходимых для запуска первой космической миссии.
+    directors:
+    - name: Theodore Melfi
+      external_ids:
+        tmdb: 1141683
+    writers:
+    - name: Theodore Melfi
+      external_ids:
+        tmdb: 1141683
+    - name: Эллисон Шредер
+      external_ids:
+        tmdb: 211980
+    main_cast:
+    - name: Тараджи Хенсон
+      character: Katherine G. Johnson
+      external_ids:
+        tmdb: 40036
+    - name: Октавия Спенсер
+      character: Dorothy Vaughan
+      external_ids:
+        tmdb: 6944
+    - name: Жанель Монэ
+      character: Mary Jackson
+      external_ids:
+        tmdb: 1005852
+    - name: Кевин Костнер
+      character: Al Harrison
+      external_ids:
+        tmdb: 1269
+    - name: Кирстен Данст
+      character: Vivian Mitchell
+      external_ids:
+        tmdb: 205
+    - name: Джим Парсонс
+      character: Paul Stafford
+      external_ids:
+        tmdb: 5374
+    - name: Махершала Али
+      character: Jim Johnson
+      external_ids:
+        tmdb: 932967
+    - name: Глен Пауэлл
+      character: John Glenn
+      external_ids:
+        tmdb: 83271
+    - name: Ariana Neal
+      character: Joylette Johnson
+      external_ids:
+        tmdb: 1141877
+    - name: Санийя Сидни
+      character: Constance Johnson
+      external_ids:
+        tmdb: 1607523
+    - name: Зани Джонс Мбаис
+      character: Kathy Johnson
+      external_ids:
+        tmdb: 1734930
+    - name: Донна Биско
+      character: Joylette Coleman
+      external_ids:
+        tmdb: 582892
+    assets:
+      poster:
+        provider: tmdb
+        path: /ihlAEiK8RQLvGIBwxwRHdGcDeRA.jpg
+      backdrop:
+        provider: tmdb
+        path: /rfkIeCaIHhN3K5wjJJqKmfUjYp8.jpg
+    external_metrics:
+      tmdb:
+        score: 8.052
+        votes: 10885
+        observed_at: '2026-12-06'
+    provenance:
+      provider: tmdb
+      provider_id: 381284
+      fetched_at: '2026-12-06T19:48:13.466987Z'
+provenance:
+  created_at: '2026-12-06'
+  updated_at: '2026-12-06'

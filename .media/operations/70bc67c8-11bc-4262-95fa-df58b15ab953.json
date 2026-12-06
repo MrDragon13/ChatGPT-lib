@@ -1,0 +1,17 @@
+{
+  "applied_at": "2026-12-06T19:48:15.753263+00:00",
+  "changed_entities": [
+    "hidden-figures-2016"
+  ],
+  "changed_files": [
+    "media/data/works/hidden-figures-2016.yaml",
+    "media/generated/index.jsonl",
+    "media/generated/profiles/couple.yaml",
+    "media/generated/profiles/partner.yaml",
+    "media/generated/profiles/primary.yaml",
+    ".media/operations/70bc67c8-11bc-4262-95fa-df58b15ab953.json"
+  ],
+  "operation": "add_work",
+  "operation_id": "70bc67c8-11bc-4262-95fa-df58b15ab953",
+  "status": "applied"
+}
