@@ -1,0 +1,17 @@
+{
+  "applied_at": "2026-12-06T19:51:02.533963+00:00",
+  "changed_entities": [
+    "moneyball-2011"
+  ],
+  "changed_files": [
+    "media/data/works/moneyball-2011.yaml",
+    "media/generated/index.jsonl",
+    ".media/operations/01d8924a-89a8-4578-8ba8-1c22147d833e.json"
+  ],
+  "details": {
+    "work_id": "moneyball-2011"
+  },
+  "operation": "set_semantic_fingerprint",
+  "operation_id": "01d8924a-89a8-4578-8ba8-1c22147d833e",
+  "status": "applied"
+}
