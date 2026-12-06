@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "operation_id": "8e3947b0-1868-48ef-b4df-a17259041915",
+  "operation": "add_work",
+  "work_ref": {
+    "tmdb_media_type": "movie",
+    "tmdb_id": 359724,
+    "title": "Ford v Ferrari",
+    "year": 2019
+  }
+}
