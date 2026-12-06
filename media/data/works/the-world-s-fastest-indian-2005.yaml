@@ -1,0 +1,107 @@
+schema_version: 4
+id: the-world-s-fastest-indian-2005
+entity_type: work
+identity:
+  format: movie
+  title_original: The World's Fastest Indian
+  title_ru: Самый быстрый Indian
+  year: 2005
+  release_date: '2005-10-12'
+  external_ids:
+    tmdb:
+      media_type: movie
+      id: 9912
+    imdb: tt0412080
+metadata:
+  external:
+    genres:
+    - genre.drama
+    - genre.adventure
+    runtime_min: 127
+    original_language: en
+    countries:
+    - NZ
+    - JP
+    - US
+    production_status: completed
+    synopsis_short: Фильм рассказывает об истории жизни знаменитого новозеландца Берта
+      Монро, который потратил десятилетия жизни на переоснащение своего любимого мотоцикла
+      марки «Индиан» 1920 года выпуска с максимальной скоростью в 58 миль/ч в гоночный
+      болид для установления рекорда скорости. И официальный рекорд (200 миль/ч) в
+      конце концов был установлен! Это случилось в 1967 году…
+    directors:
+    - name: Roger Donaldson
+      external_ids:
+        tmdb: 21370
+    writers:
+    - name: Roger Donaldson
+      external_ids:
+        tmdb: 21370
+    main_cast:
+    - name: Энтони Хопкинс
+      character: Burt Munro
+      external_ids:
+        tmdb: 4173
+    - name: Уолтон Гоггинс
+      character: Marty Dickerson
+      external_ids:
+        tmdb: 27740
+    - name: Дайан Ладд
+      character: Ada
+      external_ids:
+        tmdb: 6587
+    - name: Брюс Гринвуд
+      character: Jerry
+      external_ids:
+        tmdb: 21089
+    - name: Iain Rea
+      character: George
+      external_ids:
+        tmdb: 60368
+    - name: Tessa Mitchell
+      character: Sarah
+      external_ids:
+        tmdb: 60370
+    - name: Aaron Murphy
+      character: Tom
+      external_ids:
+        tmdb: 60369
+    - name: Tim Shadbolt
+      character: Frank
+      external_ids:
+        tmdb: 60371
+    - name: Annie Whittle
+      character: Fran
+      external_ids:
+        tmdb: 60372
+    - name: Greg Johnson
+      character: Duncan
+      external_ids:
+        tmdb: 46398
+    - name: Kate Sullivan
+      character: Doris
+      external_ids:
+        tmdb: 60374
+    - name: Энтони Старр
+      character: Jeff
+      external_ids:
+        tmdb: 60373
+    assets:
+      poster:
+        provider: tmdb
+        path: /oBFzq9Fdb8GIg8Pc2oFVTvkUmDZ.jpg
+      backdrop:
+        provider: tmdb
+        path: /qKxAghWoR2M8ZIheMpbHp8jeXFi.jpg
+    external_metrics:
+      tmdb:
+        score: 7.672
+        votes: 954
+        observed_at: '2026-12-06'
+    provenance:
+      provider: tmdb
+      provider_id: 9912
+      fetched_at: '2026-12-06T20:12:46.953225Z'
+provenance:
+  created_at: '2026-12-06'
+  updated_at: '2026-12-06'
