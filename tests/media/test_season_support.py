@@ -85,7 +85,7 @@ def test_season_index_profile_and_web_projection(tmp_path):
     assert not row["viewer"]
     assert row["seasons"][0]["viewer"]["primary"]["rating"] == 6.5
     profile = build_profile(root / "media", "primary")
-    assert profile["summary"]["ratings_count"] == before["summary"]["ratings_count"] + 1
+    assert profile["summary"]["ratings_count"] == before["summary"].get("ratings_count", 0) + 1
     manifest = build_web_manifest(root / "media")
     work = next(w for w in manifest["works"] if w["id"] == row["id"])
     assert work["seasons"][0]["viewer_signals"]["primary"]["rating"]["score"] == 6.5
@@ -138,3 +138,25 @@ def test_season_continuation_is_explicit_and_never_uses_watched_season(tmp_path)
     assert candidate["traits"] == []
     assert candidate["evidence"]["viewing"]["primary"] == "unwatched"
     assert not load_yaml(path).get("viewer_signals")
+
+
+def test_migration_of_summary_only_review_adds_one_season_event(tmp_path):
+    root, path = series_repo(tmp_path)
+    old = command(4)
+    old.pop("season_number")
+    old["target_updates"] = [{"target": "primary", "feedback": {"summary": "Сезон 4: 6,5/10."}}]
+    assert execute_command(root, parse_command(old)).status == "applied"
+    original = load_yaml(path)["viewer_signals"]["primary"]
+    before = snapshot_evidence(root / "media", "primary")
+    move = command(4)
+    move["target_updates"][0]["feedback"] = original["feedback"]
+    assert execute_command(root, parse_command(move)).status == "applied"
+    clear = {"schema_version": 1, "operation_id": str(uuid4()), "operation": "edit_viewing_feedback",
+             "work_ref": {"id": "sample-series-2025"}, "target_edits": [{"target": "primary", "clear": ["feedback"]}]}
+    assert execute_command(root, parse_command(clear)).status == "applied"
+    doc = load_yaml(path)
+    assert "rating" not in doc["viewer_signals"]["primary"]
+    assert "feedback" not in doc["viewer_signals"]["primary"]
+    assert doc["viewer_signals"]["primary"]["history"][0] == original["history"][0]
+    assert doc["seasons"][0]["viewer_signals"]["primary"]["feedback"] == original["feedback"]
+    assert snapshot_evidence(root / "media", "primary").checkpoint.material_event_count == before.checkpoint.material_event_count + 1

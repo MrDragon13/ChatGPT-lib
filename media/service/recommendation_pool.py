@@ -30,16 +30,9 @@ def filter_eligible_candidate_rows(
             continue
 
         viewer = row.get("viewer") or {}
-        if only_unwatched:
-            if target in viewers:
-                if (viewer.get(target) or {}).get("viewing") == "watched":
-                    continue
-            elif members and all(
-                (viewer.get(member) or {}).get("viewing") == "watched"
-                for member in members
-            ):
-                continue
-
+        whole_watched = ((viewer.get(target) or {}).get("viewing") == "watched" if target in viewers else bool(members) and all(
+            (viewer.get(member) or {}).get("viewing") == "watched" for member in members
+        ))
         # A series already started is not a new whole-series recommendation.
         # Only an explicitly known unwatched season can stand for its continuation.
         if only_unwatched and row.get("seasons"):
@@ -49,7 +42,7 @@ def filter_eligible_candidate_rows(
                 (season.get("viewer", {}).get(member) or {}).get("viewing") in {"watched", "partial", "dropped"}
                 for season in seasons for member in selected
             )
-            if has_watched:
+            if has_watched or whole_watched:
                 known = [
                     season for season in seasons
                     if all((season.get("viewer", {}).get(member) or {}).get("viewing") != "watched" for member in selected)
@@ -63,6 +56,8 @@ def filter_eligible_candidate_rows(
                        "year": season.get("release_year"), "traits": season.get("traits") or [],
                        "runtime_min": None, "viewer": season.get("viewer") or {},
                        "groups": season.get("groups") or {}}
+        if only_unwatched and whole_watched and "season_number" not in row:
+            continue
         runtime = row.get("runtime_min")
         if runtime_max is not None and runtime is not None and runtime > runtime_max:
             continue
