@@ -112,6 +112,41 @@ metadata:
       provider: tmdb
       provider_id: 180
       fetched_at: '2026-12-06T19:48:40.501885Z'
+  semantic:
+    traits:
+    - term: genre.action
+      source: external_source
+      confidence: exact
+    - term: genre.science_fiction
+      source: external_source
+      confidence: exact
+    - term: genre.thriller
+      source: external_source
+      confidence: exact
+    - term: story.intrigue
+      source: llm_inferred
+      confidence: high
+    - term: story.problem_solving
+      source: llm_inferred
+      confidence: high
+    - term: story.twists
+      source: llm_inferred
+      confidence: high
+    - term: worldbuilding.strong
+      source: llm_inferred
+      confidence: high
+    - term: action.strong
+      source: llm_inferred
+      confidence: high
+    - term: visuals.strong
+      source: llm_inferred
+      confidence: high
+    - term: structure.mystery
+      source: llm_inferred
+      confidence: high
+    - term: tone.serious
+      source: llm_inferred
+      confidence: high
 provenance:
   created_at: '2026-12-06'
   updated_at: '2026-12-06'

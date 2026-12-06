@@ -1,0 +1,17 @@
+{
+  "applied_at": "2026-12-06T19:52:08.054896+00:00",
+  "changed_entities": [
+    "minority-report-2002"
+  ],
+  "changed_files": [
+    "media/data/works/minority-report-2002.yaml",
+    "media/generated/index.jsonl",
+    ".media/operations/38007372-4720-4b79-9ec0-be3928b65b2b.json"
+  ],
+  "details": {
+    "work_id": "minority-report-2002"
+  },
+  "operation": "set_semantic_fingerprint",
+  "operation_id": "38007372-4720-4b79-9ec0-be3928b65b2b",
+  "status": "applied"
+}
