@@ -7,6 +7,7 @@ from typing import Any
 from media.domain.changeset import MutationPlan
 from media.domain.commands import SetInferredPreferencesCommand
 from media.domain.errors import CommandValidationError
+from media.domain.seasons import season_entity_id
 from media.repository.yaml_repo import YamlRepository
 from media.service.reanalysis_status import EvidenceCheckpoint, checkpoint_matches_current_evidence
 from media.tools.common import iter_jsonl, load_yaml
@@ -88,7 +89,9 @@ def _validate_hypotheses(repo: YamlRepository, target: str, hypotheses: tuple[An
         raise CommandValidationError(f"unknown target: {target}")
 
     vocabulary = _vocabulary_terms(repo)
-    work_ids = {record.id for record in repo.iter_works()}
+    records = list(repo.iter_works())
+    work_ids = {record.id for record in records}
+    work_ids.update(season_entity_id(record.id, season["number"]) for record in records for season in record.data.get("seasons") or [])
     explicit_ids = _explicit_preference_ids(repo, target)
     interaction_ids = _interaction_ids(repo)
     hypothesis_ids = {str(item.get("id")) for item in hypotheses}

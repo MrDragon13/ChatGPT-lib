@@ -9,6 +9,7 @@ test("reduced motion keeps primary surfaces immediately readable without spatial
 
   await page.goto("#/today");
   const hero = page.getByTestId("cinema-hero");
+  await expect(hero.or(page.getByTestId("home-empty"))).toBeVisible();
   if (await hero.count()) {
     await expect(hero).toHaveAttribute("data-motion", "reduced");
     await expect(hero.getByRole("heading", { level: 1 })).toBeVisible();
@@ -51,6 +52,7 @@ test("full motion renders either the recommendation hero or the intentional empt
   await page.goto("#/today");
 
   const hero = page.getByTestId("cinema-hero");
+  await expect(hero.or(page.getByTestId("home-empty"))).toBeVisible();
   if (!(await hero.count())) {
     const empty = page.getByTestId("home-empty");
     await expect(empty).toHaveAttribute("data-motion", "full");

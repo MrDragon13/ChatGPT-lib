@@ -7,6 +7,7 @@ from pathlib import Path
 from typing import Any, Iterable
 
 from media.service.reanalysis_status import get_reanalysis_status_for_documents
+from media.domain.seasons import evidence_entities
 
 from .common import dump_yaml, iter_jsonl, iter_yaml_files, load_yaml
 
@@ -107,7 +108,7 @@ def build_profile(media_root: Path, target: str) -> dict[str, Any]:
     if target not in viewers and target not in groups: raise ValueError(f'unknown target: {target}')
     members=groups.get(target,[]); evidence=defaultdict(list); summary=defaultdict(int)
     entities=list(_entities(media_root))
-    for entity in entities:
+    for entity in evidence_entities(entities):
         eid=entity.get('id'); viewer_signals=entity.get('viewer_signals') or {}; group_signals=entity.get('group_signals') or {}
         if target in viewers:
             sig=viewer_signals.get(target)

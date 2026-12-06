@@ -22,6 +22,10 @@
     "target": {
       "type": "string",
       "minLength": 1
+    },
+    "season_number": {
+      "type": "integer",
+      "minimum": 0
     }
   }
 }

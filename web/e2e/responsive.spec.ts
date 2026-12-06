@@ -5,6 +5,7 @@ test("desktop primary surface and navigation fit the first viewport", async ({ p
   await page.goto("#/today");
 
   const hero = page.getByTestId("cinema-hero");
+  await expect(hero.or(page.getByTestId("home-empty"))).toBeVisible();
   if (await hero.count()) {
     await expect(hero).toBeVisible();
     await expect(hero.getByRole("heading", { level: 1 })).toBeVisible();

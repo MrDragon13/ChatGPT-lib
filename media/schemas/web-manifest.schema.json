@@ -629,6 +629,12 @@
                 ]
               }
             }
+          },
+          "seasons": {
+            "type": "array",
+            "items": {
+              "$ref": "https://chatgpt-lib.local/schemas/work.schema.json#/$defs/season"
+            }
           }
         }
       }

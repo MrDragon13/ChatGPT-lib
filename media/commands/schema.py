@@ -124,6 +124,7 @@ def parse_command(data: Mapping[str, Any], schema_dir: Path | None = None) -> Me
             creation_context,
             semantic_snapshot,
             MediaEntryPreconditions(expected),
+            data.get("season_number"),
         )
     if operation == "edit_viewing_feedback":
         edits = tuple(
@@ -135,7 +136,8 @@ def parse_command(data: Mapping[str, Any], schema_dir: Path | None = None) -> Me
             )
             for item in data["target_edits"]
         )
-        return EditViewingFeedbackCommand(data["schema_version"], data["operation_id"], _work_ref(data["work_ref"]), edits)
+        expected = data.get("preconditions")
+        return EditViewingFeedbackCommand(data["schema_version"], data["operation_id"], _work_ref(data["work_ref"]), edits, data.get("season_number"), MediaEntryPreconditions(dict(expected["expected_viewer_digests"])) if expected is not None else None)
     if operation == "set_interest":
         return SetInterestCommand(data["schema_version"], data["operation_id"], _work_ref(data["work_ref"]), data["target"], data["state"], data.get("priority"))
     if operation == "add_work":
@@ -159,7 +161,7 @@ def parse_command(data: Mapping[str, Any], schema_dir: Path | None = None) -> Me
             dict(data["analysis"]) if data.get("analysis") is not None else None,
         )
     if operation == "set_semantic_fingerprint":
-        return SetSemanticFingerprintCommand(data["schema_version"], data["operation_id"], _work_ref(data["work_ref"]), tuple(dict(item) for item in data["traits"]))
+        return SetSemanticFingerprintCommand(data["schema_version"], data["operation_id"], _work_ref(data["work_ref"]), tuple(dict(item) for item in data["traits"]), data.get("season_number"))
     if operation == "record_recommendation_interaction":
         return RecordRecommendationInteractionCommand(data["schema_version"], data["operation_id"], data["session_id"], data["target"], _work_ref(data["work_ref"]), data["event"], data.get("note"), data.get("at"))
     if operation == "set_work_similarity":
@@ -185,6 +187,7 @@ def parse_command(data: Mapping[str, Any], schema_dir: Path | None = None) -> Me
             data["schema_version"],
             _work_ref(data["work_ref"]),
             data["target"],
+            data.get("season_number"),
         )
     if operation == "taste_context":
         return TasteContextRequest(data["schema_version"], data["target"], data.get("recent_limit", 10), data.get("representative_limit", 10))

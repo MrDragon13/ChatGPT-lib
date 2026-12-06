@@ -256,3 +256,17 @@ describe("viewing history selector", () => {
     });
   });
 });
+
+it("keeps seasons independent in the selected viewer history and links to the series", () => {
+  const series = work("sample-series");
+  series.seasons = [
+    { number: 2, viewer_signals: { primary: { rating: { score: 9 }, history: [{ at: "2026-10-01T10:00:00Z" }] } } },
+    { number: 4, viewer_signals: { primary: { rating: { score: 6.5 }, history: [{ at: "2026-10-02T10:00:00Z" }] }, partner: { rating: { score: 8 } } } },
+  ];
+  const items = buildHistoryItems(manifest([series]), "primary");
+  expect(items.map((item) => [item.id, item.rating, item.workId])).toEqual([
+    ["sample-series#season-4", 6.5, "sample-series"],
+    ["sample-series#season-2", 9, "sample-series"],
+  ]);
+  expect(buildHistoryItems(manifest([series]), "partner").map((item) => item.rating)).toEqual([8]);
+});

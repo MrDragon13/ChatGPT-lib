@@ -119,6 +119,7 @@ def _work_view(
         "identity": dict(data.get("identity") or {}),
         "metadata": {"external": dict(metadata.get("external") or {})},
         "viewer_signals": dict(data.get("viewer_signals") or {}),
+        **({"seasons": sorted(data["seasons"], key=lambda item: item["number"])} if data.get("seasons") else {}),
         "group_signals": dict(data.get("group_signals") or {}),
         "interest": dict(index_row.get("interest") or {}),
         "traits": list(index_row.get("traits") or []),

@@ -41,6 +41,7 @@ async function openFirstPrimaryDetail(page: Page): Promise<boolean> {
 
 async function expectTodaySurface(page: Page) {
   const hero = page.getByTestId("cinema-hero");
+  await expect(hero.or(page.getByTestId("home-empty"))).toBeVisible();
   if (await hero.count()) {
     await expect(hero).toHaveAttribute("data-motion", "reduced");
     return;

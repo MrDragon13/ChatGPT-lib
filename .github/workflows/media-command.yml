@@ -223,7 +223,7 @@ jobs:
             OPERATION=$(python -c "import json; print(json.load(open('/tmp/media-request.json'))['operation'])")
             case "$OPERATION" in
               record_media_entry)
-                TESTS=(tests/media/test_record_media_entry.py tests/media/test_v6_performance_contract.py tests/media/test_build_index.py tests/media/test_build_profiles.py)
+                TESTS=(tests/media/test_record_media_entry.py tests/media/test_v6_performance_contract.py tests/media/test_season_support.py tests/media/test_build_index.py tests/media/test_build_profiles.py)
                 ;;
               set_inferred_preferences)
                 TESTS=(tests/media/test_inferred_preferences.py tests/media/test_v6_reanalysis_status.py tests/media/test_build_profiles.py)
@@ -232,10 +232,10 @@ jobs:
                 TESTS=(tests/media/test_add_work.py tests/media/test_transaction.py)
                 ;;
               edit_viewing_feedback|set_interest)
-                TESTS=(tests/media/test_mutations.py tests/media/test_transaction.py)
+                TESTS=(tests/media/test_mutations.py tests/media/test_transaction.py tests/media/test_season_support.py)
                 ;;
               set_semantic_fingerprint)
-                TESTS=(tests/media/test_semantic_fingerprint.py tests/media/test_transaction.py)
+                TESTS=(tests/media/test_semantic_fingerprint.py tests/media/test_transaction.py tests/media/test_season_support.py)
                 ;;
               record_recommendation_interaction)
                 TESTS=(tests/media/test_recommendation_interactions.py)

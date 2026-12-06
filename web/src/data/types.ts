@@ -144,12 +144,22 @@ export type WorkSimilarity = {
   provenance: { source: "explicit" | string };
 };
 
+export type WebSeason = {
+  number: number;
+  title?: string | null;
+  release_year?: number | null;
+  episode_count?: number | null;
+  viewer_signals?: Record<string, unknown>;
+  group_signals?: Record<string, unknown>;
+};
+
 export type WebWork = {
   id: string;
   identity: WorkIdentity;
   metadata: { external: Record<string, unknown> };
   viewer_signals: Record<string, unknown>;
   group_signals: Record<string, unknown>;
+  seasons?: WebSeason[];
   interest: Record<string, unknown>;
   traits: string[];
   semantic_fingerprint?: SemanticTrait[];

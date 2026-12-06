@@ -12,6 +12,7 @@ from media.domain.digests import (
     compute_vocabulary_digest,
 )
 from media.domain.errors import CommandValidationError, NotFoundError, ProviderUnavailableError
+from media.domain.seasons import find_season, replace_season
 from media.providers.base import MetadataProvider, ProviderCandidate
 from media.repository.yaml_repo import YamlRepository
 from media.service.enrich import make_work_id
@@ -76,6 +77,19 @@ def _assert_provider_identity(command: RecordMediaEntryCommand, provider_identit
             raise CommandValidationError("provider identity contradicts work_ref")
 
 
+def _apply_scoped_updates(repo, document, command, *, now, check_preconditions):
+    number = command.season_number
+    scope = document if number is None else (find_season(document, number) or {"number": number})
+    if check_preconditions:
+        _validate_viewer_preconditions(scope, command)
+    updated, changed, targets = apply_feedback_updates(
+        repo, scope, command.target_updates, now=now, event_id=command.idempotency_key,
+    )
+    if number is not None:
+        updated = replace_season(document, updated, _date(now)) if changed else dict(document)
+    return updated, changed, targets
+
+
 def plan_record_media_entry(
     repo: YamlRepository,
     command: RecordMediaEntryCommand,
@@ -91,13 +105,8 @@ def plan_record_media_entry(
     if record is not None:
         if command.create_if_missing and command.creation_context is not None:
             _assert_provider_identity(command, record.data.get("identity") or {})
-        _validate_viewer_preconditions(record.data, command)
-        document, changed, targets = apply_feedback_updates(
-            repo,
-            record.data,
-            command.target_updates,
-            now=now,
-            event_id=command.idempotency_key,
+        document, changed, targets = _apply_scoped_updates(
+            repo, record.data, command, now=now, check_preconditions=True,
         )
         path = str(record.path.relative_to(repo.media_root.parent)).replace("\\", "/")
         return MutationPlan(
@@ -149,12 +158,8 @@ def plan_record_media_entry(
         "algorithm_version": algorithm_version,
     }
 
-    document, changed, targets = apply_feedback_updates(
-        repo,
-        document,
-        command.target_updates,
-        now=now,
-        event_id=command.idempotency_key,
+    document, changed, targets = _apply_scoped_updates(
+        repo, document, command, now=now, check_preconditions=False,
     )
     if not changed:
         raise CommandValidationError("new work media entry must contain a material canonical update")

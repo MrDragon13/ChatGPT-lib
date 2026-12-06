@@ -25,25 +25,42 @@ def filter_eligible_candidate_rows(
     members = groups.get(target, [])
     result: list[dict[str, Any]] = []
     for row in rows:
-        runtime = row.get("runtime_min")
-        if runtime_max is not None and runtime is not None and runtime > runtime_max:
-            continue
-
         interest = (row.get("interest") or {}).get(target) or {}
         if not include_not_interested and interest.get("state") == "not_interested":
             continue
 
         viewer = row.get("viewer") or {}
-        if only_unwatched:
-            if target in viewers:
-                if (viewer.get(target) or {}).get("viewing") == "watched":
+        whole_watched = ((viewer.get(target) or {}).get("viewing") == "watched" if target in viewers else bool(members) and all(
+            (viewer.get(member) or {}).get("viewing") == "watched" for member in members
+        ))
+        # A series already started is not a new whole-series recommendation.
+        # Only an explicitly known unwatched season can stand for its continuation.
+        if only_unwatched and row.get("seasons"):
+            selected = [target] if target in viewers else members
+            seasons = row["seasons"]
+            has_watched = any(
+                (season.get("viewer", {}).get(member) or {}).get("viewing") in {"watched", "partial", "dropped"}
+                for season in seasons for member in selected
+            )
+            if has_watched or whole_watched:
+                known = [
+                    season for season in seasons
+                    if all((season.get("viewer", {}).get(member) or {}).get("viewing") != "watched" for member in selected)
+                    and any((season.get("viewer", {}).get(member) or {}).get("viewing") == "unwatched" for member in selected)
+                ]
+                if not known:
                     continue
-            elif members and all(
-                (viewer.get(member) or {}).get("viewing") == "watched"
-                for member in members
-            ):
-                continue
-
+                season = min(known, key=lambda item: item["number"])
+                row = {**row, "season_number": season["number"],
+                       "title_ru": f'{row.get("title_ru") or row.get("title_original") or row["id"]} — сезон {season["number"]}',
+                       "year": season.get("release_year"), "traits": season.get("traits") or [],
+                       "runtime_min": None, "viewer": season.get("viewer") or {},
+                       "groups": season.get("groups") or {}}
+        if only_unwatched and whole_watched and "season_number" not in row:
+            continue
+        runtime = row.get("runtime_min")
+        if runtime_max is not None and runtime is not None and runtime > runtime_max:
+            continue
         result.append(row)
 
     return result

@@ -49,6 +49,7 @@ export type WorkDetailModel = {
   cast: DetailPerson[];
   activeSignal: DetailSignal | null;
   signals: Record<TargetId, DetailSignal | null>;
+  seasons?: { number: number; title: string | null; signals: Record<TargetId, DetailSignal | null> }[];
   fingerprint: DetailFingerprintTrait[];
   similarities: DetailSimilarity[];
   externalRating: number | null;
@@ -88,10 +89,10 @@ function people(value: unknown): DetailPerson[] {
   });
 }
 
-function signalFor(work: WebWork, manifest: WebManifest, target: TargetId): DetailSignal | null {
+function signalFor(work: { viewer_signals?: Record<string, unknown>; group_signals?: Record<string, unknown> }, manifest: WebManifest, target: TargetId): DetailSignal | null {
   const source = manifest.targets.viewers.includes(target)
-    ? record(work.viewer_signals[target])
-    : record(work.group_signals[target]);
+    ? record(work.viewer_signals?.[target])
+    : record(work.group_signals?.[target]);
   if (!source) return null;
 
   return {
@@ -199,6 +200,7 @@ export function buildWorkDetailView(
     cast: people(external.main_cast),
     activeSignal: signals[activeTarget] ?? null,
     signals,
+    seasons: (work.seasons ?? []).map((season) => ({ number: season.number, title: season.title ?? null, signals: Object.fromEntries(targets.map((target) => [target, signalFor(season, manifest, target)])) })),
     fingerprint: fingerprintFor(work, manifest),
     similarities: similaritiesFor(work, manifest, activeTarget),
     externalRating: numberValue(tmdbMetric?.score),

@@ -155,3 +155,23 @@ describe("work detail", () => {
     expect(screen.queryByTestId("future-edit-boundary")).not.toBeInTheDocument();
   });
 });
+
+
+it("renders an independent season rating without filling the whole series rating", () => {
+  const item = work({
+    identity: { format: "series", title_ru: "Пример" },
+    viewer_signals: {},
+    group_signals: {},
+    seasons: [{ number: 4, viewer_signals: { primary: {
+      viewing: { status: "watched" }, rating: { score: 6.5 },
+      feedback: { summary: "Отзыв только о четвёртом сезоне." },
+    } } }],
+  });
+  const view = buildWorkDetailView(manifest(item), item.id, "primary")!;
+  expect(view.activeSignal).toBeNull();
+  expect(view.seasons?.[0]?.signals.primary?.rating).toBe(6.5);
+  render(<WorkDetailView view={view} activeTarget="primary" />);
+  expect(screen.getByRole("heading", { name: "Сезоны" })).toBeInTheDocument();
+  expect(screen.getByText("6.5/10")).toBeInTheDocument();
+  expect(screen.getByText("Отзыв только о четвёртом сезоне.")).toBeInTheDocument();
+});

@@ -121,6 +121,7 @@ def build_recommend_context(media_root: Path, request: RecommendContextRequest) 
             }
         public = {
             "id": row["id"],
+            **({"season_number": row["season_number"]} if "season_number" in row else {}),
             "title_original": row.get("title_original"),
             "title_ru": row.get("title_ru"),
             "year": row.get("year"),

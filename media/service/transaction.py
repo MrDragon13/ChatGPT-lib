@@ -67,6 +67,8 @@ def _record_media_entry_request_digest(command: RecordMediaEntryCommand) -> str:
     payload = asdict(command)
     payload.pop("operation_id", None)
     payload.pop("preconditions", None)
+    if payload.get("season_number") is None:
+        payload.pop("season_number", None)  # Preserve pre-season receipt digests.
     payload["operation"] = "record_media_entry"
     encoded = json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
     return "sha256:" + hashlib.sha256(encoded).hexdigest()

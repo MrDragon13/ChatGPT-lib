@@ -6,7 +6,8 @@ from typing import Any, Mapping
 
 from media.domain.changeset import MutationPlan
 from media.domain.commands import EditViewingFeedbackCommand, SetInterestCommand
-from media.domain.digests import is_material_evidence_change
+from media.domain.digests import compute_viewer_digest, is_material_evidence_change
+from media.domain.seasons import find_season, replace_season
 from media.domain.errors import CommandValidationError
 from media.domain.types import TargetEdit, TargetUpdate
 from media.repository.yaml_repo import YamlRepository
@@ -65,7 +66,7 @@ def _validate_target_edit(kind: str, edit: TargetEdit) -> None:
         raise CommandValidationError("group targets cannot carry viewing state")
 
 
-def apply_feedback_edits(repo: YamlRepository, document: Mapping[str, Any], edits: tuple[TargetEdit, ...], *, now: datetime | None = None) -> tuple[dict[str, Any], bool, set[str]]:
+def apply_feedback_edits(repo: YamlRepository, document: Mapping[str, Any], edits: tuple[TargetEdit, ...], *, now: datetime | None = None, event_id: str | None = None) -> tuple[dict[str, Any], bool, set[str]]:
     doc=copy.deepcopy(dict(document)); changed=False; touched_targets:set[str]=set()
     for edit in edits:
         kind=resolve_target_kind(repo,edit.target); _validate_target_edit(kind,edit)
@@ -76,7 +77,7 @@ def apply_feedback_edits(repo: YamlRepository, document: Mapping[str, Any], edit
                 del signals[edit.target]; changed=True; touched_targets.add(edit.target)
             if not signals: doc.pop(container_key,None)
             continue
-        signal=copy.deepcopy(existing or {}); previous={}; current={}; component_changed=False
+        signal=copy.deepcopy(existing or {}); before_signal=copy.deepcopy(signal); previous={}; current={}; component_changed=False
         for key,value in edit.set_values.items():
             incoming=copy.deepcopy(dict(value))
             if key in signal: previous[key]=copy.deepcopy(signal[key])
@@ -86,13 +87,29 @@ def apply_feedback_edits(repo: YamlRepository, document: Mapping[str, Any], edit
             if key not in signal: continue
             previous[key]=copy.deepcopy(signal[key]); signal.pop(key,None); current[key]=None; component_changed=True
         if component_changed:
-            signal.setdefault("history",[]).append({"at":_at(now),"previous":previous,"current":current}); signals[edit.target]=signal; changed=True; touched_targets.add(edit.target)
+            entry={"at":_at(now),"previous":previous,"current":current}
+            if event_id is not None:
+                entry.update(event_id=event_id, material_evidence=is_material_evidence_change(before_signal,signal))
+            signal.setdefault("history",[]).append(entry); signals[edit.target]=signal; changed=True; touched_targets.add(edit.target)
     if changed: doc.setdefault("provenance",{})["updated_at"]=_date(now)
     return doc,changed,touched_targets
 
 
 def plan_edit_viewing_feedback(repo: YamlRepository, command: EditViewingFeedbackCommand, *, now: datetime | None = None) -> MutationPlan:
-    record=resolve_work(repo,command.work_ref); doc,changed,touched_targets=apply_feedback_edits(repo,record.data,command.target_edits,now=now); path=str(record.path.relative_to(repo.media_root.parent)).replace("\\","/")
+    record=resolve_work(repo,command.work_ref)
+    scope=record.data
+    if command.season_number is not None:
+        scope=find_season(record.data,command.season_number)
+        if scope is None:
+            raise CommandValidationError("season not found; record it first")
+        expected=command.preconditions.expected_viewer_digests if command.preconditions else {}
+        for edit in command.target_edits:
+            if expected.get(edit.target)!=compute_viewer_digest(scope,edit.target):
+                raise CommandValidationError(f"season viewer digest mismatch for {edit.target}")
+    doc,changed,touched_targets=apply_feedback_edits(repo,scope,command.target_edits,now=now,event_id=command.operation_id if command.season_number is not None else None)
+    if command.season_number is not None:
+        doc=replace_season(record.data,doc,_date(now)) if changed else dict(record.data)
+    path=str(record.path.relative_to(repo.media_root.parent)).replace("\\","/")
     return MutationPlan(command.operation_id,"edit_viewing_feedback",(record.id,) if changed else (),{path:doc} if changed else {},tuple(sorted(f"viewer:{target}" for target in touched_targets)) if changed else ())
 
 
