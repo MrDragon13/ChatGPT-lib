@@ -1,0 +1,17 @@
+{
+  "applied_at": "2026-12-06T20:16:28.389702+00:00",
+  "changed_entities": [
+    "the-imitation-game-2014"
+  ],
+  "changed_files": [
+    "media/data/works/the-imitation-game-2014.yaml",
+    "media/generated/index.jsonl",
+    ".media/operations/6c8c0bfa-8d0d-4c64-94da-a3f210f7c105.json"
+  ],
+  "details": {
+    "work_id": "the-imitation-game-2014"
+  },
+  "operation": "set_semantic_fingerprint",
+  "operation_id": "6c8c0bfa-8d0d-4c64-94da-a3f210f7c105",
+  "status": "applied"
+}
