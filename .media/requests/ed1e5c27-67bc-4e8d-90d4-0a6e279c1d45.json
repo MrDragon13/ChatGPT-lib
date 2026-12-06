@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "operation_id": "ed1e5c27-67bc-4e8d-90d4-0a6e279c1d45",
+  "operation": "add_work",
+  "work_ref": {
+    "tmdb_media_type": "movie",
+    "tmdb_id": 205596,
+    "title": "The Imitation Game",
+    "year": 2014
+  }
+}
