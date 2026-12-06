@@ -103,3 +103,41 @@ def test_fetch_work_reports_unmapped_genre_ids_without_emitting_unknown_terms():
     metadata = TMDBProvider("token", request_json=request_json).fetch_work("movie", 329865)
     assert metadata.external["genres"] == ["genre.science_fiction", "genre.drama"]
     assert metadata.unmapped_genre_ids == (10749,)
+
+
+def test_detail_media_selects_russian_trailer_and_real_images():
+    def request(url, headers):
+        assert "images" in url and "videos" in url
+        assert "include_image_language=" in url and "include_video_language=" in url
+        return {
+            "id": 329865, "title": "Прибытие", "original_title": "Arrival",
+            "release_date": "2016-11-10", "backdrop_path": "/hero.jpg",
+            "credits": {"cast": [{"id": 1, "name": "Amy Adams", "character": "Louise", "profile_path": "/portrait.jpg"}]},
+            "images": {"backdrops": [
+                {"file_path": "/hero.jpg", "iso_639_1": None},
+                {"file_path": "/still.jpg", "iso_639_1": None},
+                {"file_path": "/still.jpg", "iso_639_1": None},
+                {"file_path": "/logo.jpg", "iso_639_1": "en"},
+                {"file_path": "https://bad.example/x.jpg"},
+            ]},
+            "videos": {"results": [
+                {"site": "YouTube", "type": "Trailer", "key": "english0001", "iso_639_1": "en", "official": True},
+                {"site": "YouTube", "type": "Trailer", "key": "russian0001", "iso_639_1": "ru", "official": False},
+                {"site": "YouTube", "type": "Teaser", "key": "russian0002", "iso_639_1": "ru", "official": True},
+                {"site": "YouTube", "type": "Trailer", "key": "../invalid", "iso_639_1": "ru", "official": True},
+            ]},
+        }
+    external = TMDBProvider("token", request_json=request).fetch_work("movie", 329865).external
+    assert external["main_cast"][0]["profile_path"] == "/portrait.jpg"
+    assert external["assets"]["gallery"] == [{"provider": "tmdb", "path": "/still.jpg"}]
+    assert external["assets"]["trailer"] == {"provider": "youtube", "key": "russian0001", "language": "ru"}
+
+
+def test_detail_media_falls_back_to_english_and_omits_missing_assets():
+    def request(url, headers):
+        return {"title": "Arrival", "credits": {"cast": [{"name": "Amy Adams"}]},
+                "videos": {"results": [{"site": "YouTube", "type": "Trailer", "key": "english0001", "iso_639_1": "en", "official": True}]}}
+    external = TMDBProvider("token", request_json=request).fetch_work("movie", 329865).external
+    assert "profile_path" not in external["main_cast"][0]
+    assert "gallery" not in external["assets"]
+    assert external["assets"]["trailer"]["language"] == "en"

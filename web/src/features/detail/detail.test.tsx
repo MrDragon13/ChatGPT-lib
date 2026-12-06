@@ -175,3 +175,19 @@ it("renders an independent season rating without filling the whole series rating
   expect(screen.getByText("6.5/10")).toBeInTheDocument();
   expect(screen.getByText("Отзыв только о четвёртом сезоне.")).toBeInTheDocument();
 });
+
+
+it("renders real portraits, gallery and a language-labelled trailer without loading the player before a click", () => {
+  const item = work({ metadata: { external: {
+    main_cast: [{ name: "Эми Адамс", character: "Louise", profile_path: "/amy.jpg" }, { name: "Другой актёр" }],
+    assets: { gallery: [{ provider: "tmdb", path: "/still.jpg" }], trailer: { provider: "youtube", key: "russian0001", language: "ru" } },
+  } } });
+  const view = buildWorkDetailView(manifest(item), item.id, "primary")!;
+  const { container } = render(<WorkDetailView view={view} activeTarget="primary" />);
+  expect(view.cast[0].portraitUrl).toContain("/w185/amy.jpg");
+  expect(screen.getByText("Другой актёр")).toBeInTheDocument();
+  expect(screen.getByRole("heading", { name: "Кадры и трейлер" })).toBeInTheDocument();
+  expect(screen.getByRole("link", { name: "Открыть кадр 1" })).toHaveAttribute("href", "https://image.tmdb.org/t/p/w1280/still.jpg");
+  expect(screen.getByRole("link", { name: "Трейлер на YouTube (русский)" })).toHaveAttribute("href", "https://www.youtube.com/watch?v=russian0001");
+  expect(container.querySelector("iframe")).toBeNull();
+});
