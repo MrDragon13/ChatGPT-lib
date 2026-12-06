@@ -1,0 +1,17 @@
+{
+  "applied_at": "2026-12-06T19:49:21.825116+00:00",
+  "changed_entities": [
+    "arrival-2016"
+  ],
+  "changed_files": [
+    "media/data/works/arrival-2016.yaml",
+    "media/generated/index.jsonl",
+    ".media/operations/e0f3f082-1775-4998-98e8-bba8f1329631.json"
+  ],
+  "details": {
+    "work_id": "arrival-2016"
+  },
+  "operation": "set_semantic_fingerprint",
+  "operation_id": "e0f3f082-1775-4998-98e8-bba8f1329631",
+  "status": "applied"
+}
