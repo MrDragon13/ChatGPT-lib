@@ -1,0 +1,23 @@
+{
+  "applied_at": "2026-12-06T20:04:03.183616+00:00",
+  "changed_entities": [
+    "the-franchise-2024"
+  ],
+  "changed_files": [
+    "media/data/works/the-franchise-2024.yaml",
+    "media/generated/index.jsonl",
+    "media/generated/profiles/couple.yaml",
+    "media/generated/profiles/partner.yaml",
+    "media/generated/profiles/primary.yaml",
+    ".media/operations/b63d1442-8eb4-4bd0-9f31-c7856de8a902.json"
+  ],
+  "details": {
+    "created": true,
+    "work_id": "the-franchise-2024"
+  },
+  "idempotency_key": "4df1616c-3a2f-4b8c-9121-c8114ef375b0",
+  "operation": "record_media_entry",
+  "operation_id": "b63d1442-8eb4-4bd0-9f31-c7856de8a902",
+  "request_digest": "sha256:7841808d9e98928e53828c1a088f6ae5edcd9e3e664b73abe2cf95a58d82b2a3",
+  "status": "applied"
+}
