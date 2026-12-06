@@ -141,3 +141,45 @@ metadata:
 provenance:
   created_at: '2026-12-06'
   updated_at: '2026-12-06'
+viewer_signals:
+  primary:
+    viewing: &id001
+      status: watched
+    rating: &id002
+      score: 8.5
+      source: explicit
+      confidence: exact
+    reaction: &id003
+      value: liked
+      source: explicit
+      confidence: high
+    feedback: &id004
+      summary: 8,5/10. Красивые гонки и машины, Кристиан Бейл и Мэтт Деймон отлично
+        сыграли. Хотя понятно, что это художественная адаптация, саму историю было
+        интересно узнать.
+      signals:
+      - term: visuals.strong
+        sentiment: positive
+        strength: 3
+        source: explicit
+        confidence: high
+      - term: action.strong
+        sentiment: positive
+        strength: 2
+        source: explicit
+        confidence: high
+      - term: entertainment.engaging
+        sentiment: positive
+        strength: 2
+        source: explicit
+        confidence: high
+    history:
+    - at: '2026-12-06T20:01:42.065748Z'
+      previous: {}
+      current:
+        viewing: *id001
+        rating: *id002
+        reaction: *id003
+        feedback: *id004
+      event_id: 4d1e7060-c88c-42d7-a13a-5f30c8d6ca24
+      material_evidence: true
