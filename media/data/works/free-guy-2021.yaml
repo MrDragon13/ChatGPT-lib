@@ -1,0 +1,109 @@
+schema_version: 4
+id: free-guy-2021
+entity_type: work
+identity:
+  format: movie
+  title_original: Free Guy
+  title_ru: Главный герой
+  year: 2021
+  release_date: '2021-08-11'
+  external_ids:
+    tmdb:
+      media_type: movie
+      id: 550988
+    imdb: tt6264654
+metadata:
+  external:
+    genres:
+    - genre.comedy
+    - genre.adventure
+    - genre.science_fiction
+    runtime_min: 115
+    original_language: en
+    countries:
+    - US
+    production_status: completed
+    synopsis_short: У сотрудника крупного банка всё идёт по накатанной, пока однажды
+      он не выясняет, что окружающий его мир — это часть огромной видеоигры, а сам
+      он в ней — всего лишь второстепенный персонаж. Хватит ли у него духу переписать
+      свой код, обратить на себя внимание прекрасной девушки и, наконец, спасти мир?
+      Одним словом, получится ли из него главный герой?
+    directors:
+    - name: Шон Леви
+      external_ids:
+        tmdb: 17825
+    writers:
+    - name: Мэтт Либерман
+      external_ids:
+        tmdb: 99363
+    - name: Зак Пенн
+      external_ids:
+        tmdb: 11011
+    main_cast:
+    - name: Райан Рейнольдс
+      character: Guy
+      external_ids:
+        tmdb: 10859
+    - name: Джоди Комер
+      character: Millie Rusk / Molotovgirl
+      external_ids:
+        tmdb: 1388593
+    - name: Лил Рел Ховери
+      character: Buddy
+      external_ids:
+        tmdb: 1488961
+    - name: Джо Кири
+      character: Keys
+      external_ids:
+        tmdb: 1467219
+    - name: Уткараш Амбудкар
+      character: Mouser
+      external_ids:
+        tmdb: 929511
+    - name: Тайка Вайтити
+      character: Antwan
+      external_ids:
+        tmdb: 55934
+    - name: Ченнинг Татум
+      character: Revenjamin Buttons
+      external_ids:
+        tmdb: 38673
+    - name: Аарон В Рид
+      character: Dude
+      external_ids:
+        tmdb: 3158217
+    - name: Britne Oldford
+      character: Barista
+      external_ids:
+        tmdb: 543523
+    - name: Camille Kostek
+      character: Bombshell
+      external_ids:
+        tmdb: 2128152
+    - name: Mark Lainer
+      character: Hostage
+      external_ids:
+        tmdb: 1996565
+    - name: Mike Devine
+      character: Officer Johnny
+      external_ids:
+        tmdb: 3158223
+    assets:
+      poster:
+        provider: tmdb
+        path: /qJZ3UeKAOgz2kFVJPZZFzLtn1Qk.jpg
+      backdrop:
+        provider: tmdb
+        path: /rOJb0yQOCny0bPjg8bCLw8DyAD7.jpg
+    external_metrics:
+      tmdb:
+        score: 7.419
+        votes: 10454
+        observed_at: '2026-12-06'
+    provenance:
+      provider: tmdb
+      provider_id: 550988
+      fetched_at: '2026-12-06T19:47:22.041894Z'
+provenance:
+  created_at: '2026-12-06'
+  updated_at: '2026-12-06'

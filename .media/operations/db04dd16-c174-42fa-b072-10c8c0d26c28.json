@@ -1,0 +1,17 @@
+{
+  "applied_at": "2026-12-06T19:47:24.147953+00:00",
+  "changed_entities": [
+    "free-guy-2021"
+  ],
+  "changed_files": [
+    "media/data/works/free-guy-2021.yaml",
+    "media/generated/index.jsonl",
+    "media/generated/profiles/couple.yaml",
+    "media/generated/profiles/partner.yaml",
+    "media/generated/profiles/primary.yaml",
+    ".media/operations/db04dd16-c174-42fa-b072-10c8c0d26c28.json"
+  ],
+  "operation": "add_work",
+  "operation_id": "db04dd16-c174-42fa-b072-10c8c0d26c28",
+  "status": "applied"
+}
