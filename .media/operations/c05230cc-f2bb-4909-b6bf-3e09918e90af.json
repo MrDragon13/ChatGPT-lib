@@ -1,0 +1,14 @@
+{
+  "applied_at": "2026-12-06T21:06:12.098426+00:00",
+  "changed_entities": [
+    "love-death-robots-2019"
+  ],
+  "changed_files": [
+    "media/data/works/love-death-robots-2019.yaml",
+    "media/generated/index.jsonl",
+    ".media/operations/c05230cc-f2bb-4909-b6bf-3e09918e90af.json"
+  ],
+  "operation": "edit_viewing_feedback",
+  "operation_id": "c05230cc-f2bb-4909-b6bf-3e09918e90af",
+  "status": "applied"
+}
