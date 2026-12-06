@@ -1,0 +1,22 @@
+{
+  "applied_at": "2026-12-06T20:01:14.889972+00:00",
+  "changed_entities": [
+    "free-guy-2021"
+  ],
+  "changed_files": [
+    "media/data/works/free-guy-2021.yaml",
+    "media/generated/index.jsonl",
+    "media/generated/profiles/couple.yaml",
+    "media/generated/profiles/primary.yaml",
+    ".media/operations/ef409d19-d91c-4f69-8c4a-86b63cde9f50.json"
+  ],
+  "details": {
+    "created": false,
+    "work_id": "free-guy-2021"
+  },
+  "idempotency_key": "be72d29a-2d70-4c5f-9f4d-df33c6769740",
+  "operation": "record_media_entry",
+  "operation_id": "ef409d19-d91c-4f69-8c4a-86b63cde9f50",
+  "request_digest": "sha256:27ed57158de09d7d66dfe1e44958692731288c3b7c25cded3154b0085eac4da2",
+  "status": "applied"
+}

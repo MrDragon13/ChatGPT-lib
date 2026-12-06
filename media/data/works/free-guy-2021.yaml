@@ -133,3 +133,45 @@ metadata:
 provenance:
   created_at: '2026-12-06'
   updated_at: '2026-12-06'
+viewer_signals:
+  primary:
+    viewing: &id001
+      status: watched
+    rating: &id002
+      score: 8
+      source: explicit
+      confidence: exact
+    reaction: &id003
+      value: liked
+      source: explicit
+      confidence: high
+    feedback: &id004
+      summary: Хороший весёлый фильм в фирменном стиле Райана Рейнольдса, с большим
+        количеством отсылок к гик-культуре. Как фильм на вечер — идеален, но сомневаюсь,
+        что когда-нибудь специально буду его пересматривать. 8/10.
+      signals:
+      - term: tone.light
+        sentiment: positive
+        strength: 3
+        source: explicit
+        confidence: high
+      - term: entertainment.engaging
+        sentiment: positive
+        strength: 3
+        source: explicit
+        confidence: high
+      - term: genre.comedy
+        sentiment: positive
+        strength: 2
+        source: explicit
+        confidence: high
+    history:
+    - at: '2026-12-06T20:01:13.491206Z'
+      previous: {}
+      current:
+        viewing: *id001
+        rating: *id002
+        reaction: *id003
+        feedback: *id004
+      event_id: be72d29a-2d70-4c5f-9f4d-df33c6769740
+      material_evidence: true
