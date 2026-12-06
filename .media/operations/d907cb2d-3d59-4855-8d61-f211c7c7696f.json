@@ -1,0 +1,17 @@
+{
+  "applied_at": "2026-12-06T19:47:49.124151+00:00",
+  "changed_entities": [
+    "moneyball-2011"
+  ],
+  "changed_files": [
+    "media/data/works/moneyball-2011.yaml",
+    "media/generated/index.jsonl",
+    "media/generated/profiles/couple.yaml",
+    "media/generated/profiles/partner.yaml",
+    "media/generated/profiles/primary.yaml",
+    ".media/operations/d907cb2d-3d59-4855-8d61-f211c7c7696f.json"
+  ],
+  "operation": "add_work",
+  "operation_id": "d907cb2d-3d59-4855-8d61-f211c7c7696f",
+  "status": "applied"
+}
