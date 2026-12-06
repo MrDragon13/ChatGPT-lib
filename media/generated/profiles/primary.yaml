@@ -279,9 +279,9 @@ affinities:
       confidence: high
       weight: 2.7
   entertainment.engaging:
-    score: 0.727273
+    score: 0.73913
     confidence: high
-    evidence_count: 19
+    evidence_count: 20
     evidence:
     - entity_id: backrooms-2026
       source_target: primary
@@ -356,6 +356,14 @@ affinities:
       confidence: high
       weight: 2.7
     - entity_id: intouchables-2011
+      source_target: primary
+      source_kind: feedback
+      sentiment: positive
+      strength: 2
+      source: explicit
+      confidence: high
+      weight: 1.8
+    - entity_id: love-death-robots-2019
       source_target: primary
       source_kind: feedback
       sentiment: positive
@@ -753,9 +761,9 @@ affinities:
       trait_confidence: exact
       weight: 0.25
   genre.science_fiction:
-    score: 0.978306
+    score: 0.978722
     confidence: high
-    evidence_count: 14
+    evidence_count: 15
     evidence:
     - entity_id: backrooms-2026
       source_target: primary
@@ -819,6 +827,15 @@ affinities:
       trait_source: external_source
       trait_confidence: exact
       weight: 0.5
+    - entity_id: love-death-robots-2019
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.0
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: external_source
+      trait_confidence: high
+      weight: 0.225
     - entity_id: minority-report-2002
       source_target: primary
       source_kind: feedback
@@ -1765,9 +1782,9 @@ affinities:
       trait_confidence: high
       weight: 0.129094
   visuals.strong:
-    score: 0.674797
+    score: 0.677419
     confidence: high
-    evidence_count: 17
+    evidence_count: 18
     evidence:
     - entity_id: deja-vu-2006
       source_target: primary
@@ -1852,6 +1869,15 @@ affinities:
       source: explicit
       confidence: high
       weight: 2.7
+    - entity_id: love-death-robots-2019
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.0
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.225
     - entity_id: masters-of-the-universe-2026
       source_target: primary
       source_kind: feedback
@@ -2005,8 +2031,8 @@ rules:
   confidence: exact
 constraints: []
 summary:
-  ratings_count: 23
-  reactions_count: 18
+  ratings_count: 24
+  reactions_count: 19
   relations_count: 0
   viewing_count: 23
 evidence:
@@ -2228,7 +2254,7 @@ inferred_preferences:
 reanalysis:
   target: primary
   threshold: 5
-  outstanding_count: 5
+  outstanding_count: 6
   due: true
   checkpoint_valid: true
-  current_evidence_digest: sha256:47cc43c26ec4ab2d3e16638ed025249f5127d5b0ef1b8b6028c352cc1332e0da
+  current_evidence_digest: sha256:66423b9f69a9d5612207176c30713754cc4f1ff5fc402f7165f1d49edc7a3127

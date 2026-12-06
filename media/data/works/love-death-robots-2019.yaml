@@ -85,17 +85,42 @@ viewer_signals:
             слабый сезон антологии.
       current:
         feedback: null
+    - at: '2026-12-06T21:18:40.540347Z'
+      previous: {}
+      current:
+        rating: &id001
+          score: 8
+          source: explicit
+          confidence: exact
+        reaction: &id002
+          value: liked
+          source: explicit
+          confidence: high
+        feedback: &id003
+          summary: 'В целом положительное впечатление от сериала: было много интересных,
+            прикольных эпизодов. Общая оценка антологии — 8/10.'
+          signals:
+          - term: entertainment.engaging
+            sentiment: positive
+            strength: 2
+            source: explicit
+            confidence: high
+      event_id: f5bab580-b13c-437d-a6aa-d782fa219007
+      material_evidence: true
+    rating: *id001
+    reaction: *id002
+    feedback: *id003
 seasons:
 - number: 4
   viewer_signals:
     primary:
-      viewing: &id001
+      viewing: &id004
         status: watched
-      rating: &id002
+      rating: &id005
         score: 6.5
         source: explicit
         confidence: exact
-      feedback: &id003
+      feedback: &id006
         summary: Четвёртый сезон «Любовь, смерть и роботы» просмотрен полностью. Оценка
           именно четвёртого сезона — 6,5/10, не оценка сериала в целом. Из всех эпизодов
           понравились только «Паучья роза», «Другая большая штука», «Голгофа», «Крик
@@ -106,8 +131,8 @@ seasons:
       - at: '2026-12-06T21:05:18.669082Z'
         previous: {}
         current:
-          viewing: *id001
-          rating: *id002
-          feedback: *id003
+          viewing: *id004
+          rating: *id005
+          feedback: *id006
         event_id: 1c22edb9-9d26-490e-8a01-d88074a720e4
         material_evidence: true
