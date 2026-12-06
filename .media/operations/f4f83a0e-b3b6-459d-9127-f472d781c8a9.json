@@ -1,0 +1,17 @@
+{
+  "applied_at": "2026-12-06T19:45:34.445829+00:00",
+  "changed_entities": [
+    "preferences:primary"
+  ],
+  "changed_files": [
+    "media/generated/profiles/primary.yaml",
+    "media/preferences/inferred/primary.yaml",
+    ".media/operations/f4f83a0e-b3b6-459d-9127-f472d781c8a9.json"
+  ],
+  "details": {
+    "target": "primary"
+  },
+  "operation": "set_inferred_preferences",
+  "operation_id": "f4f83a0e-b3b6-459d-9127-f472d781c8a9",
+  "status": "applied"
+}

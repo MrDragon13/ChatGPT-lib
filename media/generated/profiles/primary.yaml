@@ -1623,9 +1623,9 @@ evidence:
   entity_count: 18
 inferred_preferences:
 - id: rich-science-fiction
-  statement: 'Сильный интерес к качественно реализованной научной фантастике: оригинальные
-    технологические идеи, продуманный мир, увлекательная история и убедительная внутренняя
-    логика важнее одного жанрового ярлыка.'
+  statement: Особенно ценит продуманные научно-фантастические миры, убедительные технологические
+    идеи и внутреннюю логику. Одного интересного допущения недостаточно, если реализация
+    поверхностна.
   affinity: 0.91
   confidence: high
   terms:
@@ -1638,19 +1638,15 @@ inferred_preferences:
   - entity_id: ready-player-one-2018
     kind: explicit_feedback
     source_target: primary
-  - entity_id: edge-of-tomorrow-2014
-    kind: rating_correlation
-    source_target: primary
-  - entity_id: project-hail-mary-2026
-    kind: rating_correlation
+  - entity_id: source-code-2011
+    kind: explicit_feedback
     source_target: primary
   - entity_id: backrooms-2026
-    kind: rating_correlation
+    kind: explicit_feedback
     source_target: primary
 - id: cinematic-action-choreography
-  statement: 'Очень высоко ценит стильную постановку экшена: качественную хореографию
-    драк и стрельбы, ракурсы, ритм и визуальную цельность. Сцены «Эквилибриума» служат
-    личным эталоном.'
+  statement: 'Высоко ценит стильный, тщательно поставленный экшен: хореографию, ракурсы,
+    визуальную цельность и темп. «Эквилибриум» служит личным ориентиром.'
   affinity: 0.95
   confidence: high
   terms:
@@ -1663,12 +1659,9 @@ inferred_preferences:
   - entity_id: edge-of-tomorrow-2014
     kind: explicit_feedback
     source_target: primary
-  - entity_id: ready-player-one-2018
-    kind: rating_correlation
-    source_target: primary
 - id: witty-problem-solving
-  statement: Любит изобретательных героев, последовательно решающих трудные задачи,
-    и остроумный ненавязчивый юмор, который поддерживает интересный сюжет.
+  statement: Любит изобретательных героев, которые последовательно решают сложные
+    задачи, и остроумный юмор, естественно встроенный в историю.
   affinity: 0.9
   confidence: high
   terms:
@@ -1682,10 +1675,10 @@ inferred_preferences:
     kind: explicit_feedback
     source_target: primary
 - id: time-loop-narratives
-  statement: Привлекают хорошо реализованные временные петли, встроенные в интригу
-    и развитие истории.
+  statement: 'Временные петли и расследования с играми со временем привлекают, но
+    не гарантируют высокий балл: глубина и развитие истории остаются важны.'
   affinity: 0.75
-  confidence: medium
+  confidence: high
   terms:
   - narrative.time_loop
   - story.intrigue
@@ -1696,10 +1689,13 @@ inferred_preferences:
   - entity_id: deja-vu-2006
     kind: explicit_feedback
     source_target: primary
+  - entity_id: source-code-2011
+    kind: explicit_feedback
+    source_target: primary
 - id: logic-and-payoff
-  statement: Ценит внутренне непротиворечивый сюжет и оправданную развязку. Не любит
-    загадочность без содержательного развития и ответов, а также финалы, требующие
-    неправдоподобных допущений.
+  statement: Ценит последовательную внутреннюю логику и заслуженную развязку. Снижает
+    оценку за неправдоподобные допущения и загадочность, которая не приводит к содержательным
+    ответам.
   affinity: 0.86
   confidence: high
   terms:
@@ -1715,14 +1711,11 @@ inferred_preferences:
   - entity_id: deja-vu-2006
     kind: explicit_feedback
     source_target: primary
-  - entity_id: edge-of-tomorrow-2014
-    kind: explicit_feedback
-    source_target: primary
-- id: enjoyable-viewing
-  statement: 'Важно удовольствие и увлечённость во время просмотра: техническое мастерство
-    и высокий общественный интерес не компенсируют неприятный или скучный зрительский
-    опыт.'
-  affinity: 0.77
+- id: engaging-viewing
+  statement: Увлекательность и удовольствие от просмотра важнее ажиотажа или одного
+    технического мастерства; негативный эмоциональный опыт может перечеркнуть достоинства
+    постановки.
+  affinity: 0.78
   confidence: high
   terms:
   - entertainment.engaging
@@ -1733,47 +1726,52 @@ inferred_preferences:
   - entity_id: backrooms-2026
     kind: explicit_feedback
     source_target: primary
-  - entity_id: green-book-2018
-    kind: explicit_feedback
-    source_target: primary
   - entity_id: the-sheep-detectives-2026
     kind: explicit_feedback
     source_target: primary
-- id: engaging-characters-atmosphere
-  statement: Интересуется развитием персонажей и их отношений, ценит атмосферу и визуальную
-    выразительность даже в менее динамичных историях.
-  affinity: 0.66
-  confidence: medium
+  - entity_id: green-book-2018
+    kind: explicit_feedback
+    source_target: primary
+- id: meaningful-relationships
+  statement: Тёплые истории привлекают, когда отношения героев убедительно развиваются
+    и вызывают эмоциональный интерес. Сам по себе добрый тон не компенсирует слабое
+    личное вовлечение.
+  affinity: 0.77
+  confidence: high
   terms:
   - characters.depth
-  - atmosphere.immersive
+  - emotion.impact
+  - entertainment.engaging
   evidence:
   - entity_id: green-book-2018
     kind: explicit_feedback
     source_target: primary
-  - entity_id: equilibrium-2002
+  - entity_id: intouchables-2011
     kind: explicit_feedback
     source_target: primary
-  - entity_id: interstellar-2014
+  - entity_id: chef-2014
     kind: explicit_feedback
     source_target: primary
 - id: pacing-dragging-negative
-  statement: Ощущение затянутости снижает оценку даже визуально впечатляющей истории;
-    при этом неспешный темп сам по себе допустим, когда он оправдан содержанием.
-  affinity: -0.62
-  confidence: medium
+  statement: Затянутость снижает оценку даже интересного фильма, особенно при большой
+    длительности. Медленный темп допустим, когда оправдан содержанием.
+  affinity: -0.77
+  confidence: high
   terms:
   - reaction.pacing_dragging
   evidence:
   - entity_id: project-hail-mary-2026
     kind: explicit_feedback
     source_target: primary
+  - entity_id: the-odyssey-2026
+    kind: explicit_feedback
+    source_target: primary
   - entity_id: backrooms-2026
     kind: explicit_feedback
     source_target: primary
 - id: absurd-humor-context-dependent
-  statement: Абсурдный юмор может не попадать в личный вкус даже при признании качества
-    постановки. Пока слабая гипотеза по одному фильму, а не универсальный запрет.
+  statement: Абсурдный юмор может не совпадать с личным вкусом даже при признании
+    достоинств постановки; пока это гипотеза по одному фильму, а не запрет.
   affinity: -0.55
   confidence: low
   terms:
@@ -1783,9 +1781,8 @@ inferred_preferences:
     kind: explicit_feedback
     source_target: primary
 - id: gamer-references-future-tech
-  statement: В фантастических мирах о будущих технологиях особенно радуют узнаваемые
-    игровые и поп-культурные отсылки; любовь к такому приёму прямо обозначена при
-    оценке «Первому игроку приготовиться».
+  statement: Особенно радуют узнаваемые игровые и поп-культурные отсылки в историях
+    о виртуальных мирах и будущих технологиях.
   affinity: 0.73
   confidence: medium
   terms:
@@ -1795,13 +1792,53 @@ inferred_preferences:
   - entity_id: ready-player-one-2018
     kind: explicit_feedback
     source_target: primary
+- id: coherent-fantastic-tone
+  statement: 'Реализм и сказочность не обязаны исключать друг друга, но зрителю важна
+    цельность выбранного мира: компромисс, при котором обе стороны выглядят неубедительно,
+    снижает впечатление.'
+  affinity: 0.72
+  confidence: medium
+  terms:
+  - worldbuilding.strong
+  - story.logic
+  evidence:
+  - entity_id: the-odyssey-2026
+    kind: explicit_feedback
+    source_target: primary
   - entity_id: interstellar-2014
-    kind: rating_correlation
+    kind: explicit_feedback
+    source_target: primary
+  - entity_id: source-code-2011
+    kind: explicit_feedback
+    source_target: primary
+- id: immersive-visual-atmosphere
+  statement: Выразительная визуальная часть и атмосфера усиливают впечатление, но
+    работают лучше в сочетании с интересной историей.
+  affinity: 0.8
+  confidence: high
+  terms:
+  - visuals.strong
+  - atmosphere.immersive
+  evidence:
+  - entity_id: interstellar-2014
+    kind: explicit_feedback
+    source_target: primary
+  - entity_id: equilibrium-2002
+    kind: explicit_feedback
+    source_target: primary
+  - entity_id: project-hail-mary-2026
+    kind: explicit_feedback
+    source_target: primary
+  - entity_id: green-book-2018
+    kind: explicit_feedback
+    source_target: primary
+  - entity_id: the-grand-budapest-hotel-2014
+    kind: explicit_feedback
     source_target: primary
 reanalysis:
   target: primary
   threshold: 5
-  outstanding_count: 5
-  due: true
+  outstanding_count: 0
+  due: false
   checkpoint_valid: true
   current_evidence_digest: sha256:514938b4a3eeef1a107772491ad7e7cd98b5a6359827a99b3b7e2b2df44d996f
