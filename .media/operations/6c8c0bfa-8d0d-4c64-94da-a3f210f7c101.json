@@ -1,0 +1,17 @@
+{
+  "applied_at": "2026-12-06T20:14:24.171149+00:00",
+  "changed_entities": [
+    "the-outfit-2022"
+  ],
+  "changed_files": [
+    "media/data/works/the-outfit-2022.yaml",
+    "media/generated/index.jsonl",
+    ".media/operations/6c8c0bfa-8d0d-4c64-94da-a3f210f7c101.json"
+  ],
+  "details": {
+    "work_id": "the-outfit-2022"
+  },
+  "operation": "set_semantic_fingerprint",
+  "operation_id": "6c8c0bfa-8d0d-4c64-94da-a3f210f7c101",
+  "status": "applied"
+}
