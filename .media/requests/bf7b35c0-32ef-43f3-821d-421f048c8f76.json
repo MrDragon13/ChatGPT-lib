@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "operation_id": "bf7b35c0-32ef-43f3-821d-421f048c8f76",
+  "operation": "refresh_work_metadata",
+  "work_ref": {
+    "id": "the-franchise-2024"
+  },
+  "expected_work_digest": "sha256:8507d810951568c800dc6d7524c128c00ad94edd5d2669ad89d1a007b821b700"
+}
