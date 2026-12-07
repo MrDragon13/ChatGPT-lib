@@ -36,15 +36,36 @@ metadata:
       backdrop:
         provider: tmdb
         path: /3L8oAMr4B72XNoKAs3FY9EfKcVY.jpg
+      gallery:
+      - provider: tmdb
+        path: /nBrkOZyI75artyizuBFeya48KbO.jpg
+      - provider: tmdb
+        path: /hkkR14vBgGV4TM0e7BGlMcAQETS.jpg
+      - provider: tmdb
+        path: /e7VzDMrYKXVrVon04Uqsrcgnf1k.jpg
+      - provider: tmdb
+        path: /78NtUwwo3lhH7QGh4vG3U1qK1mc.jpg
+      - provider: tmdb
+        path: /fprGDZ55Gjyhp3aCvo3wFZFm9Vq.jpg
+      - provider: tmdb
+        path: /fRYwJGCmFMtDVGzrWmsfsGKI1YG.jpg
+      - provider: tmdb
+        path: /wkkXSNglIS4P1MZaxVEQDG5blhS.jpg
+      - provider: tmdb
+        path: /kuHIHrOdk83DhSHSQ2BaVDE3smd.jpg
+      trailer:
+        provider: youtube
+        key: 1cotItdK_Eg
+        language: en
     external_metrics:
       tmdb:
         score: 8.197
-        votes: 4290
-        observed_at: '2026-12-06'
+        votes: 4292
+        observed_at: '2026-12-07'
     provenance:
       provider: tmdb
       provider_id: 86831
-      fetched_at: '2026-12-06T20:08:14.287302Z'
+      fetched_at: '2026-12-07T12:55:55.594462Z'
   semantic:
     traits:
     - term: genre.science_fiction
@@ -58,7 +79,7 @@ metadata:
     algorithm_version: media-semantic-v1
 provenance:
   created_at: '2026-12-06'
-  updated_at: '2026-12-06'
+  updated_at: '2026-12-07'
 viewer_signals:
   primary:
     history:
