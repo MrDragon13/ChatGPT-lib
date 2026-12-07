@@ -92,3 +92,33 @@ test("site header stays pinned to the top while scrolling", async ({ page }) => 
   await expect(header).toHaveCSS("position", "sticky");
   await expect(header).toHaveCSS("top", "0px");
 });
+
+
+test("similar film poster sits beside the entire text at desktop and mobile widths", async ({ page }) => {
+  // A deterministic image avoids dependence on the external CDN in this layout test.
+  await page.route("https://image.tmdb.org/**", (route) => route.fulfill({
+    contentType: "image/svg+xml",
+    body: '<svg xmlns="http://www.w3.org/2000/svg" width="185" height="278"><rect width="185" height="278" fill="#444"/></svg>',
+  }));
+  for (const width of [1440, 768, 390]) {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto("#/work/project-hail-mary-2026?target=primary");
+    const card = page.locator(".detail-similarities__list li").filter({ hasText: "Марсианин" }).first();
+    await expect(card).toBeAttached();
+    await card.scrollIntoViewIfNeeded();
+    const poster = card.locator(".detail-similarity__poster");
+    const title = card.locator(".detail-similarity__title");
+    const note = card.locator(".detail-similarity__note");
+    await expect(poster).toBeVisible();
+    await expect(note).toBeVisible();
+    // Reveal animations may still be running; relative positions are stable.
+    const p = (await poster.boundingBox())!;
+    const t = (await title.locator("strong").boundingBox())!;
+    const n = (await note.boundingBox())!;
+    expect(t.x).toBeGreaterThanOrEqual(p.x + p.width + 8);
+    expect(n.x).toBeGreaterThanOrEqual(p.x + p.width + 8);
+    expect(Math.abs(n.x - t.x)).toBeLessThanOrEqual(1);
+    expect(Math.abs(t.y - p.y)).toBeLessThan(12);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(1);
+  }
+});
