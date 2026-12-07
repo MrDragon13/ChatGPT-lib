@@ -30,62 +30,77 @@ metadata:
       путешествий человека и найти планету с подходящими для человечества условиями.
     directors:
     - name: Кристофер Нолан
+      profile_path: /7ROU8J8CymyVMotrNqDAkLNyTTV.jpg
       external_ids:
         tmdb: 525
     writers:
     - name: Джонатан Нолан
+      profile_path: /qgTOwfg2B4C0ZFGAP4EnRZ7domo.jpg
       external_ids:
         tmdb: 527
     - name: Кристофер Нолан
+      profile_path: /7ROU8J8CymyVMotrNqDAkLNyTTV.jpg
       external_ids:
         tmdb: 525
     main_cast:
     - name: Мэттью Макконахи
       character: Cooper
+      profile_path: /lCySuYjhXix3FzQdS4oceDDrXKI.jpg
       external_ids:
         tmdb: 10297
     - name: Энн Хэтэуэй
       character: Brand
+      profile_path: /s6tflSD20MGz04ZR2R1lZvhmC4Y.jpg
       external_ids:
         tmdb: 1813
     - name: Майкл Кейн
       character: Professor Brand
+      profile_path: /bVZRMlpjTAO2pJK6v90buFgVbSW.jpg
       external_ids:
         tmdb: 3895
     - name: Джессика Честейн
       character: Murph
+      profile_path: /lodMzLKSdrPcBry6TdoDsMN3Vge.jpg
       external_ids:
         tmdb: 83002
     - name: Кейси Аффлек
       character: Tom
+      profile_path: /304ilSygaCRWykoBWAL67TOw8g9.jpg
       external_ids:
         tmdb: 1893
     - name: Уэс Бентли
       character: Doyle
+      profile_path: /voD93lzFZrr9xfAggwFcPRBi84i.jpg
       external_ids:
         tmdb: 8210
     - name: Тофер Грейс
       character: Getty
+      profile_path: /89sF57Br5lq8nrepS7HLzJ41QD1.jpg
       external_ids:
         tmdb: 17052
     - name: Маккензи Фой
       character: Murph (10 Yrs.)
+      profile_path: /6n8yZKJ3YHkm4Ds3zNjJpankHUk.jpg
       external_ids:
         tmdb: 851784
     - name: Эллен Бёрстин
       character: Murph (older)
+      profile_path: /zGihSIVRzwmCqilnA4PmNM4C2RT.jpg
       external_ids:
         tmdb: 9560
     - name: Джон Литгоу
       character: Donald
+      profile_path: /ajfuBSm1HuVqFJlbTmAlza62Xxr.jpg
       external_ids:
         tmdb: 12074
     - name: Билл Ирвин
       character: TARS (voice)
+      profile_path: /bAV5qsljgiHQkn3QluB5clVYC13.jpg
       external_ids:
         tmdb: 58549
     - name: Дэвид Джеси
       character: Romilly
+      profile_path: /1382u2e4jiGhuDKgeK9UZtXXqfh.jpg
       external_ids:
         tmdb: 55411
     assets:
@@ -95,15 +110,36 @@ metadata:
       backdrop:
         provider: tmdb
         path: /8sNiAPPYU14PUepFNeSNGUTiHW.jpg
+      gallery:
+      - provider: tmdb
+        path: /vgnoBSVzWAV9sNQUORaDGvDp7wx.jpg
+      - provider: tmdb
+        path: /5XNQBqnBwPA9yT0jZ0p3s8bbLh0.jpg
+      - provider: tmdb
+        path: /rAiYTfKGqDCRIIqo664sY9XZIvQ.jpg
+      - provider: tmdb
+        path: /xJHokMbljvjADYdit5fK5VQsXEG.jpg
+      - provider: tmdb
+        path: /wQxPlS65wgy6Ik7N80bsMpAkjyf.jpg
+      - provider: tmdb
+        path: /pbrkL804c8yAv3zBZR4QPEafpAR.jpg
+      - provider: tmdb
+        path: /5C3RriLKkIAQtQMx85JLtu4rVI2.jpg
+      - provider: tmdb
+        path: /9mmkq59uRuJWDFz9UHeX5ATNJYf.jpg
+      trailer:
+        provider: youtube
+        key: qcPfI0y7wRU
+        language: ru
     external_metrics:
       tmdb:
-        score: 8.491
-        votes: 41521
-        observed_at: '2026-10-18'
+        score: 8.5
+        votes: 42170
+        observed_at: '2026-12-07'
     provenance:
       provider: tmdb
       provider_id: 157336
-      fetched_at: '2026-10-18T16:09:05.905178Z'
+      fetched_at: '2026-12-07T12:53:27.531236Z'
   semantic:
     traits:
     - term: genre.science_fiction
@@ -135,7 +171,7 @@ metadata:
     algorithm_version: media-semantic-v1
 provenance:
   created_at: '2026-10-18'
-  updated_at: '2026-10-18'
+  updated_at: '2026-12-07'
 viewer_signals:
   primary:
     viewing: &id001

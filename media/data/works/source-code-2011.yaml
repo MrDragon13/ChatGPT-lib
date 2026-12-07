@@ -29,6 +29,7 @@ metadata:
       его устроил.
     directors:
     - name: Данкан Джонс
+      profile_path: /wPdhCul9E70ndO2DDCgqt3uOBGN.jpg
       external_ids:
         tmdb: 81850
     writers:
@@ -38,38 +39,47 @@ metadata:
     main_cast:
     - name: Джейк Джилленхол
       character: Colter Stevens
+      profile_path: /ct2Gh2sJSxd4yaMrSsqSt1HpIC3.jpg
       external_ids:
         tmdb: 131
     - name: Мишель Монахэн
       character: Christina Warren
+      profile_path: /z5j4HVHEYf1RR9eiz1QkcxaSExZ.jpg
       external_ids:
         tmdb: 11705
     - name: Вера Фармига
       character: Colleen Goodwin
+      profile_path: /5Vs7huBmTKftwlsc2BPAntyaQYj.jpg
       external_ids:
         tmdb: 21657
     - name: Джеффри Райт
       character: Dr. Rutledge
+      profile_path: /yGcuHGW4glqRpOPxgiCvjcren7F.jpg
       external_ids:
         tmdb: 2954
     - name: Michael Arden
       character: Derek Frost
+      profile_path: /tdrCDSuIBWNazW7wY8I2Cej0ChR.jpg
       external_ids:
         tmdb: 83874
     - name: Кэс Анвар
       character: Hazmi
+      profile_path: /ohEulMvF1Ji2osI3aSBVGb5FFUb.jpg
       external_ids:
         tmdb: 59214
     - name: Расселл Питерс
       character: Max Denoff
+      profile_path: /x0o1NclxcwvvliVR95NKjgMDwD7.jpg
       external_ids:
         tmdb: 82417
     - name: Брент Скэгфорд
       character: George Troxel
+      profile_path: /zyqBiHqsd7JnrHTPw3vCWHipIff.jpg
       external_ids:
         tmdb: 522169
     - name: Крейг Томас
       character: Gold Watch Executive
+      profile_path: /r6cp8dgikZDhf4QNjz2BEYwtnln.jpg
       external_ids:
         tmdb: 572609
     - name: Gordon Masten
@@ -78,10 +88,12 @@ metadata:
         tmdb: 179421
     - name: Susan Bain
       character: Nurse
+      profile_path: /dh6NmjITIZ6U3YO6R7NykmSJisN.jpg
       external_ids:
         tmdb: 298091
     - name: Paula Jean Hixson
       character: Coffee Mug Lady
+      profile_path: /qPvq8vsg7Z27zhppoasR9Z7KGys.jpg
       external_ids:
         tmdb: 230595
     assets:
@@ -91,15 +103,36 @@ metadata:
       backdrop:
         provider: tmdb
         path: /mDb4uku4zEElsITXDpbir4fR0HW.jpg
+      gallery:
+      - provider: tmdb
+        path: /s2Cu1y9Al9RbwRU5blAH8wMCrBI.jpg
+      - provider: tmdb
+        path: /tY98hSDUlDqfgjSI6dInHiytoKH.jpg
+      - provider: tmdb
+        path: /i2Y8wsUhPJZYVkfMctUqCnqv9G3.jpg
+      - provider: tmdb
+        path: /wj5TfW9gCZMPbzAgkMvUI2mD5Bx.jpg
+      - provider: tmdb
+        path: /rETw09yOeP9El5gLKx7M2oQ03r6.jpg
+      - provider: tmdb
+        path: /noHDKhzbwP6DfoaO2xRFLVrpX0N.jpg
+      - provider: tmdb
+        path: /TDkCdytUCem7y6gy2qWhL3YIJG.jpg
+      - provider: tmdb
+        path: /vLkDfNn7sqw3PtOfw0kTv8dQ3LD.jpg
+      trailer:
+        provider: youtube
+        key: 0dafmG_c8kc
+        language: en
     external_metrics:
       tmdb:
-        score: 7.314
-        votes: 9522
-        observed_at: '2026-10-26'
+        score: 7.313
+        votes: 9650
+        observed_at: '2026-12-07'
     provenance:
       provider: tmdb
       provider_id: 45612
-      fetched_at: '2026-10-26T17:25:49.609535Z'
+      fetched_at: '2026-12-07T12:53:28.096854Z'
   semantic:
     traits:
     - term: genre.science_fiction
@@ -131,7 +164,7 @@ metadata:
     algorithm_version: media-semantic-v1
 provenance:
   created_at: '2026-10-26'
-  updated_at: '2026-10-26'
+  updated_at: '2026-12-07'
 viewer_signals:
   primary:
     viewing: &id001

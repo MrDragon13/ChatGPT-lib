@@ -6,7 +6,7 @@ identity:
   title_original: The Grand Budapest Hotel
   title_ru: Отель «Гранд Будапешт»
   year: 2014
-  release_date: '2014-02-26'
+  release_date: '2014-02-08'
   external_ids:
     tmdb:
       media_type: movie
@@ -30,59 +30,73 @@ metadata:
       постигшие Европу во время первой половины XX века.
     directors:
     - name: Уэс Андерсон
+      profile_path: /s03CeUeC5yAXyB1acqP0zGNo2SC.jpg
       external_ids:
         tmdb: 5655
     writers:
     - name: Уэс Андерсон
+      profile_path: /s03CeUeC5yAXyB1acqP0zGNo2SC.jpg
       external_ids:
         tmdb: 5655
     main_cast:
     - name: Рэйф Файнс
       character: M. Gustave
+      profile_path: /tJr9GcmGNHhLVVEH3i7QYbj6hBi.jpg
       external_ids:
         tmdb: 5469
     - name: Ф. Мюррей Абрахам
       character: Mr. Moustafa
+      profile_path: /p2RYVGdrcP0m70BkkiKcwyrDeim.jpg
       external_ids:
         tmdb: 1164
     - name: Тони Револори
       character: Zero
+      profile_path: /tSF6XmXDikrKZbFUeoDnafXxKjT.jpg
       external_ids:
         tmdb: 1291350
     - name: Эдриен Броуди
       character: Dmitri
+      profile_path: /1dBItgLFBNGEXnI48VvnnN2vFaX.jpg
       external_ids:
         tmdb: 3490
     - name: Уиллем Дефо
       character: Jopling
+      profile_path: /ui8e4sgZAwMPi3hzEO53jyBJF9B.jpg
       external_ids:
         tmdb: 5293
     - name: Матьё Амальрик
       character: Serge X.
+      profile_path: /fMhfoTbjlXQy2Iojp7oYx49hLQl.jpg
       external_ids:
         tmdb: 8789
     - name: Джефф Голдблюм
       character: Deputy Kovacs
+      profile_path: /kcyEPgYtBP5Pm6LLeLGfXKjYovL.jpg
       external_ids:
         tmdb: 4785
     - name: Харви Кейтель
       character: Ludwig
+      profile_path: /7P30hza1neYWW3r7rSQOC736K2Z.jpg
       external_ids:
         tmdb: 1037
     - name: Джуд Лоу
       character: Young Author
+      profile_path: /6UadpSbfC39WMChAcdnNunzwDxv.jpg
       external_ids:
         tmdb: 9642
     - name: Билл Мюррей
       character: M. Ivan
+      profile_path: /nnCsJc9x3ZiG3AFyiyc3FPehppy.jpg
       external_ids:
         tmdb: 1532
     - name: Эдвард Нортон
       character: Henckels
+      profile_path: /8nytsqL59SFJTVYVrN72k6qkGgJ.jpg
       external_ids:
         tmdb: 819
     - name: Сирша Ронан
       character: Agatha
+      profile_path: /4plcgNpHArZUTiYqgpQdGw4PZdT.jpg
       external_ids:
         tmdb: 36592
     assets:
@@ -91,16 +105,37 @@ metadata:
         path: /5qFxj03eBrkI0bUiGIonb4e0AI4.jpg
       backdrop:
         provider: tmdb
+        path: /xHDynIimfsgj0ZOs0j5ma8v1vmM.jpg
+      gallery:
+      - provider: tmdb
         path: /jK65srQczOKTpW62wPxwwKztGgE.jpg
+      - provider: tmdb
+        path: /9udCLTxTFl28RxnK8Q05E154ZGa.jpg
+      - provider: tmdb
+        path: /wMQgG7pzfFoorL4JC0U9YKlkcSl.jpg
+      - provider: tmdb
+        path: /mibHQ8C3cYZUBp39vC4JXkdiFlL.jpg
+      - provider: tmdb
+        path: /u42P8fxjr8GpTE1lKn1gXyDXzaK.jpg
+      - provider: tmdb
+        path: /kPkjRG1UfgsMb1kqcfcpQEXubDI.jpg
+      - provider: tmdb
+        path: /vwThzrXiI7yTSHKmfpulADGRp7i.jpg
+      - provider: tmdb
+        path: /vw7LwVlK95uj2Br88AvdJ9sLP91.jpg
+      trailer:
+        provider: youtube
+        key: 1Fg5iWmQjwk
+        language: en
     external_metrics:
       tmdb:
         score: 8.026
-        votes: 16621
-        observed_at: '2026-10-18'
+        votes: 16857
+        observed_at: '2026-12-07'
     provenance:
       provider: tmdb
       provider_id: 120467
-      fetched_at: '2026-10-18T16:32:08.518250Z'
+      fetched_at: '2026-12-07T12:53:28.159469Z'
   semantic:
     traits:
     - term: genre.comedy
@@ -129,7 +164,7 @@ metadata:
     algorithm_version: media-semantic-v1
 provenance:
   created_at: '2026-10-18'
-  updated_at: '2026-10-18'
+  updated_at: '2026-12-07'
 viewer_signals:
   primary:
     viewing: &id001

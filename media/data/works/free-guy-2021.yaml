@@ -30,58 +30,72 @@ metadata:
       Одним словом, получится ли из него главный герой?
     directors:
     - name: Шон Леви
+      profile_path: /x7dJcZeemLlgRB2eHlBG60WFc2Q.jpg
       external_ids:
         tmdb: 17825
     writers:
     - name: Мэтт Либерман
+      profile_path: /4XulOd2vFEZ2Z4PdNg9Xge44z7p.jpg
       external_ids:
         tmdb: 99363
     - name: Зак Пенн
+      profile_path: /5Zx3o1Fmlu4sIYq4xn5WLyK2GNM.jpg
       external_ids:
         tmdb: 11011
     main_cast:
     - name: Райан Рейнольдс
       character: Guy
+      profile_path: /trzgptffGvAlAT6MEu01fz47cLW.jpg
       external_ids:
         tmdb: 10859
     - name: Джоди Комер
       character: Millie Rusk / Molotovgirl
+      profile_path: /AfsBpnfw0E2h8NZK4zkFcOjYlEb.jpg
       external_ids:
         tmdb: 1388593
     - name: Лил Рел Ховери
       character: Buddy
+      profile_path: /9MDi35Fy6ym7SYbO3B04vf1vBnm.jpg
       external_ids:
         tmdb: 1488961
     - name: Джо Кири
       character: Keys
+      profile_path: /ayIAVLMfZGEGIFwAo3pPnY7p59.jpg
       external_ids:
         tmdb: 1467219
     - name: Уткараш Амбудкар
       character: Mouser
+      profile_path: /vUW5bFrkjWikNFzh5B6F11r5C3X.jpg
       external_ids:
         tmdb: 929511
     - name: Тайка Вайтити
       character: Antwan
+      profile_path: /ww6L2ksfJNMbuiIdDuvVKndUHsv.jpg
       external_ids:
         tmdb: 55934
     - name: Ченнинг Татум
       character: Revenjamin Buttons
+      profile_path: /4TpgnS6l8YUXSne9Av9nda6mjxY.jpg
       external_ids:
         tmdb: 38673
     - name: Аарон В Рид
       character: Dude
+      profile_path: /e9dW9ezNxeGEu8MnQ1NTOz3PM93.jpg
       external_ids:
         tmdb: 3158217
     - name: Britne Oldford
       character: Barista
+      profile_path: /aYTFIWC6BXqHFAuktzx1hjAvzCg.jpg
       external_ids:
         tmdb: 543523
     - name: Camille Kostek
       character: Bombshell
+      profile_path: /hHXkiD6wdIfrnLEUo48Y44E2b3.jpg
       external_ids:
         tmdb: 2128152
     - name: Mark Lainer
       character: Hostage
+      profile_path: /iMtdooHmC7aegK1YWbGzfRpAR5q.jpg
       external_ids:
         tmdb: 1996565
     - name: Mike Devine
@@ -95,15 +109,36 @@ metadata:
       backdrop:
         provider: tmdb
         path: /rOJb0yQOCny0bPjg8bCLw8DyAD7.jpg
+      gallery:
+      - provider: tmdb
+        path: /7py8kUCYaOdFn1TfVS87BDBySOz.jpg
+      - provider: tmdb
+        path: /8Y43POKjjKDGI9MH89NW0NAzzp8.jpg
+      - provider: tmdb
+        path: /s5g9IRR8QWgwuIrxPp9wI59M7V9.jpg
+      - provider: tmdb
+        path: /j28p5VwI5ieZnNwfeuZ5Ve3mPsn.jpg
+      - provider: tmdb
+        path: /vue4xrgbqqKSf0Hz4Ik1fiG3y6t.jpg
+      - provider: tmdb
+        path: /8i9fqTzOoqH2y2e1LuijifkYA2H.jpg
+      - provider: tmdb
+        path: /7moLq4PiaWquzX3NIuJpU1sjL9f.jpg
+      - provider: tmdb
+        path: /yKmezd46clmBznPNP8FvfrYAkX8.jpg
+      trailer:
+        provider: youtube
+        key: gu_7he6F05w
+        language: ru
     external_metrics:
       tmdb:
         score: 7.419
-        votes: 10454
-        observed_at: '2026-12-06'
+        votes: 10455
+        observed_at: '2026-12-07'
     provenance:
       provider: tmdb
       provider_id: 550988
-      fetched_at: '2026-12-06T19:47:22.041894Z'
+      fetched_at: '2026-12-07T12:53:27.366177Z'
   semantic:
     traits:
     - term: genre.adventure
@@ -132,7 +167,7 @@ metadata:
       confidence: medium
 provenance:
   created_at: '2026-12-06'
-  updated_at: '2026-12-06'
+  updated_at: '2026-12-07'
 viewer_signals:
   primary:
     viewing: &id001

@@ -29,65 +29,81 @@ metadata:
       в размеренную жизнь аристократа дух приключений.
     directors:
     - name: Éric Toledano
+      profile_path: /9axN13gdsRpQLKqmvibsc9jqK2q.jpg
       external_ids:
         tmdb: 84425
     - name: Olivier Nakache
+      profile_path: /cLfpk5eIT8h7NnZcz6Iti3DPkRu.jpg
       external_ids:
         tmdb: 84426
     writers:
     - name: Éric Toledano
+      profile_path: /9axN13gdsRpQLKqmvibsc9jqK2q.jpg
       external_ids:
         tmdb: 84425
     - name: Olivier Nakache
+      profile_path: /cLfpk5eIT8h7NnZcz6Iti3DPkRu.jpg
       external_ids:
         tmdb: 84426
     main_cast:
     - name: Франсуа Клюзе
       character: Philippe
+      profile_path: /f6PO7Lkrem1N4UmklxHro2k6Jto.jpg
       external_ids:
         tmdb: 33161
     - name: Омар Си
       character: Driss
+      profile_path: /Uuy6WuizieB4fOIGFp0gY90Yq2.jpg
       external_ids:
         tmdb: 78423
     - name: Анн Ле Ни
       character: Yvonne
+      profile_path: /eyvOUlmpllkSTRRT2mmGcUUrKZR.jpg
       external_ids:
         tmdb: 19370
     - name: Одри Флёро
       character: Magalie
+      profile_path: /83wsYI6oRWrtkcKr7ozobh1VWrm.jpg
       external_ids:
         tmdb: 219708
     - name: Жозефин де Мо
       character: La DRH société de courses
+      profile_path: /kpkTzxQTcVhaANLEtqX5TKZ9Njr.jpg
       external_ids:
         tmdb: 84430
     - name: Клотильд Молле
       character: Marcelle
+      profile_path: /pu1sHxq0mvv61gTJGRhYGfMbZ18.jpg
       external_ids:
         tmdb: 2411
     - name: Альба Гайя Крагеде Беллуджи
       character: Elisa
+      profile_path: /t867vdItkJURwMcdSpewBlWZBYO.jpg
       external_ids:
         tmdb: 26107
     - name: Cyril Mendy
       character: Adama
+      profile_path: /9yLrfKP5h4RKCyUKtKvuez9sfgM.jpg
       external_ids:
         tmdb: 581728
     - name: Salimata Kamate
       character: Fatou
+      profile_path: /3opCuVDzaArRYo8RYZ2tDAwYqdf.jpg
       external_ids:
         tmdb: 1411815
     - name: Absa Diatou Toure
       character: Mina
+      profile_path: /rFFyQTOJnQtrPJVbeXI1kX1zWkf.jpg
       external_ids:
         tmdb: 1411817
     - name: Grégoire Oestermann
       character: Antoine
+      profile_path: /gBDwBSDnd4EwOB9SzenZwDarJIy.jpg
       external_ids:
         tmdb: 146212
     - name: Dominique Daguier
       character: Ami Philippe
+      profile_path: /30N8wnbFC18euVDTS1i9H7JCP6E.jpg
       external_ids:
         tmdb: 1349054
     assets:
@@ -97,15 +113,36 @@ metadata:
       backdrop:
         provider: tmdb
         path: /q6OGlZ1KMEb14AC8KbPCxyNOal6.jpg
+      gallery:
+      - provider: tmdb
+        path: /d9sMIwulLtwRHowmDk2INm0ugmP.jpg
+      - provider: tmdb
+        path: /aNrvOopToSco9JU0w7loDKKVLCL.jpg
+      - provider: tmdb
+        path: /cK070s3Qdn1Ib7Gq8RgIyJKgvu3.jpg
+      - provider: tmdb
+        path: /5ATSg3rufgIMfcrHd2gEi678hZu.jpg
+      - provider: tmdb
+        path: /gv90M41TfykgxJl0q4yWF3KZAMu.jpg
+      - provider: tmdb
+        path: /utw4mp6OX3IZZdVL76UiQH8R3Tb.jpg
+      - provider: tmdb
+        path: /i3i9YxpeQ5usXNTcgdHYVUNTTjb.jpg
+      - provider: tmdb
+        path: /fTdhRmRCmlgDa3hYfEwBSoyOyDt.jpg
+      trailer:
+        provider: youtube
+        key: dvdJ--DV0Uo
+        language: en
     external_metrics:
       tmdb:
         score: 8.3
-        votes: 18994
-        observed_at: '2026-10-26'
+        votes: 19170
+        observed_at: '2026-12-07'
     provenance:
       provider: tmdb
       provider_id: 77338
-      fetched_at: '2026-10-26T17:36:11.765522Z'
+      fetched_at: '2026-12-07T12:53:27.568666Z'
   semantic:
     traits:
     - term: genre.comedy
@@ -128,7 +165,7 @@ metadata:
     algorithm_version: media-semantic-v1
 provenance:
   created_at: '2026-10-26'
-  updated_at: '2026-10-26'
+  updated_at: '2026-12-07'
 viewer_signals:
   primary:
     viewing: &id001

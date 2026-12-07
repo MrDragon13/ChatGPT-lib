@@ -32,59 +32,73 @@ metadata:
       путь с остатками войска из Трои — путешествие, в котором выжил он один.
     directors:
     - name: Кристофер Нолан
+      profile_path: /7ROU8J8CymyVMotrNqDAkLNyTTV.jpg
       external_ids:
         tmdb: 525
     writers:
     - name: Кристофер Нолан
+      profile_path: /7ROU8J8CymyVMotrNqDAkLNyTTV.jpg
       external_ids:
         tmdb: 525
     main_cast:
     - name: Мэтт Деймон
       character: Odysseus
+      profile_path: /aCvBXTAR9B1qRjIRzMBYhhbm1fR.jpg
       external_ids:
         tmdb: 1892
     - name: Том Холланд
       character: Telemachus
+      profile_path: /5OK84Wn1bIEIThFKcVoaN087mLj.jpg
       external_ids:
         tmdb: 1136406
     - name: Энн Хэтэуэй
       character: Penelope
+      profile_path: /s6tflSD20MGz04ZR2R1lZvhmC4Y.jpg
       external_ids:
         tmdb: 1813
     - name: Роберт Паттинсон
       character: Antinous
+      profile_path: /3qZ09UE7lN6AtorfXFRYpEtSY93.jpg
       external_ids:
         tmdb: 11288
     - name: Химеш Патель
       character: Eurylochus
+      profile_path: /icqsXLmU0FxBGTv63kkA0GcrecO.jpg
       external_ids:
         tmdb: 1227717
     - name: Шарлиз Терон
       character: Calypso
+      profile_path: /gd7ShD0yt4bsR2STeQ19KQ6hvXL.jpg
       external_ids:
         tmdb: 6885
     - name: Джон Легуизамо
       character: Eumaeus
+      profile_path: /kwYCdxTlDh9zauUCg4mp2XTCQTw.jpg
       external_ids:
         tmdb: 5723
     - name: Трэвис Скотт
       character: Bard
+      profile_path: /eBdm7HQS6lLGg4BocgfoJ5qB9yp.jpg
       external_ids:
         tmdb: 1978406
     - name: Кори Ховкинс
       character: Polybus
+      profile_path: /habqxQgt2ouTrrrjpbTfL6YVH7C.jpg
       external_ids:
         tmdb: 1154054
     - name: Джаррет Дж. Мерц
       character: Leodes
+      profile_path: /ze8WDEujZmTXdCLcUy0IaymwlcS.jpg
       external_ids:
         tmdb: 84706
     - name: Нико Никотера
       character: Peisander
+      profile_path: /ffSAiwXMmvQP1vJuPguLznNpPOI.jpg
       external_ids:
         tmdb: 1008750
     - name: Эллиот Пейдж
       character: Sinon
+      profile_path: /nXO8DE4biVXY4UDYP0NdIY1zvXS.jpg
       external_ids:
         tmdb: 27578
     assets:
@@ -93,16 +107,37 @@ metadata:
         path: /n7NR7SH7CyiiF70yN96r3d1jWr0.jpg
       backdrop:
         provider: tmdb
+        path: /c7btGYblBnfAaw713WvFM0Kimc7.jpg
+      gallery:
+      - provider: tmdb
         path: /CB00q3rBf09v8OC0FVNPlBtwmN.jpg
+      - provider: tmdb
+        path: /r57L2UBLPKcHdZQYg8tagv9XqK2.jpg
+      - provider: tmdb
+        path: /c7jGsSvjYRbgGLXbDN8D1v0eJvP.jpg
+      - provider: tmdb
+        path: /n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg
+      - provider: tmdb
+        path: /bulFtfy3oBQtCnAMSi7g6DSSds3.jpg
+      - provider: tmdb
+        path: /nVBzWBqHTB3XD0iqWiJLfKLo5fq.jpg
+      - provider: tmdb
+        path: /njbjSn2ihutJD1lNeM4jAmeDkG9.jpg
+      - provider: tmdb
+        path: /dZI4Ek4qc2Fib2G1zFkGhKKuc6j.jpg
+      trailer:
+        provider: youtube
+        key: xjLLXdYldzA
+        language: ru
     external_metrics:
       tmdb:
-        score: 8.038
-        votes: 5855
-        observed_at: '2026-12-06'
+        score: 8.0
+        votes: 5874
+        observed_at: '2026-12-07'
     provenance:
       provider: tmdb
       provider_id: 1368337
-      fetched_at: '2026-12-06T19:38:07.502505Z'
+      fetched_at: '2026-12-07T12:53:28.282674Z'
   semantic:
     traits:
     - term: genre.adventure
@@ -122,7 +157,7 @@ metadata:
     algorithm_version: media-semantic-v1
 provenance:
   created_at: '2026-12-06'
-  updated_at: '2026-12-06'
+  updated_at: '2026-12-07'
 viewer_signals:
   primary:
     viewing: &id001

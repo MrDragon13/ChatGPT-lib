@@ -30,62 +30,77 @@ metadata:
       их личной статистики.
     directors:
     - name: Беннетт Миллер
+      profile_path: /r1XGBl8TYNuCm7APjWN8npP4DEw.jpg
       external_ids:
         tmdb: 5345
     writers:
     - name: Аарон Соркин
+      profile_path: /rcRPzHLGQIKZ6BWu5EVeDFDy75Y.jpg
       external_ids:
         tmdb: 13520
     - name: Стивен Заиллян
+      profile_path: /a8OqAfO2m7TAuewIS0dOv4ip1Vr.jpg
       external_ids:
         tmdb: 2260
     main_cast:
     - name: Брэд Питт
       character: Billy Beane
+      profile_path: /ajNaPmXVVMJFg9GWmu6MJzTaXdV.jpg
       external_ids:
         tmdb: 287
     - name: Джона Хилл
       character: Peter Brand
+      profile_path: /cymlWttB83MsAGR2EkTgANtjeRH.jpg
       external_ids:
         tmdb: 21007
     - name: Филип Сеймур Хоффман
       character: Art Howe
+      profile_path: /50rqDkmvXwjwVhFH7q6ph2Rkw7S.jpg
       external_ids:
         tmdb: 1233
     - name: Робин Райт
       character: Sharon
+      profile_path: /d3rIv0y2p0jMsQ7ViR7O1606NZa.jpg
       external_ids:
         tmdb: 32
     - name: Крис Прэтт
       character: Scott Hatteberg
+      profile_path: /cRH6HPAQ98PlOwwEvhYO4CM9lwu.jpg
       external_ids:
         tmdb: 73457
     - name: Стефен Бишоп
       character: David Justice
+      profile_path: /duiEwqhUI8gnMWHQ3K2DKO4Xo3w.jpg
       external_ids:
         tmdb: 55205
     - name: Рид Даймонд
       character: Mark Shapiro
+      profile_path: /z3ESNaXSeHiGmmhm49Og9FeXwG8.jpg
       external_ids:
         tmdb: 31508
     - name: Brent Jennings
       character: Ron Washington
+      profile_path: /1koVGx5tgu4FRSbscOTT3sWp0i9.jpg
       external_ids:
         tmdb: 84685
     - name: Ken Medlock
       character: Grady Fuson
+      profile_path: /dgbhapNyMaXNUrKau2uqMdapPLn.jpg
       external_ids:
         tmdb: 181067
     - name: Tammy Blanchard
       character: Elizabeth Hatteberg
+      profile_path: /ztbtRXEBJaOiQevIn0xNKAzu9MU.jpg
       external_ids:
         tmdb: 16859
     - name: Джек Макги
       character: John Poloni
+      profile_path: /4fmjQ4z0Y7UraH8Pk2qxABvwmGS.jpg
       external_ids:
         tmdb: 10489
     - name: Вито Руджинис
       character: Pittaro
+      profile_path: /les4ZXAb2TL1Crqa8DzGwLvwns5.jpg
       external_ids:
         tmdb: 61216
     assets:
@@ -95,15 +110,36 @@ metadata:
       backdrop:
         provider: tmdb
         path: /kYlBNDkB5qFdpTDpnlQdH0CdK3T.jpg
+      gallery:
+      - provider: tmdb
+        path: /yDyB157xeZvX3aejVowW8RpPugf.jpg
+      - provider: tmdb
+        path: /u8ZEk9zBobrxrpqiHLe41DdKWmE.jpg
+      - provider: tmdb
+        path: /iN7L98XRZe2H2EtiSRAXCkujQ1d.jpg
+      - provider: tmdb
+        path: /uiHHEFQJLP5dnPe84BU4ZB7j5PL.jpg
+      - provider: tmdb
+        path: /7Q2WBWN3gtdJUOQMXopKigOj02S.jpg
+      - provider: tmdb
+        path: /y5PH2cM3mHt2Q74lMzhuqQi93sh.jpg
+      - provider: tmdb
+        path: /mcQgtuAsI7xRAtCRqhEf4v5fluV.jpg
+      - provider: tmdb
+        path: /7BX4um8SguRb2AbnbzVWLHg3a7o.jpg
+      trailer:
+        provider: youtube
+        key: oP8waEtmboY
+        language: ru
     external_metrics:
       tmdb:
         score: 7.303
-        votes: 6193
-        observed_at: '2026-12-06'
+        votes: 6196
+        observed_at: '2026-12-07'
     provenance:
       provider: tmdb
       provider_id: 60308
-      fetched_at: '2026-12-06T19:47:47.348071Z'
+      fetched_at: '2026-12-07T12:53:27.682411Z'
   semantic:
     traits:
     - term: genre.drama
@@ -129,4 +165,4 @@ metadata:
       confidence: high
 provenance:
   created_at: '2026-12-06'
-  updated_at: '2026-12-06'
+  updated_at: '2026-12-07'

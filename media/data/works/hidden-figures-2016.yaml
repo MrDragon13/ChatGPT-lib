@@ -25,62 +25,77 @@ metadata:
       необходимых для запуска первой космической миссии.
     directors:
     - name: Theodore Melfi
+      profile_path: /hn2z28ofSNRxx4UTo6qOqzYCx0u.jpg
       external_ids:
         tmdb: 1141683
     writers:
-    - name: Theodore Melfi
-      external_ids:
-        tmdb: 1141683
     - name: Эллисон Шредер
+      profile_path: /6xLoig0tXxYu1tWxwvzZlGlxnea.jpg
       external_ids:
         tmdb: 211980
+    - name: Theodore Melfi
+      profile_path: /hn2z28ofSNRxx4UTo6qOqzYCx0u.jpg
+      external_ids:
+        tmdb: 1141683
     main_cast:
     - name: Тараджи Хенсон
       character: Katherine G. Johnson
+      profile_path: /jUU2X9mDwJaAniEmJOfvImBS9qb.jpg
       external_ids:
         tmdb: 40036
     - name: Октавия Спенсер
       character: Dorothy Vaughan
+      profile_path: /zDGydyM1fmvNWzQlTAns9IZjNxT.jpg
       external_ids:
         tmdb: 6944
     - name: Жанель Монэ
       character: Mary Jackson
+      profile_path: /eTYG6eBH1LzLWcdQJaH72Wzxemm.jpg
       external_ids:
         tmdb: 1005852
     - name: Кевин Костнер
       character: Al Harrison
+      profile_path: /bykmxJHLfbFM3NT05RZXhx8YTzF.jpg
       external_ids:
         tmdb: 1269
     - name: Кирстен Данст
       character: Vivian Mitchell
+      profile_path: /yhLKGjuiMMdbGnFrR8AREkCZcVF.jpg
       external_ids:
         tmdb: 205
     - name: Джим Парсонс
       character: Paul Stafford
+      profile_path: /4D5oAUeM2wlejSwJJ6TmKoM9Abn.jpg
       external_ids:
         tmdb: 5374
     - name: Махершала Али
       character: Jim Johnson
+      profile_path: /9ZmSejm5lnUVY5IJ1iNx2QEjnHb.jpg
       external_ids:
         tmdb: 932967
     - name: Глен Пауэлл
       character: John Glenn
+      profile_path: /7eG0GB1GY3RXI7Tg3GoKrLO9mPW.jpg
       external_ids:
         tmdb: 83271
     - name: Ariana Neal
       character: Joylette Johnson
+      profile_path: /ewm9byOrir9ssi7K95Ti3hcTopz.jpg
       external_ids:
         tmdb: 1141877
     - name: Санийя Сидни
       character: Constance Johnson
+      profile_path: /3GO94ImDSWeFiBIkKpghkcjz0Fk.jpg
       external_ids:
         tmdb: 1607523
     - name: Зани Джонс Мбаис
       character: Kathy Johnson
+      profile_path: /9PvBryAAbVDV9EbFugwF4hSp6FH.jpg
       external_ids:
         tmdb: 1734930
     - name: Донна Биско
       character: Joylette Coleman
+      profile_path: /97GlC40sehUgcIkbtDbrcCerlw.jpg
       external_ids:
         tmdb: 582892
     assets:
@@ -90,15 +105,36 @@ metadata:
       backdrop:
         provider: tmdb
         path: /rfkIeCaIHhN3K5wjJJqKmfUjYp8.jpg
+      gallery:
+      - provider: tmdb
+        path: /m4YxwcRdbt2O2f6CflpbTDZJMM3.jpg
+      - provider: tmdb
+        path: /3Bp5Df08xmBKoMbbdsKawS7zpzo.jpg
+      - provider: tmdb
+        path: /2fh7cet4XDzpRXZ6Lh6EC6KKAmd.jpg
+      - provider: tmdb
+        path: /84DdSgui5quyWDHE32MomfFQEmW.jpg
+      - provider: tmdb
+        path: /mIJF6pbIen2lRtspe1Hp0Kujp4H.jpg
+      - provider: tmdb
+        path: /wqEZ5vgdLQzs4dxPWcLnzI96js8.jpg
+      - provider: tmdb
+        path: /kJJ50CR1ktLIHyBHuAXeili85rZ.jpg
+      - provider: tmdb
+        path: /x2TiCAw41bQsnVq2M38qjVdEKst.jpg
+      trailer:
+        provider: youtube
+        key: -_Hx4jHJTxc
+        language: ru
     external_metrics:
       tmdb:
         score: 8.052
-        votes: 10885
-        observed_at: '2026-12-06'
+        votes: 10886
+        observed_at: '2026-12-07'
     provenance:
       provider: tmdb
       provider_id: 381284
-      fetched_at: '2026-12-06T19:48:13.466987Z'
+      fetched_at: '2026-12-07T12:53:27.430039Z'
   semantic:
     traits:
     - term: genre.drama
@@ -124,4 +160,4 @@ metadata:
       confidence: medium
 provenance:
   created_at: '2026-12-06'
-  updated_at: '2026-12-06'
+  updated_at: '2026-12-07'

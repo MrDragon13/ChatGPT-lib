@@ -32,59 +32,73 @@ metadata:
       находится в их руках.
     directors:
     - name: Дени Вильнёв
+      profile_path: /433lXlkdMGXzrpwnKM4Ul1sln15.jpg
       external_ids:
         tmdb: 137427
     writers:
     - name: Эрик Хайссерер
+      profile_path: /pFG6KLu3yNiiz2sHVKjdSMaPso5.jpg
       external_ids:
         tmdb: 115033
     main_cast:
     - name: Эми Адамс
       character: Louise Banks
+      profile_path: /gn0K6c6d1L6qQrRc86iL8uyIqiF.jpg
       external_ids:
         tmdb: 9273
     - name: Джереми Реннер
       character: Ian Donnelly
+      profile_path: /yB84D1neTYXfWBaV0QOE9RF2VCu.jpg
       external_ids:
         tmdb: 17604
     - name: Форест Уитакер
       character: Colonel Weber
+      profile_path: /4w7l5JUwnwFNBy7J93ZwYN1nihm.jpg
       external_ids:
         tmdb: 2178
     - name: Майкл Стулбарг
       character: Agent Halpern
+      profile_path: /aYB3SQm3h6ZyAdlbGyiNfakjx56.jpg
       external_ids:
         tmdb: 72873
     - name: Марк О'Брайен
       character: Captain Marks
+      profile_path: /8ckgltvlife4BBJcBpHEQWXfQ9p.jpg
       external_ids:
         tmdb: 225411
     - name: Ци Ма
       character: General Shang
+      profile_path: /x4fz0LCIiBNGdil3nBYO22W7QJ0.jpg
       external_ids:
         tmdb: 21629
     - name: Эбигейл Пниовски
       character: 8-Year-Old Hannah
+      profile_path: /eFjFSNghr04PT6eBHzqLCvCUiXm.jpg
       external_ids:
         tmdb: 1646444
     - name: Джулия Скарлетт Дэн
       character: 12-Year-Old Hannah
+      profile_path: /5keIOToJhdil2uaTOXq5JX4e3OR.jpg
       external_ids:
         tmdb: 1522166
     - name: Jadyn Malone
       character: 6-Year-Old Hannah
+      profile_path: /pVcseEB0gNjmkGRbvmnV8XAsPae.jpg
       external_ids:
         tmdb: 1646448
     - name: Фрэнк Шорпион
       character: Dr. Kettler
+      profile_path: /aYHpKplVgIeuN8VoJq5R1Im9QKi.jpg
       external_ids:
         tmdb: 135993
     - name: Lucas Chartier-Dessert
       character: Private Lasky
+      profile_path: /fi3OjPClyiHFom5dmtWVEaByvRY.jpg
       external_ids:
         tmdb: 1752147
     - name: Кристиан Джада
       character: Private Combs
+      profile_path: /mIyyQ8maFwGv4s4can7c0mwN9UX.jpg
       external_ids:
         tmdb: 1646452
     assets:
@@ -94,15 +108,36 @@ metadata:
       backdrop:
         provider: tmdb
         path: /8MUZz7oPXQftFTslZpRP3CVMOoq.jpg
+      gallery:
+      - provider: tmdb
+        path: /r8FD6CC3GgjWaGVkZh00AcedfpA.jpg
+      - provider: tmdb
+        path: /uKPbFF08QkRMvIAsgCh1soeyPhZ.jpg
+      - provider: tmdb
+        path: /iTyh3hqTUjiRqQo8Uz1w1KtQti9.jpg
+      - provider: tmdb
+        path: /hNCqkXbWd40eftqSdjq8TmV7Mqr.jpg
+      - provider: tmdb
+        path: /34AIyUtIbBictlaUBuGuurjJXiA.jpg
+      - provider: tmdb
+        path: /iJVkLpu0BhwhcwEMGV5vPh1pWA.jpg
+      - provider: tmdb
+        path: /nqxFQH6HQtULZ8wZu3bl6dKq8q3.jpg
+      - provider: tmdb
+        path: /jfEdwdfuJkSbwIqKJHtD8KyoCsg.jpg
+      trailer:
+        provider: youtube
+        key: bhUgYuEjSFE
+        language: ru
     external_metrics:
       tmdb:
         score: 7.639
-        votes: 20317
-        observed_at: '2026-12-06'
+        votes: 20321
+        observed_at: '2026-12-07'
     provenance:
       provider: tmdb
       provider_id: 329865
-      fetched_at: '2026-12-06T19:46:18.389909Z'
+      fetched_at: '2026-12-07T12:53:27.011103Z'
   semantic:
     traits:
     - term: genre.drama
@@ -137,4 +172,4 @@ metadata:
       confidence: high
 provenance:
   created_at: '2026-12-06'
-  updated_at: '2026-12-06'
+  updated_at: '2026-12-07'
