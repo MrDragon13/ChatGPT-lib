@@ -28,49 +28,61 @@ metadata:
       книга негритянского автомобилиста».
     directors:
     - name: Peter Farrelly
+      profile_path: /3PDYOFfk5NLmNcEz6SFZmdmqVZr.jpg
       external_ids:
         tmdb: 7396
     writers:
+    - name: Peter Farrelly
+      profile_path: /3PDYOFfk5NLmNcEz6SFZmdmqVZr.jpg
+      external_ids:
+        tmdb: 7396
     - name: Brian Hayes Currie
+      profile_path: /fZ7wnZvxVKIoYCsHYUIgmkfQwk.jpg
       external_ids:
         tmdb: 1557939
     - name: Nick Vallelonga
+      profile_path: /h0GwAHN1J5lDysqgWxMIg66LNBW.jpg
       external_ids:
         tmdb: 78336
-    - name: Peter Farrelly
-      external_ids:
-        tmdb: 7396
     main_cast:
     - name: Вигго Мортенсен
       character: Tony Lip
+      profile_path: /vH5gVSpHAMhDaFWfh0Q7BG61O1y.jpg
       external_ids:
         tmdb: 110
     - name: Махершала Али
       character: Dr. Don Shirley
+      profile_path: /9ZmSejm5lnUVY5IJ1iNx2QEjnHb.jpg
       external_ids:
         tmdb: 932967
     - name: Линда Карделлини
       character: Dolores
+      profile_path: /bcycvynDprC1rrhBNrnBjn5uOUd.jpg
       external_ids:
         tmdb: 1817
-    - name: Себастьян Манискалько
+    - name: Себастьян Манискалко
       character: Johnny Venere
+      profile_path: /bvJQGVOI8fJ9Y4eAvYqoQcOAbHZ.jpg
       external_ids:
         tmdb: 299743
     - name: Димитар Маринов
       character: Oleg
+      profile_path: /lZwHZ27xqsPsuswcxyx6uWSh5VP.jpg
       external_ids:
         tmdb: 1613744
     - name: Mike Hatton
       character: George
+      profile_path: /f1dQlVm0plWWCcFczq4d9jTQUxN.jpg
       external_ids:
         tmdb: 130532
     - name: Пи Джей Бирн
       character: Record Exec
+      profile_path: /1JVBaxRy3OxkHymD3nwBd5kVWWL.jpg
       external_ids:
         tmdb: 1211946
     - name: Джо Кортезе
       character: Gio Loscudo
+      profile_path: /4Z2PvYRrpZ27xLKnDrtX6iRmJ3e.jpg
       external_ids:
         tmdb: 830
     - name: Mary Agnes Nixon
@@ -79,6 +91,7 @@ metadata:
         tmdb: 5907315
     - name: Von Lewis
       character: Bobby Rydell
+      profile_path: /bD92UEjqBKe3Tu075Ww8BENDCaO.jpg
       external_ids:
         tmdb: 2256705
     - name: Jon Sortland
@@ -87,6 +100,7 @@ metadata:
         tmdb: 2949700
     - name: Дон Старк
       character: Jules Podell
+      profile_path: /lkPWvElz5RxR4t4v3hM4SRy5E1j.jpg
       external_ids:
         tmdb: 130129
     assets:
@@ -96,15 +110,36 @@ metadata:
       backdrop:
         provider: tmdb
         path: /5En0fmDagt3Pk8d7P3uTwfeQceg.jpg
+      gallery:
+      - provider: tmdb
+        path: /2Xe9lISpwXKhvKiHttbFfVRERQX.jpg
+      - provider: tmdb
+        path: /Arxw3x7Y1jmkYryy0CodKce0Cms.jpg
+      - provider: tmdb
+        path: /78PjwaykLY2QqhMfWRDvmfbC6EV.jpg
+      - provider: tmdb
+        path: /bjhyMfL5yLtliwBuheRD4HOI78G.jpg
+      - provider: tmdb
+        path: /maieKYuxiINbah1dnVhp7Qdk7k5.jpg
+      - provider: tmdb
+        path: /s7RAHfvC5k4xIx2URn0DbgrHHc5.jpg
+      - provider: tmdb
+        path: /3NBuTZvjWDmuISyUdRnVlDYJnLv.jpg
+      - provider: tmdb
+        path: /bVzedVBgUT5NucgBHaUfOzifMKl.jpg
+      trailer:
+        provider: youtube
+        key: PyOdoIzVRk4
+        language: ru
     external_metrics:
       tmdb:
         score: 8.224
-        votes: 13381
-        observed_at: '2026-10-18'
+        votes: 13587
+        observed_at: '2026-12-07'
     provenance:
       provider: tmdb
       provider_id: 490132
-      fetched_at: '2026-10-18T16:03:44.077226Z'
+      fetched_at: '2026-12-07T12:53:27.402693Z'
   semantic:
     traits:
     - term: genre.drama
@@ -127,7 +162,7 @@ metadata:
     algorithm_version: media-semantic-v1
 provenance:
   created_at: '2026-10-18'
-  updated_at: '2026-10-18'
+  updated_at: '2026-12-07'
 viewer_signals:
   primary:
     viewing: &id001

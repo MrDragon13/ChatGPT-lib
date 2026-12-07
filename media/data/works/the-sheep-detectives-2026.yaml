@@ -29,59 +29,73 @@ metadata:
       решает взять расследование в свои копыта.
     directors:
     - name: Кайл Балда
+      profile_path: /kjf5Thaf8s5vImSN7JUJkW6jKG8.jpg
       external_ids:
         tmdb: 8023
     writers:
     - name: Крейг Мейзин
+      profile_path: /uEhna6qcMuyU5TP7irpTUZ2ZsZc.jpg
       external_ids:
         tmdb: 35796
     main_cast:
     - name: Хью Джекман
       character: George Hardy
+      profile_path: /4Xujtewxqt6aU0Y81tsS9gkjizk.jpg
       external_ids:
         tmdb: 6968
     - name: Николас Браун
       character: Officer Tim Derry
+      profile_path: /mpKcO5QZqD0yVC91wArLUNGubGz.jpg
       external_ids:
         tmdb: 85139
     - name: Николас Галицин
       character: Elliot Matthews
+      profile_path: /hG4rH7eBMs117746bBOd8fUa4PA.jpg
       external_ids:
         tmdb: 1425934
     - name: Молли Гордон
       character: Rebecca Hampstead
+      profile_path: /5sMIadZ0CIL7IUCJHnqO4ZFsdEM.jpg
       external_ids:
         tmdb: 1782117
     - name: Джулия Луи-Дрейфус
       character: Lily (voice)
+      profile_path: /iEfHQNrVbVFesDPjdySom9nqsFg.jpg
       external_ids:
         tmdb: 15886
     - name: Брайан Крэнстон
       character: Sebastian (voice)
+      profile_path: /kNyTXGkiSP8W4Gs60hF7UoxZnWN.jpg
       external_ids:
         tmdb: 17419
     - name: Крис О’Дауд
       character: Mopple (voice)
+      profile_path: /xhfgliN8DInDVBliPq7JDeKNCvz.jpg
       external_ids:
         tmdb: 40477
     - name: Реджина Холл
       character: Cloud (voice)
+      profile_path: /jiFZ4xNrvUUZLBHnJu71CvdN4kj.jpg
       external_ids:
         tmdb: 35705
     - name: Патрик Стюарт
       character: Sir Ritchfield (voice)
+      profile_path: /3yExCGqCMfSOVVHdEYTJhXaTtFZ.jpg
       external_ids:
         tmdb: 2387
     - name: Белла Рамзи
       character: Zora (voice)
+      profile_path: /vDbgxc7RYawpB1wK7JDEj62j06H.jpg
       external_ids:
         tmdb: 1668004
     - name: Рис Дэрби
       character: Wool-Eyes (voice)
+      profile_path: /65Zy72IsUjopCkRt0s55Tk68GIm.jpg
       external_ids:
         tmdb: 82666
     - name: Бретт Голдстин
       character: Ronnie / Reggie (voice)
+      profile_path: /xYdFNE7EkncE8uiPJzT3RrkqcAQ.jpg
       external_ids:
         tmdb: 21422
     assets:
@@ -90,16 +104,37 @@ metadata:
         path: /cArYRS41NKc8kEJXrGZBWCmUmBG.jpg
       backdrop:
         provider: tmdb
+        path: /g6uEVedSBXsZ3QuXKP4WDCeSsOy.jpg
+      gallery:
+      - provider: tmdb
         path: /a8uQvrplTkhGJQog6GZ6CqF8An6.jpg
+      - provider: tmdb
+        path: /t6O6XWelu27BD0OmIDCCufZZT6d.jpg
+      - provider: tmdb
+        path: /nb12Y3qA9pj5yRhTmds0P6ASyud.jpg
+      - provider: tmdb
+        path: /tWc6xpfwsaRR6iUWojr7MxqNhps.jpg
+      - provider: tmdb
+        path: /b8QpeZ71OA8OMYQ4CefWfbSNwb4.jpg
+      - provider: tmdb
+        path: /dYLoEbFOJbqboLNyFjgd9jub0K3.jpg
+      - provider: tmdb
+        path: /h4qM9CniWxupCo82UxKUmhe9vrc.jpg
+      - provider: tmdb
+        path: /uFt2iZalzdzNCCwqED4uqyKRInH.jpg
+      trailer:
+        provider: youtube
+        key: 826SRt1CFbg
+        language: en
     external_metrics:
       tmdb:
-        score: 7.918
-        votes: 1817
-        observed_at: '2026-10-18'
+        score: 7.852
+        votes: 2001
+        observed_at: '2026-12-07'
     provenance:
       provider: tmdb
       provider_id: 1301421
-      fetched_at: '2026-10-18T15:14:48.172101Z'
+      fetched_at: '2026-12-07T12:53:28.674331Z'
   semantic:
     traits:
     - term: genre.comedy
@@ -125,7 +160,7 @@ metadata:
     algorithm_version: media-semantic-v1
 provenance:
   created_at: '2026-10-18'
-  updated_at: '2026-10-18'
+  updated_at: '2026-12-07'
 viewer_signals:
   primary:
     viewing: &id001

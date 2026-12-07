@@ -133,13 +133,13 @@ metadata:
         language: ru
     external_metrics:
       tmdb:
-        score: 8.6
-        votes: 9167
-        observed_at: '2026-12-06'
+        score: 8.609
+        votes: 9174
+        observed_at: '2026-12-07'
     provenance:
       provider: tmdb
       provider_id: 687163
-      fetched_at: '2026-12-06T23:04:25.489937Z'
+      fetched_at: '2026-12-07T12:53:27.753141Z'
   semantic:
     traits:
     - term: genre.science_fiction
@@ -171,7 +171,7 @@ metadata:
     algorithm_version: media-semantic-v1
 provenance:
   created_at: '2026-10-18'
-  updated_at: '2026-12-06'
+  updated_at: '2026-12-07'
 viewer_signals:
   primary:
     viewing: &id001

@@ -34,55 +34,68 @@ metadata:
       гей, а геев в Великобритании преследовали по закону.'
     directors:
     - name: Мортен Тильдум
+      profile_path: /yTAUscziHY7mVGQ2BdBCflGYLde.jpg
       external_ids:
         tmdb: 77965
     writers:
     - name: Graham Moore
+      profile_path: /2lf7b64qxaNHCAVoODuFCRJn95E.jpg
       external_ids:
         tmdb: 221850
     main_cast:
     - name: Бенедикт Камбербэтч
       character: Alan Turing
+      profile_path: /wz3MRiMmoz6b5X3oSzMRC9nLxY1.jpg
       external_ids:
         tmdb: 71580
     - name: Кира Найтли
       character: Joan Clarke
+      profile_path: /bRC1B2VwV0wK3ElciFAK6QZf2wD.jpg
       external_ids:
         tmdb: 116
     - name: Мэтью Гуд
       character: Hugh Alexander
+      profile_path: /3XaKKl0bKswTWbJ0Lh9nZ4UdAQo.jpg
       external_ids:
         tmdb: 1247
     - name: Рори Киннир
       character: Detective Robert Nock
+      profile_path: /8aEABMeHXOozwE5DrMxUlCM9mpG.jpg
       external_ids:
         tmdb: 139549
     - name: Аллен Лич
       character: John Cairncross
+      profile_path: /cJZSyKNUKwdNPEgkt2ocXohtUBH.jpg
       external_ids:
         tmdb: 85718
     - name: Мэттью Бирд
       character: Peter Hilton
+      profile_path: /qbFEcaQLnE0bU8xutnsmYzKrjn0.jpg
       external_ids:
         tmdb: 213394
     - name: Чарльз Дэнс
       character: Commander Denniston
+      profile_path: /28ElvRC5ftOSzZBFM0cn4XrwH36.jpg
       external_ids:
         tmdb: 4391
     - name: Марк Стронг
       character: Stewart Menzies
+      profile_path: /3cNmatYsoifytg7TfQhI1EHow3v.jpg
       external_ids:
         tmdb: 2983
     - name: Джеймс Норткот
       character: Jack Good
+      profile_path: /7eON5XLEGFseOWhSXDh7h5JsF9H.jpg
       external_ids:
         tmdb: 1362119
     - name: Том Гудман-Хилл
       character: Sergeant Staehl
+      profile_path: /3LhuG5oJ1ZBIaKdHZBVC9LFF2jK.jpg
       external_ids:
         tmdb: 43034
     - name: Стивен Вэддингтон
       character: Superintendent Smith
+      profile_path: /hTsS9lg5Qi8KeWXmnMn45LfnIAx.jpg
       external_ids:
         tmdb: 27764
     - name: Илан Гудман
@@ -96,15 +109,36 @@ metadata:
       backdrop:
         provider: tmdb
         path: /8FCHJ21JBQOgATY2WI8vwYAiXg8.jpg
+      gallery:
+      - provider: tmdb
+        path: /4vf5Fv6OVXXrNqEXqiJnWxnNSyV.jpg
+      - provider: tmdb
+        path: /gLQoJ9P79g501oEEtrN8zMlCPpx.jpg
+      - provider: tmdb
+        path: /jFp5aAlGQ1H3gwdORL2urr8dnoN.jpg
+      - provider: tmdb
+        path: /sixfWYfNegaGGHKdXrNNUHaMiAC.jpg
+      - provider: tmdb
+        path: /paB4350fy975pWMwPriiOUWDkFJ.jpg
+      - provider: tmdb
+        path: /caQp2MhwfrTYGqVr7d9ayn8tqQ7.jpg
+      - provider: tmdb
+        path: /usuRn9DUKQQr4nBWnrQzlOuZ1Q4.jpg
+      - provider: tmdb
+        path: /kfWWVTNIs4BQ79DtN732CHde3IX.jpg
+      trailer:
+        provider: youtube
+        key: EzpgQySQI3Y
+        language: ru
     external_metrics:
       tmdb:
         score: 7.975
-        votes: 18761
-        observed_at: '2026-12-06'
+        votes: 18763
+        observed_at: '2026-12-07'
     provenance:
       provider: tmdb
       provider_id: 205596
-      fetched_at: '2026-12-06T20:13:53.452428Z'
+      fetched_at: '2026-12-07T12:53:28.194991Z'
   semantic:
     traits:
     - term: genre.drama
@@ -133,4 +167,4 @@ metadata:
       confidence: medium
 provenance:
   created_at: '2026-12-06'
-  updated_at: '2026-12-06'
+  updated_at: '2026-12-07'

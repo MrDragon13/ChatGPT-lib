@@ -31,35 +31,43 @@ metadata:
       конце концов был установлен! Это случилось в 1967 году…
     directors:
     - name: Roger Donaldson
+      profile_path: /qh19qXD1JpFSNhRKtg2vm9nDTwY.jpg
       external_ids:
         tmdb: 21370
     writers:
     - name: Roger Donaldson
+      profile_path: /qh19qXD1JpFSNhRKtg2vm9nDTwY.jpg
       external_ids:
         tmdb: 21370
     main_cast:
     - name: Энтони Хопкинс
       character: Burt Munro
+      profile_path: /iaf7SHSkGDpnyrDh1Jolilwk2TD.jpg
       external_ids:
         tmdb: 4173
     - name: Уолтон Гоггинс
       character: Marty Dickerson
+      profile_path: /5lcVMJbWrNDFiWa1WxK4oR8zwev.jpg
       external_ids:
         tmdb: 27740
     - name: Дайан Ладд
       character: Ada
+      profile_path: /l09hDywACsXFkmSy7d8V2YJiRNW.jpg
       external_ids:
         tmdb: 6587
     - name: Брюс Гринвуд
       character: Jerry
+      profile_path: /AmfylDaijUHq8cHMq002xfkW7Vk.jpg
       external_ids:
         tmdb: 21089
     - name: Iain Rea
       character: George
+      profile_path: /tEA6qxH2GkzVLnpbr2I1OUDRMjh.jpg
       external_ids:
         tmdb: 60368
     - name: Tessa Mitchell
       character: Sarah
+      profile_path: /2IyedF2mMpCHlRdeUJO2a6A4nRU.jpg
       external_ids:
         tmdb: 60370
     - name: Aaron Murphy
@@ -68,6 +76,7 @@ metadata:
         tmdb: 60369
     - name: Tim Shadbolt
       character: Frank
+      profile_path: /dWDZcqIW7wQeC2SsYUiEg4hjAHe.jpg
       external_ids:
         tmdb: 60371
     - name: Annie Whittle
@@ -76,6 +85,7 @@ metadata:
         tmdb: 60372
     - name: Greg Johnson
       character: Duncan
+      profile_path: /rGrj5sqHkkTr2EBYPF5f3XBJTub.jpg
       external_ids:
         tmdb: 46398
     - name: Kate Sullivan
@@ -84,6 +94,7 @@ metadata:
         tmdb: 60374
     - name: Энтони Старр
       character: Jeff
+      profile_path: /xx3As5SWcE8vYOKZgtjDjqmT3jc.jpg
       external_ids:
         tmdb: 60373
     assets:
@@ -93,15 +104,36 @@ metadata:
       backdrop:
         provider: tmdb
         path: /qKxAghWoR2M8ZIheMpbHp8jeXFi.jpg
+      gallery:
+      - provider: tmdb
+        path: /k63u1PAW8aL7hy1Rwtn0d0oy4rn.jpg
+      - provider: tmdb
+        path: /y2XIoAPL5f8VKNkxtU5t2LhuYuD.jpg
+      - provider: tmdb
+        path: /iBr3moIn8U3y0sDSNBgiP0lqTzp.jpg
+      - provider: tmdb
+        path: /jUcgIjUh6FTeNgmLLemyccpSODd.jpg
+      - provider: tmdb
+        path: /f3GsNyyCAWVaqxEFaKGFGSCfyZx.jpg
+      - provider: tmdb
+        path: /48vJnEFTRLaNA7FSusdFaQ9zTd0.jpg
+      - provider: tmdb
+        path: /qItmA7SS8JeA7s8WiPavacljxaH.jpg
+      - provider: tmdb
+        path: /aoF2wOY0v6FaLutgEqdOVrGdrQD.jpg
+      trailer:
+        provider: youtube
+        key: 02Yy1vihIKs
+        language: en
     external_metrics:
       tmdb:
-        score: 7.672
-        votes: 954
-        observed_at: '2026-12-06'
+        score: 7.67
+        votes: 955
+        observed_at: '2026-12-07'
     provenance:
       provider: tmdb
       provider_id: 9912
-      fetched_at: '2026-12-06T20:12:46.953225Z'
+      fetched_at: '2026-12-07T12:53:28.706485Z'
   semantic:
     traits:
     - term: genre.adventure
@@ -130,4 +162,4 @@ metadata:
       confidence: medium
 provenance:
   created_at: '2026-12-06'
-  updated_at: '2026-12-06'
+  updated_at: '2026-12-07'

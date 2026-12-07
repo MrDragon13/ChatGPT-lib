@@ -29,6 +29,7 @@ metadata:
       логике, а нечто жуткое может скрываться за каждым углом.
     directors:
     - name: Кейн Парсонс
+      profile_path: /l4hXiK0NI84l328p6V3DEvDtgFE.jpg
       external_ids:
         tmdb: 3688382
     writers:
@@ -38,50 +39,62 @@ metadata:
     main_cast:
     - name: Чиветел Эджиофор
       character: Clark
+      profile_path: /kq5DDnqqofoRI0t6ddtRlsJnNPT.jpg
       external_ids:
         tmdb: 5294
     - name: Ренате Реинсве
       character: Mary
+      profile_path: /q0ljTd4fyFSJKxPgmcrKtdg3HKo.jpg
       external_ids:
         tmdb: 1576786
     - name: Финн Беннетт
       character: Bobby
+      profile_path: /p4ya77nmLlhS2cyPKUZi9zVD4Mu.jpg
       external_ids:
         tmdb: 1512452
     - name: Лукита Максуэлл
       character: Kat
+      profile_path: /g5g6XxUAtSdPfsJrSoFkl7vH51d.jpg
       external_ids:
         tmdb: 1709431
     - name: Марк Дюпласс
       character: Phil
+      profile_path: /lRDf99rAfcdqt8Cqk4LsIT7XSD2.jpg
       external_ids:
         tmdb: 45407
     - name: Эван Джогиа
       character: Naren Warne
+      profile_path: /7BX0Lg39bHlgtvWZpszTr1YjTAW.jpg
       external_ids:
         tmdb: 212934
     - name: Роберт Боброцкий
       character: Pirate Clark
+      profile_path: /3SK7NuuBKR5PSJwsQ7HO4qHIM9C.jpg
       external_ids:
         tmdb: 4848549
     - name: Эмбер Эмброуз
       character: Young Mary
+      profile_path: /w7h6l4ltuWaMYanGgzwyhAHGL2y.jpg
       external_ids:
         tmdb: 5725467
     - name: Криста Косонен
       character: Nora
+      profile_path: /7iW2mxbxBgV5sX2y0fSY78lewW4.jpg
       external_ids:
         tmdb: 72482
     - name: Филип Грэйнджер
       character: Meterman
+      profile_path: /bkrnrtSiUnumWVpAOy5QDcOePiA.jpg
       external_ids:
         tmdb: 64670
     - name: Кэтрин Изабель
       character: Robin
+      profile_path: /hX6i25ieoEJEZ1jV81qob2Na0su.jpg
       external_ids:
         tmdb: 27136
     - name: Питер Нью
       character: Big Wayne
+      profile_path: /bT71ieZH2qhgxLNTPyorMlVp3PN.jpg
       external_ids:
         tmdb: 83424
     assets:
@@ -90,16 +103,37 @@ metadata:
         path: /oBY8IQb9NpzbkCo0xzpz7Q1DCu.jpg
       backdrop:
         provider: tmdb
+        path: /QNE9Ihuas4duMHJYGQgAcuRtXz.jpg
+      gallery:
+      - provider: tmdb
         path: /dqmMWNWfLnExDRpMtIMqI97GQFR.jpg
+      - provider: tmdb
+        path: /wjwMC7u3xWKkrronolBqsIy4L0L.jpg
+      - provider: tmdb
+        path: /2aA8iPlMCks3k131ymFBAY6FL0b.jpg
+      - provider: tmdb
+        path: /1Pt0RBHUmoqNBfBGOza4qs5N0L0.jpg
+      - provider: tmdb
+        path: /eQ93Xg1KEVbEyMHEahUUaUdVoAb.jpg
+      - provider: tmdb
+        path: /fF98whsBr0Kk565PaFap4A4LVPr.jpg
+      - provider: tmdb
+        path: /hdb37RqVWtUWksDnqXmbVq1CADF.jpg
+      - provider: tmdb
+        path: /7oPVOEez8sasObq1xif6DdvvNWn.jpg
+      trailer:
+        provider: youtube
+        key: 4S6d1ROUiDc
+        language: ru
     external_metrics:
       tmdb:
-        score: 7.009
-        votes: 3769
-        observed_at: '2026-10-18'
+        score: 6.978
+        votes: 4272
+        observed_at: '2026-12-07'
     provenance:
       provider: tmdb
       provider_id: 1083381
-      fetched_at: '2026-10-18T15:46:41.680831Z'
+      fetched_at: '2026-12-07T12:53:27.073775Z'
   semantic:
     traits:
     - term: genre.science_fiction
@@ -125,7 +159,7 @@ metadata:
     algorithm_version: media-semantic-v1
 provenance:
   created_at: '2026-10-18'
-  updated_at: '2026-10-18'
+  updated_at: '2026-12-07'
 viewer_signals:
   primary:
     viewing: &id001

@@ -28,59 +28,73 @@ metadata:
       бюджетом. Ситуация осложняется пропажей исполнителя главной роли.
     directors:
     - name: Дэвид Литч
+      profile_path: /aWDxGlWkFVhs80DQMEE5A7c7YBr.jpg
       external_ids:
         tmdb: 40684
     writers:
     - name: Дрю Пирс
+      profile_path: /4NQlBx0ttphcz4fdEd7t6qOVhFR.jpg
       external_ids:
         tmdb: 1239407
     main_cast:
     - name: Райан Гослинг
       character: Colt Seavers
+      profile_path: /9VNFtyuhEe1yx2uG5ZIjF4EFbLS.jpg
       external_ids:
         tmdb: 30614
     - name: Эмили Блант
       character: Jody Moreno
+      profile_path: /5nCSG5TL1bP1geD8aaBfaLnLLCD.jpg
       external_ids:
         tmdb: 5081
     - name: Аарон Тейлор-Джонсон
       character: Tom Ryder
+      profile_path: /pFtHhih2XEaFaD3qOFyQW6q83br.jpg
       external_ids:
         tmdb: 27428
     - name: Ханна Уоддингем
       character: Gail Meyer
+      profile_path: /eHAICyhvjiRZCgzKyJCk9hWnnjr.jpg
       external_ids:
         tmdb: 1278487
     - name: Тереза Палмер
       character: Iggy Starr
+      profile_path: /sjSiLSCp9LS1Z0nyGpmquTBuUyr.jpg
       external_ids:
         tmdb: 20374
     - name: Стефани Сюй
       character: Alma Milan
+      profile_path: /8gb3lfIHKQAGOQyeC4ynQPsCiHr.jpg
       external_ids:
         tmdb: 1381186
     - name: Уинстон Дьюк
       character: Dan Tucker
+      profile_path: /MhBiZbryibwuoEtPL9Ns8pYHC1.jpg
       external_ids:
         tmdb: 1447932
     - name: Бен Найт
       character: Dressler
+      profile_path: /grWRhONfetAXzbU3vNwIAunXZw7.jpg
       external_ids:
         tmdb: 2295806
     - name: Матусе Пас
       character: Doone
+      profile_path: /3D61zv4m0mEqAzSRq1DcKBX9fIU.jpg
       external_ids:
         tmdb: 3054747
     - name: Адам Данн
       character: Nigel
+      profile_path: /evIYbZYGzodkaVmniiYe2nhoSAD.jpg
       external_ids:
         tmdb: 3430988
     - name: Зара Майклз
       character: Venti Kushner
+      profile_path: /dTJopTPVQVv6Hvm839vWJAdMayS.jpg
       external_ids:
         tmdb: 1673717
     - name: Иоан Саула
       character: Birdie the PA
+      profile_path: /bW1Uf7t2JlMbmTk2NPm3KsLdQzQ.jpg
       external_ids:
         tmdb: 2917826
     assets:
@@ -90,15 +104,36 @@ metadata:
       backdrop:
         provider: tmdb
         path: /2rjI2uXmjitMAaXVO21r9ao7v2j.jpg
+      gallery:
+      - provider: tmdb
+        path: /H5HjE7Xb9N09rbWn1zBfxgI8uz.jpg
+      - provider: tmdb
+        path: /1jj4HXkx0pvEYhISYqktADYAITJ.jpg
+      - provider: tmdb
+        path: /f8Ybxzmh8CwJnRc2QnOKrqRjHRi.jpg
+      - provider: tmdb
+        path: /84u33jkgzy94vo3j51Pb4d2CirR.jpg
+      - provider: tmdb
+        path: /csddHJsqW7Cq4nW7r2fAJQ4Ob9Z.jpg
+      - provider: tmdb
+        path: /g6bQnBSTmFEYvLz7DqaSlq57lTl.jpg
+      - provider: tmdb
+        path: /6qMvSHBgLWJV1o7ycTg2cIDf7tD.jpg
+      - provider: tmdb
+        path: /tMbrIxTNQsCkWRXgvag3n2c9itJ.jpg
+      trailer:
+        provider: youtube
+        key: EySdVK0NK1Y
+        language: en
     external_metrics:
       tmdb:
-        score: 6.942
-        votes: 4255
-        observed_at: '2026-12-06'
+        score: 6.941
+        votes: 4256
+        observed_at: '2026-12-07'
     provenance:
       provider: tmdb
       provider_id: 746036
-      fetched_at: '2026-12-06T20:12:12.515498Z'
+      fetched_at: '2026-12-07T12:53:28.131485Z'
   semantic:
     traits:
     - term: genre.action
@@ -130,4 +165,4 @@ metadata:
       confidence: high
 provenance:
   created_at: '2026-12-06'
-  updated_at: '2026-12-06'
+  updated_at: '2026-12-07'

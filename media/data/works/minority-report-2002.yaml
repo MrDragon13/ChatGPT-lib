@@ -38,10 +38,12 @@ metadata:
       \ не так идеальна, как этого хотелось бы многим..."
     directors:
     - name: Стивен Спилберг
+      profile_path: /tZxcg19YQ3e8fJ0pOs7hjlnmmr6.jpg
       external_ids:
         tmdb: 488
     writers:
     - name: Скотт Фрэнк
+      profile_path: /xoaCq1717lTUl89dHU4WdO1BM2L.jpg
       external_ids:
         tmdb: 2199
     - name: Джон Коэн
@@ -50,50 +52,62 @@ metadata:
     main_cast:
     - name: Том Круз
       character: Chief John Anderton
+      profile_path: /maf8PhSvDCdEwjEMbYfGpojR5RP.jpg
       external_ids:
         tmdb: 500
     - name: Колин Фаррелл
       character: Danny Witwer
+      profile_path: /5FdalJbrbZ5UCsED5rFrXpvbqJa.jpg
       external_ids:
         tmdb: 72466
     - name: Саманта Мортон
       character: Agatha
+      profile_path: /kHSfnDFbfeKah823y0Gr14lbt31.jpg
       external_ids:
         tmdb: 2206
     - name: Макс фон Сюдов
       character: Director Lamar Burgess
+      profile_path: /u16BsGyT6v9yuO7wWAF62NayDth.jpg
       external_ids:
         tmdb: 2201
     - name: Лоис Смит
       character: Dr. Iris Hineman
+      profile_path: /unvPSZshdNoj7c5wl6D30gPwKtS.jpg
       external_ids:
         tmdb: 2207
     - name: Петер Стормаре
       character: Dr. Solomon Eddie
+      profile_path: /1rtpuUqBV29jDc1huUhtjGDbEwn.jpg
       external_ids:
         tmdb: 53
     - name: Тим Блейк Нельсон
       character: Gideon
+      profile_path: /rWuTGiAMaaHIJ30eRkQS23LbRSW.jpg
       external_ids:
         tmdb: 1462
     - name: Стив Харрис
       character: Jad
+      profile_path: /6qD0I3RPe2ivV5GdXgW3tJHSu1e.jpg
       external_ids:
         tmdb: 2202
     - name: Кэтрин Моррис
       character: Lara Clarke
+      profile_path: /q189KhrMoKyQJsvwOE7x2nWAeEi.jpg
       external_ids:
         tmdb: 2208
     - name: Майк Биндер
       character: Leo Crow
+      profile_path: /u6fdfrny6hhvRuS4mRbR4Wkp97C.jpg
       external_ids:
         tmdb: 24173
     - name: Дэниэл Лондон
       character: Wally the Caretaker
+      profile_path: /feRkUWfs2LpVzULMdkpBHN5JYdM.jpg
       external_ids:
         tmdb: 95604
     - name: Нил Макдона
       character: Fletcher
+      profile_path: /3mI3i1CpjATSCta1Tb2qsyl1KCh.jpg
       external_ids:
         tmdb: 2203
     assets:
@@ -103,15 +117,36 @@ metadata:
       backdrop:
         provider: tmdb
         path: /PrMb3oeEluauy0q9ZO5xL33A6C.jpg
+      gallery:
+      - provider: tmdb
+        path: /r1gLQFbpkWWLrOEPmpqzzMIUxxj.jpg
+      - provider: tmdb
+        path: /LFC6sQlVqHRI9DlJDgV4MFmCni.jpg
+      - provider: tmdb
+        path: /1Tx5tHyPnhS1WgDzzsywbcFkcDA.jpg
+      - provider: tmdb
+        path: /qq4H9JfBKQ5DarMLI6lhUQjn9D7.jpg
+      - provider: tmdb
+        path: /5ZNzWllcMQw7ah0jIEkAhxHNQHl.jpg
+      - provider: tmdb
+        path: /xDMSwEumJW2RjQ9gZPBKg0j6UbL.jpg
+      - provider: tmdb
+        path: /wO2hTjqBkEcJfjgGs561fr4kVmS.jpg
+      - provider: tmdb
+        path: /h1OjuNloqmNL93qv8DrGZH5kkV0.jpg
+      trailer:
+        provider: youtube
+        key: JeXhGZgEFfs
+        language: ru
     external_metrics:
       tmdb:
         score: 7.36
-        votes: 10207
-        observed_at: '2026-12-06'
+        votes: 10210
+        observed_at: '2026-12-07'
     provenance:
       provider: tmdb
       provider_id: 180
-      fetched_at: '2026-12-06T19:48:40.501885Z'
+      fetched_at: '2026-12-07T12:53:27.642048Z'
   semantic:
     traits:
     - term: genre.action
@@ -149,7 +184,7 @@ metadata:
       confidence: high
 provenance:
   created_at: '2026-12-06'
-  updated_at: '2026-12-06'
+  updated_at: '2026-12-07'
 viewer_signals:
   primary:
     viewing: &id001

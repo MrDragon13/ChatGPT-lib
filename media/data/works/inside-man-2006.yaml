@@ -32,6 +32,7 @@ metadata:
       без того чрезвычайно хрупкую ситуацию…
     directors:
     - name: Спайк Ли
+      profile_path: /2KOHXgk2uoRXl6u7V9xpAIo3uay.jpg
       external_ids:
         tmdb: 5281
     writers:
@@ -41,50 +42,62 @@ metadata:
     main_cast:
     - name: Дензел Вашингтон
       character: Keith Frazier
+      profile_path: /jj2Gcobpopokal0YstuCQW0ldJ4.jpg
       external_ids:
         tmdb: 5292
     - name: Клайв Оуэн
       character: Dalton Russell
+      profile_path: /xlWpuLgwxMnZEVgV9OID1TkUNtP.jpg
       external_ids:
         tmdb: 2296
     - name: Джоди Фостер
       character: Madeleine White
+      profile_path: /5emVgsLFlU6SmeBIFsF2Y7aqwtG.jpg
       external_ids:
         tmdb: 1038
     - name: Кристофер Пламмер
       character: Arthur Case
+      profile_path: /u0YBwss0ebEUp8sjRtQKnK2wZdR.jpg
       external_ids:
         tmdb: 290
     - name: Уиллем Дефо
       character: John Darius
+      profile_path: /ui8e4sgZAwMPi3hzEO53jyBJF9B.jpg
       external_ids:
         tmdb: 5293
     - name: Чиветел Эджиофор
       character: Bill Mitchell
+      profile_path: /kq5DDnqqofoRI0t6ddtRlsJnNPT.jpg
       external_ids:
         tmdb: 5294
     - name: Carlos Andrés Gómez
       character: Steve
+      profile_path: /9fmpgP5iaKb2pdZuXLh4kRktRHv.jpg
       external_ids:
         tmdb: 5295
     - name: Ким Дайректор
       character: Stevie
+      profile_path: /va3lHRPsyhA2jwb7sUIu0Kxngmy.jpg
       external_ids:
         tmdb: 4889
     - name: Джеймс Рэнсон
       character: Steve-O
+      profile_path: /n1O0RnxKPfxvVJUh13Gr0pPGlvd.jpg
       external_ids:
         tmdb: 5296
     - name: Bernie Rachelle
       character: Chaim
+      profile_path: /3vLedN68rG9VfUfKyVdNpj39ME7.jpg
       external_ids:
         tmdb: 5297
     - name: Питер Герети
       character: Captain Coughlin
+      profile_path: /sE9fH3OxrmDflTSM3ac4ALzCjpa.jpg
       external_ids:
         tmdb: 1986
     - name: Victor Colicchio
       character: Sergeant Collins
+      profile_path: /9tb9liRCS3qdwDRHmI5lTENbRQe.jpg
       external_ids:
         tmdb: 5298
     assets:
@@ -94,15 +107,36 @@ metadata:
       backdrop:
         provider: tmdb
         path: /tOkSenL74N23O4S7wjJSUHz7Aeh.jpg
+      gallery:
+      - provider: tmdb
+        path: /8b4vDh7hNSLZKyAYUnZJalExbJb.jpg
+      - provider: tmdb
+        path: /2h3QKx9mXCT39iBNfrL5zVIbziP.jpg
+      - provider: tmdb
+        path: /uxbVIwkhwhLsZJTZKL8VHAgB3ip.jpg
+      - provider: tmdb
+        path: /6libokLFpgdNbhKZLNOeDyACSPW.jpg
+      - provider: tmdb
+        path: /cd1LVxvax4P4QMusXR9prD8BPwo.jpg
+      - provider: tmdb
+        path: /bRTUxRJ0XXMaG5jdBa1DvtzK99.jpg
+      - provider: tmdb
+        path: /kluoZSUQA4I9tJ927nxXfV8CmDa.jpg
+      - provider: tmdb
+        path: /8z9EUqkDOcGCEbpl6TnDrOLpQM2.jpg
+      trailer:
+        provider: youtube
+        key: -bm2Z0JMYHM
+        language: ru
     external_metrics:
       tmdb:
         score: 7.41
-        votes: 6632
-        observed_at: '2026-10-18'
+        votes: 6732
+        observed_at: '2026-12-07'
     provenance:
       provider: tmdb
       provider_id: 388
-      fetched_at: '2026-10-18T16:27:11.286833Z'
+      fetched_at: '2026-12-07T12:53:27.497576Z'
   semantic:
     traits:
     - term: genre.crime
@@ -134,7 +168,7 @@ metadata:
     algorithm_version: media-semantic-v1
 provenance:
   created_at: '2026-10-18'
-  updated_at: '2026-10-18'
+  updated_at: '2026-12-07'
 viewer_signals:
   primary:
     viewing: &id001

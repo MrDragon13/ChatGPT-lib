@@ -35,62 +35,76 @@ metadata:
       в итоге влюбляется в нее…
     directors:
     - name: Тони Скотт
+      profile_path: /5PYRgW97xk9iNVC8dS0seoIliRR.jpg
       external_ids:
         tmdb: 893
     writers:
+    - name: Терри Россио
+      profile_path: /2lFWE9cgBcrbhSI0wtlYGs5VKVJ.jpg
+      external_ids:
+        tmdb: 1706
     - name: Билл Марсили
       external_ids:
         tmdb: 52927
-    - name: Терри Россио
-      external_ids:
-        tmdb: 1706
     main_cast:
     - name: Дензел Вашингтон
       character: Doug Carlin
+      profile_path: /jj2Gcobpopokal0YstuCQW0ldJ4.jpg
       external_ids:
         tmdb: 5292
     - name: Паула Паттон
       character: Claire Kuchever
+      profile_path: /afEkMmwkHkmBsOHeor2vZKWzeGf.jpg
       external_ids:
         tmdb: 52851
     - name: Вэл Килмер
       character: Paul Pryzwarra
+      profile_path: /j2bJH6rxZkJJt8tHsBFMOxIVZdE.jpg
       external_ids:
         tmdb: 5576
     - name: Джеймс Кэвизел
       character: Carroll Oerstadt
+      profile_path: /3dwavYsGYA6zzzipfdLIHbudIZW.jpg
       external_ids:
         tmdb: 8767
     - name: Адам Голдберг
       character: Denny
+      profile_path: /itmV0tx1LptECxqFGfyPeVl6lM4.jpg
       external_ids:
         tmdb: 6163
     - name: Элден Хенсон
       character: Gunnars
+      profile_path: /8U5g30U76UJe0erbJdWjGLVz7NF.jpg
       external_ids:
         tmdb: 20220
     - name: Эрика Александер
       character: Shanti
+      profile_path: /8o9KbXYoRi9v1u94nbjrslOzE0n.jpg
       external_ids:
         tmdb: 33655
     - name: Брюс Гринвуд
       character: Jack McCready
+      profile_path: /AmfylDaijUHq8cHMq002xfkW7Vk.jpg
       external_ids:
         tmdb: 21089
     - name: Мэтт Крэйвен
       character: Larry Minuti
+      profile_path: /tWF8B3Dj7zvKRmkTplp7ice6Wo9.jpg
       external_ids:
         tmdb: 13525
     - name: Энрике Кастильо
       character: Claire's Father
+      profile_path: /aKuTti43jY8LZr2oKDcQWdAhnLq.jpg
       external_ids:
         tmdb: 16427
     - name: Марк Финни
       character: Agent Donnelly
+      profile_path: /nhTAcrKt29c3LCZVaWBTVg8Ayuh.jpg
       external_ids:
         tmdb: 52926
     - name: Рич Хатчман
       character: Agent Stalhuth
+      profile_path: /9UYtBar8UGieprOMbyTre5xIju.jpg
       external_ids:
         tmdb: 52924
     assets:
@@ -100,15 +114,36 @@ metadata:
       backdrop:
         provider: tmdb
         path: /mhi2fRCbEXtN43FNiq45WQg0DFe.jpg
+      gallery:
+      - provider: tmdb
+        path: /1RHFlMniSokkeXBg3EhjhNzCnJz.jpg
+      - provider: tmdb
+        path: /doURjrcHMXg1oi9lSWunuPvwqcS.jpg
+      - provider: tmdb
+        path: /pfmRCfljWnfUzjleFgtPDYBgrkG.jpg
+      - provider: tmdb
+        path: /kQ37HVwqvwmGBhRDLCwCubce1dH.jpg
+      - provider: tmdb
+        path: /9IMpT5HwZHgBs75laxR9YEzjenC.jpg
+      - provider: tmdb
+        path: /w7i0pMeGe91bkpVI8mVZmAhmZ80.jpg
+      - provider: tmdb
+        path: /amA1ccamzxq5H6lN6xpa9WGBldg.jpg
+      - provider: tmdb
+        path: /r5tJc2NV6bKqdhtjx25enNlB6ll.jpg
+      trailer:
+        provider: youtube
+        key: icl7vsDT_ZE
+        language: ru
     external_metrics:
       tmdb:
-        score: 6.9
-        votes: 5501
-        observed_at: '2026-10-08'
+        score: 6.897
+        votes: 5620
+        observed_at: '2026-12-07'
     provenance:
       provider: tmdb
       provider_id: 7551
-      fetched_at: '2026-10-08T07:39:37.982050Z'
+      fetched_at: '2026-12-07T12:53:27.148521Z'
   semantic:
     traits:
     - term: genre.action
@@ -143,7 +178,7 @@ metadata:
     algorithm_version: media-semantic-v1
 provenance:
   created_at: '2026-10-08'
-  updated_at: '2026-10-08'
+  updated_at: '2026-12-07'
 viewer_signals:
   primary:
     viewing: &id001

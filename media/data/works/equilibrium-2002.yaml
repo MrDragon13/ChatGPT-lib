@@ -32,77 +32,112 @@ metadata:
       что приводит его к противоречию с самим собой и с начальством.
     directors:
     - name: Курт Уиммер
+      profile_path: /w6yuLCfWRWXcFfAcTAmVV3xceHC.jpg
       external_ids:
         tmdb: 13927
     writers:
     - name: Курт Уиммер
+      profile_path: /w6yuLCfWRWXcFfAcTAmVV3xceHC.jpg
       external_ids:
         tmdb: 13927
     main_cast:
     - name: Кристиан Бейл
       character: John Preston
+      profile_path: /7Pxez9J8fuPd2Mn9kex13YALrCQ.jpg
       external_ids:
         tmdb: 3894
     - name: Эмили Уотсон
       character: Mary O'Brien
+      profile_path: /bd0qiJXHoLNpkCqABsh67AKRtjC.jpg
       external_ids:
         tmdb: 1639
     - name: Тэй Диггз
       character: Brandt
+      profile_path: /1GVbezrPYdbmo7fJGtishxWf0aP.jpg
       external_ids:
         tmdb: 17637
     - name: Энгус Макфадьен
       character: DuPont
+      profile_path: /yUuA7U3lw6yM0Eb6mD83qYeevH2.jpg
       external_ids:
         tmdb: 2464
     - name: Шон Бин
       character: Errol Partridge
+      profile_path: /kTjiABk3TJ3yI0Cto5RsvyT6V3o.jpg
       external_ids:
         tmdb: 48
     - name: Шон Пертви
       character: Father
+      profile_path: /j4pAEMhKL5vA61ADrkxxLFtcI4c.jpg
       external_ids:
         tmdb: 28848
     - name: Мэтью Харбор
       character: Robbie Preston
+      profile_path: /bX1GrGZMczHRMGnPXSp9meKRcQf.jpg
       external_ids:
         tmdb: 52401
     - name: Уильям Фихтнер
       character: Jürgen
+      profile_path: /wWtJOoaNAwPparpzMNuRBjvxwEf.jpg
       external_ids:
         tmdb: 886
     - name: Доминик Пёрселл
       character: Seamus
+      profile_path: /5GtHSYdnH7o2x5UIm09XqqLoJKO.jpg
       external_ids:
         tmdb: 10862
     - name: Дэвид Хеммингс
       character: Proctor
+      profile_path: /j2Qe29E3INSuAwgHO2EVCHMoDvy.jpg
       external_ids:
         tmdb: 15196
     - name: Кристиан Карманн
       character: Officer in Charge
+      profile_path: /x5uxYa22YiNK0m5q0uAUKnkbf2k.jpg
       external_ids:
         tmdb: 43454
     - name: Джон Кеог
       character: Chemist
+      profile_path: /oCqVaLtW9n887kmM0ri7j3FK7Bb.jpg
       external_ids:
         tmdb: 49486
     assets:
       poster:
         provider: tmdb
-        path: /3L8uAS38M7sgehBoZ7ao2FooG2j.jpg
+        path: /4qxpHQgfJfDuph04uhsaWKJbQz.jpg
       backdrop:
         provider: tmdb
         path: /kSycj00Oteq910zUGrsvCfjR2wk.jpg
+      gallery:
+      - provider: tmdb
+        path: /dQutbCXdvcoRORJTcnakrICCkDb.jpg
+      - provider: tmdb
+        path: /ryBuLrCuc7nje2H1AFkR7u9JIRw.jpg
+      - provider: tmdb
+        path: /mBdZvD8jCDXDHmtVDLOJeAErxVw.jpg
+      - provider: tmdb
+        path: /huZZBPyYUnMPCnrAFyJhnwYsQx9.jpg
+      - provider: tmdb
+        path: /4K8a76qDhC8Oz0WLs8COLxoseIk.jpg
+      - provider: tmdb
+        path: /bEDbVvvKPSXBbGpJrOtYbma3Xa.jpg
+      - provider: tmdb
+        path: /akkHt3S4mupdnuryorQSXuGqAa.jpg
+      - provider: tmdb
+        path: /n62uz6D7RjLjLln5fiKR95GTrJz.jpg
+      trailer:
+        provider: youtube
+        key: KTkAAC11w80
+        language: en
     external_metrics:
       tmdb:
-        score: 7.1
-        votes: 5275
-        observed_at: '2026-10-18'
+        score: 7.059
+        votes: 5369
+        observed_at: '2026-12-07'
     provenance:
       provider: tmdb
       provider_id: 7299
-      fetched_at: '2026-10-18T16:47:37.967368Z'
+      fetched_at: '2026-12-07T12:53:27.283464Z'
   semantic:
     traits:
     - term: genre.science_fiction
@@ -134,7 +169,7 @@ metadata:
     algorithm_version: media-semantic-v1
 provenance:
   created_at: '2026-10-18'
-  updated_at: '2026-10-18'
+  updated_at: '2026-12-07'
 viewer_signals:
   primary:
     viewing: &id001

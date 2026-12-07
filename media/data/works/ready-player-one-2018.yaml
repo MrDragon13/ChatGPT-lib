@@ -34,62 +34,77 @@ metadata:
       вселенной, полной загадок, открытий и опасностей.
     directors:
     - name: Стивен Спилберг
+      profile_path: /tZxcg19YQ3e8fJ0pOs7hjlnmmr6.jpg
       external_ids:
         tmdb: 488
     writers:
     - name: Эрнест Клайн
+      profile_path: /xUiNaHIdEVTUF28UvzmaJzwqRbi.jpg
       external_ids:
         tmdb: 74624
     - name: Зак Пенн
+      profile_path: /5Zx3o1Fmlu4sIYq4xn5WLyK2GNM.jpg
       external_ids:
         tmdb: 11011
     main_cast:
     - name: Тай Шеридан
       character: Parzival / Wade
+      profile_path: /d5ZS2fjqC98cIGkhEGX0fRYhku4.jpg
       external_ids:
         tmdb: 1034681
     - name: Оливия Кук
       character: Art3mis / Samantha
+      profile_path: /wf71ctooNlVmiT8dxx0QmRAzyiX.jpg
       external_ids:
         tmdb: 1173984
     - name: Бен Мендельсон
       character: Sorrento
+      profile_path: /uRB2ufOpCNun8G1LPsZJPnfhavb.jpg
       external_ids:
         tmdb: 77335
     - name: Лина Уэйт
       character: Aech / Helen
+      profile_path: /yidK25mjpxTTYCICmZnxgks6utx.jpg
       external_ids:
         tmdb: 1059572
     - name: Ти Джей Миллер
       character: I-R0k (voice)
+      profile_path: /rRrVvBxOkyYM5XdLXimShHR1Itn.jpg
       external_ids:
         tmdb: 51990
     - name: Саймон Пегг
       character: Curator / Ogden Morrow
+      profile_path: /jw8bEEoTOithyNf0qxu4Zt1yaKp.jpg
       external_ids:
         tmdb: 11108
     - name: Марк Райлэнс
       character: Anorak / Halliday
+      profile_path: /bztEZRyXrvW3Pg1fexNASXlZrq7.jpg
       external_ids:
         tmdb: 40900
     - name: Филип Чжао
       character: Sho
+      profile_path: /e7ZKuxGfyeKjvFMXXeGBMjUvWkS.jpg
       external_ids:
         tmdb: 1721235
     - name: Уин Морисаки
       character: Daito
+      profile_path: /8sD9Z51s0vNc9tESt7OpK0Pmei9.jpg
       external_ids:
         tmdb: 1561997
     - name: Ханна Джон-Кеймен
       character: F'Nale Zandor
+      profile_path: /2fqNQQW3B7upH4rBubhxXkIIoGk.jpg
       external_ids:
         tmdb: 1408809
     - name: Ральф Айнесон
       character: Rick
+      profile_path: /sn3ONJw2pJxMHiCqPwvkaiWr5mc.jpg
       external_ids:
         tmdb: 202032
     - name: Сьюзан Линч
       character: Alice
+      profile_path: /sTl2Tn2nzLRjKdk0CKMBb87Gz8X.jpg
       external_ids:
         tmdb: 42571
     assets:
@@ -99,15 +114,36 @@ metadata:
       backdrop:
         provider: tmdb
         path: /5a7lMDn3nAj2ByO0X1fg6BhUphR.jpg
+      gallery:
+      - provider: tmdb
+        path: /dbrLfmFNFEJWv8rLnjpgCKlXWSy.jpg
+      - provider: tmdb
+        path: /8aoNKa1zDnx1jrsBCJbQ2fc4hVo.jpg
+      - provider: tmdb
+        path: /4f9HoWfuSsQKpKDnbMcDEVAs1Rh.jpg
+      - provider: tmdb
+        path: /q7fXcrDPJcf6t3rzutaNwTzuKP1.jpg
+      - provider: tmdb
+        path: /1fZ7dWmgOMeBhTY4bXogbv3AMxw.jpg
+      - provider: tmdb
+        path: /xkNhv52U8LSFQe5fUCAiou1JT2J.jpg
+      - provider: tmdb
+        path: /pMpc6zRMV7CZ0HmkzLsv58HRWB9.jpg
+      - provider: tmdb
+        path: /hsgNTMRn3xGRHx3MYfeRYZgiau7.jpg
+      trailer:
+        provider: youtube
+        key: grN1EDebElc
+        language: ru
     external_metrics:
       tmdb:
-        score: 7.584
-        votes: 17495
-        observed_at: '2026-10-18'
+        score: 7.6
+        votes: 17709
+        observed_at: '2026-12-07'
     provenance:
       provider: tmdb
       provider_id: 333339
-      fetched_at: '2026-10-18T16:41:49.076150Z'
+      fetched_at: '2026-12-07T12:53:27.790362Z'
   semantic:
     traits:
     - term: genre.science_fiction
@@ -136,7 +172,7 @@ metadata:
     algorithm_version: media-semantic-v1
 provenance:
   created_at: '2026-10-18'
-  updated_at: '2026-10-18'
+  updated_at: '2026-12-07'
 viewer_signals:
   primary:
     viewing: &id001

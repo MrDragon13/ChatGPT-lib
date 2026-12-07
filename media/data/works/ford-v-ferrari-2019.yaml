@@ -32,65 +32,81 @@ metadata:
       знаменитого спорткара Ford GT40.
     directors:
     - name: Джеймс Мэнголд
+      profile_path: /pk0GDjn99crNwR4qgCCEokDYd71.jpg
       external_ids:
         tmdb: 366
     writers:
     - name: Джон-Генри Баттеруорт
+      profile_path: /pqKl7VUguZ6h2oPu1MURiJRWG05.jpg
       external_ids:
         tmdb: 120254
     - name: Джез Баттеруорт
+      profile_path: /fCdknBtQMVoIEW0VfKiL2yMZqgW.jpg
       external_ids:
         tmdb: 21339
     - name: Джейсон Келлер
+      profile_path: /86qj7RABx11faq93QywwfswfWmh.jpg
       external_ids:
         tmdb: 133287
     main_cast:
     - name: Мэтт Деймон
       character: Carroll Shelby
+      profile_path: /aCvBXTAR9B1qRjIRzMBYhhbm1fR.jpg
       external_ids:
         tmdb: 1892
     - name: Кристиан Бейл
       character: Ken Miles
+      profile_path: /7Pxez9J8fuPd2Mn9kex13YALrCQ.jpg
       external_ids:
         tmdb: 3894
     - name: Джон Бернтал
       character: Lee Iacocca
+      profile_path: /aSH27tGD4PJoCO54RQnARSSSIQy.jpg
       external_ids:
         tmdb: 19498
     - name: Катрина Балф
       character: Mollie Miles
+      profile_path: /lerCNTjO6FQIam2lF5SXHA4dY7H.jpg
       external_ids:
         tmdb: 147056
     - name: Джош Лукас
       character: Leo Beebe
+      profile_path: /ueR4CH32f22DGjFxuhnW1o3YKB3.jpg
       external_ids:
         tmdb: 6164
     - name: Ноа Джуп
       character: Peter Miles
+      profile_path: /xbswZN0SHgeCbyo5GQ0xfZKH3vs.jpg
       external_ids:
         tmdb: 1590759
     - name: Трэйси Леттс
       character: Henry Ford II
+      profile_path: /x318yEddF10ASORC5U958C2kowf.jpg
       external_ids:
         tmdb: 72638
     - name: Ремо Джироне
       character: Enzo Ferrari
+      profile_path: /gRS90yn20ZMlq4pvVQjtUM5DLqN.jpg
       external_ids:
         tmdb: 41527
     - name: Рэй МакКиннон
       character: Phil Remington
+      profile_path: /nZSmJVTSq2eEcE4FeEoKVNYUGM9.jpg
       external_ids:
         tmdb: 1472
     - name: Джей Джей Филд
       character: Roy Lunn
+      profile_path: /ixelMubtR3MlwmkAkeVsie5dLoT.jpg
       external_ids:
         tmdb: 30710
     - name: Джек МакМаллен
       character: Charlie Agapiou
+      profile_path: /AlhkqFswcHJaMENwwvgxq1rPpD0.jpg
       external_ids:
         tmdb: 233093
     - name: Коррадо Инверницци
       character: Franco Gozzi
+      profile_path: /eT0noHS5TtUTr0O1bcE8yqWkRoI.jpg
       external_ids:
         tmdb: 105869
     assets:
@@ -100,15 +116,36 @@ metadata:
       backdrop:
         provider: tmdb
         path: /2vq5GTJOahE03mNYZGxIynlHcWr.jpg
+      gallery:
+      - provider: tmdb
+        path: /n3UanIvmnBlH531pykuzNs4LbH6.jpg
+      - provider: tmdb
+        path: /56DXDz52rLbwihHjw9Jfk8cuV8f.jpg
+      - provider: tmdb
+        path: /huTGQPSYSfYC1ROJZyMZGCbtgUJ.jpg
+      - provider: tmdb
+        path: /ydmZIafp66mHABs3QJDwvjRgZfE.jpg
+      - provider: tmdb
+        path: /mn9k8zapebAbCqsiKf24juhXjjx.jpg
+      - provider: tmdb
+        path: /kPqfO4pkGPlCJRMcTCx0XD29m6R.jpg
+      - provider: tmdb
+        path: /pyTNkCQaDcZJhTb9g7Q7HGopxrQ.jpg
+      - provider: tmdb
+        path: /tDcOCk35w1nSn3x6TRbIyuqVdcE.jpg
+      trailer:
+        provider: youtube
+        key: fAD-D3P-s0I
+        language: ru
     external_metrics:
       tmdb:
         score: 8.009
-        votes: 9566
-        observed_at: '2026-12-06'
+        votes: 9568
+        observed_at: '2026-12-07'
     provenance:
       provider: tmdb
       provider_id: 359724
-      fetched_at: '2026-12-06T19:46:52.304907Z'
+      fetched_at: '2026-12-07T12:53:27.322103Z'
   semantic:
     traits:
     - term: genre.action
@@ -140,7 +177,7 @@ metadata:
       confidence: high
 provenance:
   created_at: '2026-12-06'
-  updated_at: '2026-12-06'
+  updated_at: '2026-12-07'
 viewer_signals:
   primary:
     viewing: &id001

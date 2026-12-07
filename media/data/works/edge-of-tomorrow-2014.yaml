@@ -29,65 +29,81 @@ metadata:
       сражение приближает его к разгадке того, как победить врага.
     directors:
     - name: Даг Лайман
+      profile_path: /5pPcmwI7GMZ45CyrYLJ3n0IXm6e.jpg
       external_ids:
         tmdb: 11694
     writers:
     - name: Кристофер МакКуорри
+      profile_path: /xVbQBRpqzKkllUAvjJbgnAmTwaZ.jpg
       external_ids:
         tmdb: 9033
     - name: Джез Баттеруорт
+      profile_path: /fCdknBtQMVoIEW0VfKiL2yMZqgW.jpg
       external_ids:
         tmdb: 21339
     - name: Джон-Генри Баттеруорт
+      profile_path: /pqKl7VUguZ6h2oPu1MURiJRWG05.jpg
       external_ids:
         tmdb: 120254
     main_cast:
     - name: Том Круз
       character: Cage
+      profile_path: /maf8PhSvDCdEwjEMbYfGpojR5RP.jpg
       external_ids:
         tmdb: 500
     - name: Эмили Блант
       character: Rita
+      profile_path: /5nCSG5TL1bP1geD8aaBfaLnLLCD.jpg
       external_ids:
         tmdb: 5081
     - name: Брендан Глисон
       character: General Brigham
+      profile_path: /ctPPJu5ZYDZr1IPmzoNpezczrm0.jpg
       external_ids:
         tmdb: 2039
     - name: Билл Пэкстон
       character: Master Sergeant Farell
+      profile_path: /aLdNe6mt1cSi2zWlUYRregzfis5.jpg
       external_ids:
         tmdb: 2053
     - name: Джонас Армстронг
       character: Skinner
+      profile_path: /7Ia8Dfhqa2bH43NeKSZiPZ9wHAF.jpg
       external_ids:
         tmdb: 119224
     - name: Тони Уэй
       character: Kimmel
+      profile_path: /u48ePSGsP1ww2VmPgNXgog3IM83.jpg
       external_ids:
         tmdb: 147255
     - name: Кик Гарри
       character: Griff
+      profile_path: /veu7npyAf2hhkKb1KR9SsducGoq.jpg
       external_ids:
         tmdb: 93111
     - name: Франц Драмех
       character: Ford
+      profile_path: /xSEv3SN8CSn0bozoOnPd77kEOiD.jpg
       external_ids:
         tmdb: 1363086
     - name: Драгомир Мрсич
       character: Kuntz
+      profile_path: /wREVLKdcNQpkTD9EOgukp2hmZLL.jpg
       external_ids:
         tmdb: 125740
     - name: Шарлотта Райли
       character: Nance
+      profile_path: /cTZ8RhEk67OtOa4yosJLA4l5v5r.jpg
       external_ids:
         tmdb: 115679
     - name: Масаёси Ханеда
       character: Takeda
+      profile_path: /mwgIKPjbgxMZ5zhAoBPZtBksE5S.jpg
       external_ids:
         tmdb: 1095404
     - name: Теренс Мэйнард
       character: Cruel Sergeant
+      profile_path: /5KQ4MOCw5fdGaaOQD4VCOfp44ww.jpg
       external_ids:
         tmdb: 67205
     assets:
@@ -97,15 +113,36 @@ metadata:
       backdrop:
         provider: tmdb
         path: /4V1yIoAKPMRQwGBaSses8Bp2nsi.jpg
+      gallery:
+      - provider: tmdb
+        path: /50mCQ4lhJFED6ugaSQsn78cC83f.jpg
+      - provider: tmdb
+        path: /fi5ZZiFXJ2fapzv6D30KioX841P.jpg
+      - provider: tmdb
+        path: /b4ZjgjOvbIJ6oJoiCJpnYNT50s2.jpg
+      - provider: tmdb
+        path: /zpx294wKE3F9ZwMLdJwC9mpGr98.jpg
+      - provider: tmdb
+        path: /cC7XXxgiQqJZTntl6EuHz7srkoV.jpg
+      - provider: tmdb
+        path: /esIo92OgqcaaT92hw4SJOkl0vF2.jpg
+      - provider: tmdb
+        path: /cl87MxORlxotjowfa3VwRDGnpnO.jpg
+      - provider: tmdb
+        path: /7hcMfK9aGDuPriiGFFHuoDRnNHv.jpg
+      trailer:
+        provider: youtube
+        key: 6l2yLRijoJM
+        language: ru
     external_metrics:
       tmdb:
-        score: 7.644
-        votes: 15632
-        observed_at: '2026-10-18'
+        score: 7.646
+        votes: 15865
+        observed_at: '2026-12-07'
     provenance:
       provider: tmdb
       provider_id: 137113
-      fetched_at: '2026-10-18T15:58:09.377405Z'
+      fetched_at: '2026-12-07T12:53:27.192583Z'
   semantic:
     traits:
     - term: genre.action
@@ -134,7 +171,7 @@ metadata:
     algorithm_version: media-semantic-v1
 provenance:
   created_at: '2026-10-18'
-  updated_at: '2026-10-18'
+  updated_at: '2026-12-07'
 viewer_signals:
   primary:
     viewing: &id001

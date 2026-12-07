@@ -27,55 +27,68 @@ metadata:
       отношения с семьей.
     directors:
     - name: Джон Фавро
+      profile_path: /8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg
       external_ids:
         tmdb: 15277
     writers:
     - name: Джон Фавро
+      profile_path: /8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg
       external_ids:
         tmdb: 15277
     main_cast:
     - name: Джон Фавро
       character: Carl Casper
+      profile_path: /8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg
       external_ids:
         tmdb: 15277
     - name: Джон Легуизамо
       character: Martin
+      profile_path: /kwYCdxTlDh9zauUCg4mp2XTCQTw.jpg
       external_ids:
         tmdb: 5723
     - name: Бобби Каннавале
       character: Tony
+      profile_path: /wlp20ggyNI7x0xGUtTjC2Xl2XmD.jpg
       external_ids:
         tmdb: 21127
     - name: Эмджей Энтони
       character: Percy
+      profile_path: /u7R4CWfmTqsLexejsMNxWrPYKMG.jpg
       external_ids:
         tmdb: 1259762
     - name: Скарлетт Йоханссон
       character: Molly
+      profile_path: /xCr7ahGmwxQEjYNDXR09QfXWgEz.jpg
       external_ids:
         tmdb: 1245
     - name: Дастин Хоффман
       character: Riva
+      profile_path: /yFjTzJHE6AFbwQifOlnNDzmiwlq.jpg
       external_ids:
         tmdb: 4483
     - name: София Вергара
       character: Inez
+      profile_path: /l79eVtn6bSOaiq7R0UGu60foMrK.jpg
       external_ids:
         tmdb: 63522
     - name: Оливер Платт
       character: Ramsey Michel
+      profile_path: /ipBzOzgWRdxxYoM5xNN1cfenFaC.jpg
       external_ids:
         tmdb: 17485
     - name: Эми Седарис
       character: Jen
+      profile_path: /AjVjRYI1PaC11i4FqGSK1TkwOmq.jpg
       external_ids:
         tmdb: 12110
     - name: Роберт Дауни мл.
       character: Marvin
+      profile_path: /5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg
       external_ids:
         tmdb: 3223
     - name: Расселл Питерс
       character: Miami Cop
+      profile_path: /x0o1NclxcwvvliVR95NKjgMDwD7.jpg
       external_ids:
         tmdb: 82417
     - name: Chase Grimm
@@ -89,15 +102,36 @@ metadata:
       backdrop:
         provider: tmdb
         path: /igVNCpS132rOqrnDsrVYW5HCIsM.jpg
+      gallery:
+      - provider: tmdb
+        path: /12rDMkiQFeXrLhlIbJpArL8wOHf.jpg
+      - provider: tmdb
+        path: /2tp2y3uvOHfYB5d38ShtodV2BzD.jpg
+      - provider: tmdb
+        path: /kEy7HKtGANTkVMxskf4g90YRqmU.jpg
+      - provider: tmdb
+        path: /lDBNicr668AbJ9q0FBJa8AREFOj.jpg
+      - provider: tmdb
+        path: /wV38GFBC9CbLGnXWIC1v94FJO7q.jpg
+      - provider: tmdb
+        path: /3X3p1VNGcqTLamepkoqwRM7To6W.jpg
+      - provider: tmdb
+        path: /h0CBFubRgWuEqSX0noCpEYgF0z6.jpg
+      - provider: tmdb
+        path: /932BInEcuXbjJ8LF1tlKo2HiCPs.jpg
+      trailer:
+        provider: youtube
+        key: R0tYK-QHvHg
+        language: ru
     external_metrics:
       tmdb:
-        score: 7.111
-        votes: 3878
-        observed_at: '2026-12-06'
+        score: 7.11
+        votes: 3881
+        observed_at: '2026-12-07'
     provenance:
       provider: tmdb
       provider_id: 212778
-      fetched_at: '2026-12-06T19:36:29.558249Z'
+      fetched_at: '2026-12-07T12:53:27.112007Z'
   semantic:
     traits:
     - term: genre.comedy
@@ -120,7 +154,7 @@ metadata:
     algorithm_version: media-semantic-v1
 provenance:
   created_at: '2026-12-06'
-  updated_at: '2026-12-06'
+  updated_at: '2026-12-07'
 viewer_signals:
   primary:
     viewing: &id001

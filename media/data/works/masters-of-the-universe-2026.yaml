@@ -29,70 +29,87 @@ metadata:
       Хи-Меном — самым могущественным человеком во Вселенной.
     directors:
     - name: Трэвис Найт
+      profile_path: /5JmhiYsF0H1geSwbX5NtByZuJjC.jpg
       external_ids:
         tmdb: 1033661
     writers:
     - name: Крис Батлер
+      profile_path: /3Gi6tkPagXnoZHQkDmZUtqd2hrx.jpg
       external_ids:
         tmdb: 154705
     - name: Aaron Nee
+      profile_path: /iOBmuzOPSDDPRyUIS2CGc7MIQyC.jpg
       external_ids:
         tmdb: 931525
     - name: Adam Nee
+      profile_path: /6mmn1gcZCJR9fO2Wanwjydcp2XF.jpg
       external_ids:
         tmdb: 174313
     - name: Дэйв Каллахэм
+      profile_path: /mbppbv25p2o2W6FAtPbFNSUeGLj.jpg
       external_ids:
         tmdb: 57264
     main_cast:
     - name: Николас Галицин
       character: Adam / He-Man
+      profile_path: /hG4rH7eBMs117746bBOd8fUa4PA.jpg
       external_ids:
         tmdb: 1425934
     - name: Камила Мендес
       character: Teela
+      profile_path: /pZAWRHdJtJlDcWuQHlgIwX12s02.jpg
       external_ids:
         tmdb: 1721740
     - name: Идрис Эльба
       character: Duncan
+      profile_path: /be1bVF7qGX91a6c5WeRPs5pKXln.jpg
       external_ids:
         tmdb: 17605
     - name: Джаред Лето
       character: Skeletor
+      profile_path: /ca3x0OfIKbJppZh8S1Alx3GfUZO.jpg
       external_ids:
         tmdb: 7499
     - name: Элисон Бри
       character: Evil-Lyn
+      profile_path: /uu16GiwYblS6IJV3o4qFSLWKXOC.jpg
       external_ids:
         tmdb: 88029
-    - name: Йоуханнес Хёйкюр Йоуханнессон
-      character: Fisto
-      external_ids:
-        tmdb: 238164
-    - name: Джон Сюэ Чжан
-      character: Ram Man
-      external_ids:
-        tmdb: 2483272
-    - name: Сэм С. Уилсон
-      character: Trap Jaw
-      external_ids:
-        tmdb: 2418119
     - name: Джеймс Пьюрфой
       character: King Randor
+      profile_path: /nCNyifrD9wOao27A1nT5n4Soxt1.jpg
       external_ids:
         tmdb: 17648
-    - name: Шарлотта Райли
-      character: Queen Marlena
-      external_ids:
-        tmdb: 115679
     - name: Морена Баккарин
       character: The Sorceress
+      profile_path: /4gyHyg6FJ1oFczOm5pmMkdEEo2J.jpg
       external_ids:
         tmdb: 54882
+    - name: Йоуханнес Хёйкюр Йоуханнессон
+      character: Fisto
+      profile_path: /oqZftP0WS1rD5NFpR7vLp6JU52I.jpg
+      external_ids:
+        tmdb: 238164
+    - name: Шарлотта Райли
+      character: Queen Marlena
+      profile_path: /cTZ8RhEk67OtOa4yosJLA4l5v5r.jpg
+      external_ids:
+        tmdb: 115679
     - name: Кристен Уиг
       character: Roboto (voice)
+      profile_path: /gEKYhc3HvNxWhxneVfeePu0rTm.jpg
       external_ids:
         tmdb: 41091
+    - name: Сашир Замата
+      character: Suzie
+      profile_path: /cI5jWRJNGuECiATsSBGGb5B9VRg.jpg
+      external_ids:
+        tmdb: 1395348
+    - name: Джон Сюэ Чжан
+      character: Ram Man
+      profile_path: /olCEAjH9KeWte5ei24ej8MJAkZz.jpg
+      external_ids:
+        tmdb: 2483272
     assets:
       poster:
         provider: tmdb
@@ -100,15 +117,36 @@ metadata:
       backdrop:
         provider: tmdb
         path: /5MUMB3aPEPEQPCIAaygXFUTWE9Y.jpg
+      gallery:
+      - provider: tmdb
+        path: /piV2OnzTZCyGBP9JCjlHIgKGlfo.jpg
+      - provider: tmdb
+        path: /pSptA1YdHreII6OLAvXbnYytwcz.jpg
+      - provider: tmdb
+        path: /yQIdU11DYQQp0neGtGtGxbGfRer.jpg
+      - provider: tmdb
+        path: /eQySd26OW7UmCuaeBOL7qy6foMn.jpg
+      - provider: tmdb
+        path: /dgWcCe53AOyQ2C4Mpx6v5SMooX.jpg
+      - provider: tmdb
+        path: /fSgTKJ6L8DahbWLEgdt8maOLzXD.jpg
+      - provider: tmdb
+        path: /mqy2yiXrlJt2mvLAfxtgYU0mjSf.jpg
+      - provider: tmdb
+        path: /uNRvQR0k5F8dfzeMBuiNmz8S9nN.jpg
+      trailer:
+        provider: youtube
+        key: naQjmKclBQ4
+        language: ru
     external_metrics:
       tmdb:
-        score: 7.1
-        votes: 2203
-        observed_at: '2026-10-08'
+        score: 7.059
+        votes: 2412
+        observed_at: '2026-12-07'
     provenance:
       provider: tmdb
       provider_id: 454639
-      fetched_at: '2026-10-08T10:20:52.415179Z'
+      fetched_at: '2026-12-07T12:53:27.601922Z'
   semantic:
     traits:
     - term: genre.action
@@ -134,7 +172,7 @@ metadata:
     algorithm_version: media-semantic-v1
 provenance:
   created_at: '2026-10-08'
-  updated_at: '2026-10-08'
+  updated_at: '2026-12-07'
 viewer_signals:
   primary:
     viewing: &id001
