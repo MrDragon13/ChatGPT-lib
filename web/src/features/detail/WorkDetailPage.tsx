@@ -105,24 +105,34 @@ function SignalPanel({
   );
 }
 
-function SimilarityHeading({ item }: { item: WorkDetailModel["similarities"][number] }) {
+function SimilarityCard({ item }: { item: WorkDetailModel["similarities"][number] }) {
   const [failedUrl, setFailedUrl] = useState<string | null>(null);
-  const content = (
+  const hasPoster = Boolean(item.posterUrl && item.posterUrl !== failedUrl);
+  const poster = hasPoster ? (
+    <img className="detail-similarity__poster" src={item.posterUrl!} alt="" loading="lazy"
+      onError={() => setFailedUrl(item.posterUrl)} />
+  ) : null;
+  const heading = (
     <>
-      {item.posterUrl && item.posterUrl !== failedUrl ? (
-        <img className="detail-similarity__poster" src={item.posterUrl} alt="" loading="lazy"
-          onError={() => setFailedUrl(item.posterUrl)} />
-      ) : null}
       <strong>{item.title}</strong>
       {item.href ? (item.year ? <span>{item.year}</span> : null) : (
         <span>{[item.year, item.provider].filter(Boolean).join(" · ")}</span>
       )}
     </>
   );
-  return item.href ? (
-    <a className="detail-similarity__title" href={item.href}>{content}</a>
-  ) : (
-    <div className="detail-similarity__title">{content}</div>
+  return (
+    <li className={`detail-similarity${hasPoster ? " detail-similarity--with-poster" : ""}`}>
+      {poster && (item.href ? (
+        <a className="detail-similarity__art" href={item.href} aria-label={`Открыть фильм «${item.title}»`}>{poster}</a>
+      ) : <div className="detail-similarity__art">{poster}</div>)}
+      <div className="detail-similarity__copy">
+        {item.href ? (
+          <a className="detail-similarity__title" href={item.href}>{heading}</a>
+        ) : <div className="detail-similarity__title">{heading}</div>}
+        {item.terms.length ? <p>{item.terms.join(" · ")}</p> : null}
+        {item.note ? <p className="detail-similarity__note">{item.note}</p> : null}
+      </div>
+    </li>
   );
 }
 
@@ -312,11 +322,7 @@ export function WorkDetailView({
           </div>
           <ul className="detail-similarities__list">
             {view.similarities.map((item) => (
-              <li key={item.key}>
-                <SimilarityHeading item={item} />
-                {item.terms.length ? <p>{item.terms.join(" · ")}</p> : null}
-                {item.note ? <p className="detail-similarity__note">{item.note}</p> : null}
-              </li>
+              <SimilarityCard key={item.key} item={item} />
             ))}
           </ul>
         </motion.section>
