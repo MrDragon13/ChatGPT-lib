@@ -1,0 +1,22 @@
+{
+  "applied_at": "2026-12-07T12:55:57.782310+00:00",
+  "changed_entities": [
+    "love-death-robots-2019"
+  ],
+  "changed_files": [
+    "media/data/works/love-death-robots-2019.yaml",
+    ".media/operations/e6976ab8-5cc2-4c09-896d-b80b4b1f2659.json"
+  ],
+  "details": {
+    "expected_work_digest": "sha256:2854bcda7964ebea41735e3b588a423702feaf97c5c9b60dd68cdbaf0b58854e",
+    "unmapped_genre_ids": [
+      16,
+      10765
+    ],
+    "work_digest": "sha256:1e6866bdae9226d56dd0197cd670f8258e2d5094e8553ce7eeb519f285772cc4",
+    "work_id": "love-death-robots-2019"
+  },
+  "operation": "refresh_work_metadata",
+  "operation_id": "e6976ab8-5cc2-4c09-896d-b80b4b1f2659",
+  "status": "applied"
+}

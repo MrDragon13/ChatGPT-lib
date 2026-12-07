@@ -1,9 +1,0 @@
-{
-  "schema_version": 1,
-  "operation_id": "e6976ab8-5cc2-4c09-896d-b80b4b1f2659",
-  "operation": "refresh_work_metadata",
-  "work_ref": {
-    "id": "love-death-robots-2019"
-  },
-  "expected_work_digest": "sha256:2854bcda7964ebea41735e3b588a423702feaf97c5c9b60dd68cdbaf0b58854e"
-}
