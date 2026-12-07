@@ -27,6 +27,7 @@ export type DetailFingerprintTrait = {
 export type DetailSimilarity = {
   key: string;
   kind: "canonical" | "external";
+  posterUrl: string | null;
   title: string;
   year: number | null;
   href: string | null;
@@ -170,7 +171,10 @@ function fingerprintFor(work: WebWork, manifest: WebManifest): DetailFingerprint
 function similarityFor(item: WorkSimilarity, manifest: WebManifest, activeTarget: TargetId): DetailSimilarity {
   const other = item.other;
   if (other.kind === "canonical") {
+    const related = manifest.works.find((work) => work.id === other.id);
+    const posterPath = related ? safeImagePath(assetPath(related.metadata.external, "poster")) : null;
     return {
+      posterUrl: tmdbImageUrl(posterPath, "w185"),
       key: `work:${other.id}`,
       kind: "canonical",
       title: other.title_ru ?? other.title_original ?? other.id,
@@ -184,6 +188,7 @@ function similarityFor(item: WorkSimilarity, manifest: WebManifest, activeTarget
   return {
     key: `external:${other.provider}:${String(other.id)}`,
     kind: "external",
+    posterUrl: null,
     title: other.title,
     year: other.year,
     href: null,
