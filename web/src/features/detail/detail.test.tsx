@@ -204,11 +204,14 @@ it("shows the related film's own poster, preserving the selected target and note
   expect(view.similarities[0].posterUrl).toBe("https://image.tmdb.org/t/p/w185/martian.jpg");
   const { container } = render(<WorkDetailView view={view} activeTarget="primary" />);
   expect(container.querySelector(".detail-similarities__list img")).toHaveAttribute("src", "https://image.tmdb.org/t/p/w185/martian.jpg");
-  expect(screen.getByRole("link", { name: /Марсианин/ })).toHaveAttribute("href", "#/work/the-martian-2015?target=primary");
-  expect(screen.getByText("Похожая история.")).toBeInTheDocument();
+  expect(screen.getByRole("link", { name: /^Марсианин/ })).toHaveAttribute("href", "#/work/the-martian-2015?target=primary");
+  expect(screen.getByText("Похожая история.").closest(".detail-similarity__copy")).toContainElement(screen.getByText("Марсианин"));
+  expect(container.querySelector(".detail-similarity__copy img")).toBeNull();
+  expect(screen.getByRole("link", { name: "Открыть фильм «Марсианин»" })).toHaveAttribute("href", "#/work/the-martian-2015?target=primary");
   fireEvent.error(container.querySelector(".detail-similarities__list img")!);
+  expect(container.querySelector(".detail-similarity--with-poster")).toBeNull();
   expect(container.querySelector(".detail-similarities__list img")).toBeNull();
-  expect(screen.getByRole("link", { name: /Марсианин/ })).toBeInTheDocument();
+  expect(screen.getByRole("link", { name: /^Марсианин/ })).toBeInTheDocument();
 });
 
 it("keeps a readable related-film entry when artwork is missing or external", () => {
