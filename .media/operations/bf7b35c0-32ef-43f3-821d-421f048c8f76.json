@@ -1,0 +1,19 @@
+{
+  "applied_at": "2026-12-07T12:56:35.366774+00:00",
+  "changed_entities": [
+    "the-franchise-2024"
+  ],
+  "changed_files": [
+    "media/data/works/the-franchise-2024.yaml",
+    ".media/operations/bf7b35c0-32ef-43f3-821d-421f048c8f76.json"
+  ],
+  "details": {
+    "expected_work_digest": "sha256:8507d810951568c800dc6d7524c128c00ad94edd5d2669ad89d1a007b821b700",
+    "unmapped_genre_ids": [],
+    "work_digest": "sha256:79863d61f03572ee3e84a9260d94e3c94c228c6b399d8f8d6b8c0a3bebcd7062",
+    "work_id": "the-franchise-2024"
+  },
+  "operation": "refresh_work_metadata",
+  "operation_id": "bf7b35c0-32ef-43f3-821d-421f048c8f76",
+  "status": "applied"
+}

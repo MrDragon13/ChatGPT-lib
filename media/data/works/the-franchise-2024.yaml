@@ -37,38 +37,47 @@ metadata:
     main_cast:
     - name: Химеш Патель
       character: Daniel Kumar
+      profile_path: /icqsXLmU0FxBGTv63kkA0GcrecO.jpg
       external_ids:
         tmdb: 1227717
     - name: Ая Кэш
       character: Anita Yarnell
+      profile_path: /xUqelq0tht436iAahA4oLupSbK0.jpg
       external_ids:
         tmdb: 133451
     - name: Джессика Хайнс
       character: Steph Mundun
+      profile_path: /eyJ9aC1FXyPAI5xose0HqA26bnm.jpg
       external_ids:
         tmdb: 47730
     - name: Билли Магнуссен
       character: Adam Randolph
+      profile_path: /ugyx7Wn2uAWsNlR5eX4yWFsGV2Y.jpg
       external_ids:
         tmdb: 141034
     - name: Лолли Адефоп
       character: Dagmara 'Dag' Nwaeze
+      profile_path: /qPS57Mw1vjydSSfSYoMw8u81waI.jpg
       external_ids:
         tmdb: 1627501
     - name: Даррен Гольдштейн
       character: Pat Shannon
+      profile_path: /47QXKYavXBB9CDXnptBwxsgEHvz.jpg
       external_ids:
         tmdb: 164242
     - name: Айзек Пауэлл
       character: Bryson Hird
+      profile_path: /mMxfFBjVe23LF7vaFUN7Cp1L5fG.jpg
       external_ids:
         tmdb: 2564137
     - name: Ричард Э. Грант
       character: Peter Fairchild
+      profile_path: /92oaBntIXhndCxUXaGywUyILIIE.jpg
       external_ids:
         tmdb: 20766
     - name: Даниэль Брюль
       character: Eric Bouchard
+      profile_path: /3YlmTfiy5qZXkrdKGjaM1uMjGKP.jpg
       external_ids:
         tmdb: 3872
     assets:
@@ -78,15 +87,26 @@ metadata:
       backdrop:
         provider: tmdb
         path: /5bkxQ4fXDMhfF8CAToNxmz0gC7O.jpg
+      gallery:
+      - provider: tmdb
+        path: /k3do49e0SeSOjrjX7mvh3Ot6aOh.jpg
+      - provider: tmdb
+        path: /m8LWW3Hw0a6LqzC0v6Xsx4udHiL.jpg
+      - provider: tmdb
+        path: /oYG1E66RkWb0O0V9trfbaaWPoou.jpg
+      trailer:
+        provider: youtube
+        key: Och6SQc6Nbs
+        language: en
     external_metrics:
       tmdb:
-        score: 6.33
-        votes: 88
-        observed_at: '2026-12-06'
+        score: 6.326
+        votes: 89
+        observed_at: '2026-12-07'
     provenance:
       provider: tmdb
       provider_id: 216619
-      fetched_at: '2026-12-06T20:04:00.976436Z'
+      fetched_at: '2026-12-07T12:56:33.729425Z'
   semantic:
     traits:
     - term: genre.comedy
@@ -109,7 +129,7 @@ metadata:
     algorithm_version: media-semantic-v1
 provenance:
   created_at: '2026-12-06'
-  updated_at: '2026-12-06'
+  updated_at: '2026-12-07'
 viewer_signals:
   primary:
     viewing: &id001
