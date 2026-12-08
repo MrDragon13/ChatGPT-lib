@@ -76,9 +76,9 @@ affinities:
       confidence: high
       weight: 0.9
   atmosphere.immersive:
-    score: 0.972441
+    score: 0.973384
     confidence: high
-    evidence_count: 6
+    evidence_count: 7
     evidence:
     - entity_id: backrooms-2026
       source_target: primary
@@ -132,6 +132,15 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: medium
       weight: 0.13125
+    - entity_id: silo-2023
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.0
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.225
   characters.charisma:
     score: 1.0
     confidence: low
@@ -279,9 +288,9 @@ affinities:
       confidence: high
       weight: 2.7
   entertainment.engaging:
-    score: 0.632653
+    score: 0.647059
     confidence: high
-    evidence_count: 21
+    evidence_count: 22
     evidence:
     - entity_id: arrival-2016
       source_target: primary
@@ -411,6 +420,14 @@ affinities:
       source: explicit
       confidence: high
       weight: 2.7
+    - entity_id: silo-2023
+      source_target: primary
+      source_kind: feedback
+      sentiment: positive
+      strength: 2
+      source: explicit
+      confidence: high
+      weight: 1.8
     - entity_id: source-code-2011
       source_target: primary
       source_kind: feedback
@@ -662,7 +679,7 @@ affinities:
   genre.drama:
     score: 1.0
     confidence: medium
-    evidence_count: 8
+    evidence_count: 9
     evidence:
     - entity_id: chef-2014
       source_target: primary
@@ -727,6 +744,15 @@ affinities:
       trait_source: external_source
       trait_confidence: exact
       weight: 0.3125
+    - entity_id: silo-2023
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.0
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.225
     - entity_id: the-martian-2015
       source_target: primary
       source_kind: rating_trait
@@ -737,9 +763,9 @@ affinities:
       trait_confidence: exact
       weight: 0.375
   genre.mystery:
-    score: 0.486191
+    score: 0.648661
     confidence: low
-    evidence_count: 3
+    evidence_count: 4
     evidence:
     - entity_id: backrooms-2026
       source_target: primary
@@ -750,6 +776,15 @@ affinities:
       trait_source: external_source
       trait_confidence: exact
       weight: 0.125
+    - entity_id: silo-2023
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.0
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.225
     - entity_id: source-code-2011
       source_target: primary
       source_kind: rating_trait
@@ -769,9 +804,9 @@ affinities:
       trait_confidence: exact
       weight: 0.25
   genre.science_fiction:
-    score: 0.978722
+    score: 0.979122
     confidence: high
-    evidence_count: 15
+    evidence_count: 16
     evidence:
     - entity_id: backrooms-2026
       source_target: primary
@@ -887,6 +922,15 @@ affinities:
       trait_source: external_source
       trait_confidence: exact
       weight: 0.5
+    - entity_id: silo-2023
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.0
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.225
     - entity_id: source-code-2011
       source_target: primary
       source_kind: rating_trait
@@ -908,7 +952,7 @@ affinities:
   genre.thriller:
     score: 1.0
     confidence: low
-    evidence_count: 5
+    evidence_count: 6
     evidence:
     - entity_id: deja-vu-2006
       source_target: primary
@@ -946,6 +990,15 @@ affinities:
       trait_source: external_source
       trait_confidence: exact
       weight: 0.3125
+    - entity_id: silo-2023
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.0
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.225
     - entity_id: source-code-2011
       source_target: primary
       source_kind: rating_trait
@@ -1108,7 +1161,7 @@ affinities:
   pacing.moderate:
     score: 1.0
     confidence: low
-    evidence_count: 3
+    evidence_count: 4
     evidence:
     - entity_id: chef-2014
       source_target: primary
@@ -1128,6 +1181,15 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: medium
       weight: 0.13125
+    - entity_id: silo-2023
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.0
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.225
     - entity_id: the-martian-2015
       source_target: primary
       source_kind: rating_trait
@@ -1181,9 +1243,9 @@ affinities:
       confidence: high
       weight: 2.7
   story.intrigue:
-    score: 0.584183
+    score: 0.588461
     confidence: high
-    evidence_count: 20
+    evidence_count: 21
     evidence:
     - entity_id: arrival-2016
       source_target: primary
@@ -1304,6 +1366,15 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: high
       weight: 0.45
+    - entity_id: silo-2023
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.0
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.225
     - entity_id: source-code-2011
       source_target: primary
       source_kind: feedback
@@ -1356,9 +1427,9 @@ affinities:
       trait_confidence: high
       weight: 0.225
   story.logic:
-    score: -0.75
+    score: -0.818182
     confidence: high
-    evidence_count: 3
+    evidence_count: 4
     evidence:
     - entity_id: arrival-2016
       source_target: primary
@@ -1377,6 +1448,14 @@ affinities:
       confidence: high
       weight: 1.8
     - entity_id: inside-man-2006
+      source_target: primary
+      source_kind: feedback
+      sentiment: negative
+      strength: 3
+      source: explicit
+      confidence: high
+      weight: 2.7
+    - entity_id: silo-2023
       source_target: primary
       source_kind: feedback
       sentiment: negative
@@ -1526,7 +1605,7 @@ affinities:
   story.twists:
     score: 1.0
     confidence: low
-    evidence_count: 3
+    evidence_count: 4
     evidence:
     - entity_id: deja-vu-2006
       source_target: primary
@@ -1555,6 +1634,15 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: high
       weight: 0.28125
+    - entity_id: silo-2023
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.0
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.225
   structure.ensemble:
     score: 1.0
     confidence: low
@@ -1588,9 +1676,9 @@ affinities:
       trait_confidence: high
       weight: 0.225
   structure.mystery:
-    score: 0.776398
+    score: 0.817259
     confidence: low
-    evidence_count: 5
+    evidence_count: 6
     evidence:
     - entity_id: backrooms-2026
       source_target: primary
@@ -1628,6 +1716,15 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: medium
       weight: 0.21875
+    - entity_id: silo-2023
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.0
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.225
     - entity_id: the-sheep-detectives-2026
       source_target: primary
       source_kind: rating_trait
@@ -1638,9 +1735,9 @@ affinities:
       trait_confidence: high
       weight: 0.225
   tone.dark:
-    score: 0.5
+    score: 0.666667
     confidence: low
-    evidence_count: 2
+    evidence_count: 3
     evidence:
     - entity_id: backrooms-2026
       source_target: primary
@@ -1660,6 +1757,15 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: high
       weight: 0.3375
+    - entity_id: silo-2023
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.0
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.225
   tone.light:
     score: 1.0
     confidence: high
@@ -1756,7 +1862,7 @@ affinities:
   tone.serious:
     score: 1.0
     confidence: low
-    evidence_count: 7
+    evidence_count: 8
     evidence:
     - entity_id: deja-vu-2006
       source_target: primary
@@ -1803,6 +1909,15 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: high
       weight: 0.28125
+    - entity_id: silo-2023
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.0
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.225
     - entity_id: source-code-2011
       source_target: primary
       source_kind: rating_trait
@@ -1822,9 +1937,9 @@ affinities:
       trait_confidence: high
       weight: 0.129094
   visuals.strong:
-    score: 0.677419
+    score: 0.699248
     confidence: high
-    evidence_count: 18
+    evidence_count: 20
     evidence:
     - entity_id: deja-vu-2006
       source_target: primary
@@ -1968,6 +2083,23 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: high
       weight: 0.45
+    - entity_id: silo-2023
+      source_target: primary
+      source_kind: feedback
+      sentiment: positive
+      strength: 2
+      source: explicit
+      confidence: high
+      weight: 1.8
+    - entity_id: silo-2023
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.0
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.225
     - entity_id: the-grand-budapest-hotel-2014
       source_target: primary
       source_kind: feedback
@@ -1977,9 +2109,9 @@ affinities:
       confidence: high
       weight: 1.8
   worldbuilding.strong:
-    score: 0.780638
+    score: 0.367426
     confidence: high
-    evidence_count: 9
+    evidence_count: 10
     evidence:
     - entity_id: free-guy-2021
       source_target: primary
@@ -2050,6 +2182,14 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: high
       weight: 0.45
+    - entity_id: silo-2023
+      source_target: primary
+      source_kind: feedback
+      sentiment: negative
+      strength: 3
+      source: explicit
+      confidence: high
+      weight: 2.7
     - entity_id: the-odyssey-2026
       source_target: primary
       source_kind: feedback
@@ -2071,12 +2211,12 @@ rules:
   confidence: exact
 constraints: []
 summary:
-  ratings_count: 25
+  ratings_count: 26
   reactions_count: 20
   relations_count: 0
   viewing_count: 24
 evidence:
-  entity_count: 31
+  entity_count: 32
 inferred_preferences:
 - id: substantial-science-fiction
   statement: Особенно ценит научную фантастику с содержательной идеей, убедительным
@@ -2337,7 +2477,7 @@ inferred_preferences:
 reanalysis:
   target: primary
   threshold: 5
-  outstanding_count: 1
+  outstanding_count: 2
   due: false
   checkpoint_valid: true
-  current_evidence_digest: sha256:9965eaff37154241a6fdb280cfc03622de1afcf23377285d56aab3d6e1d885bf
+  current_evidence_digest: sha256:175293aab67a4b2c72a91010b6f694f1c1cf79f5c2e4601c7a135c40fb12c7c3

@@ -1,0 +1,211 @@
+schema_version: 4
+id: silo-2023
+entity_type: work
+identity:
+  format: series
+  title_original: Silo
+  title_ru: Укрытие
+  year: 2023
+  release_date: '2023-05-04'
+  external_ids:
+    tmdb:
+      media_type: tv
+      id: 125988
+    imdb: tt14688458
+metadata:
+  external:
+    genres:
+    - genre.drama
+    runtime_min: null
+    original_language: en
+    countries:
+    - US
+    production_status: ongoing
+    synopsis_short: На отравленной гибнущей планете будущего тысячи людей ютятся в
+      огромном подземном укрытии. Нарушение шерифом основного правила и серия загадочных
+      смертей вынуждают инженера Джульетту заняться раскрытием тайн и поиском правды
+      о бункере.
+    directors: []
+    writers: []
+    main_cast:
+    - name: Ребекка Фергюсон
+      character: Juliette Nichols
+      profile_path: /lJloTOheuQSirSLXNA3JHsrMNfH.jpg
+      external_ids:
+        tmdb: 933238
+    - name: Коммон
+      character: Robert Sims
+      profile_path: /eggJAnJxpn8wYraX7ea5svETB54.jpg
+      external_ids:
+        tmdb: 4238
+    - name: Чиназа Уче
+      character: Paul Billings
+      profile_path: /5fbbLI9BPiByyIIRYu9pbRQwyUN.jpg
+      external_ids:
+        tmdb: 1717255
+    - name: Эшли Цукерман
+      character: Daniel Keene
+      profile_path: /tKT5ybCjMOV4whEQ6jy8ZQnrP7C.jpg
+      external_ids:
+        tmdb: 219960
+    - name: Шэйн МакРей
+      character: Knox
+      profile_path: /dZAaRg5BOYfN9uqFxDIXef96CgN.jpg
+      external_ids:
+        tmdb: 83222
+    - name: Ремми Милнер
+      character: Shirley Campbell
+      profile_path: /4LDy6vhBZ11kOevBdAGBRM34d3L.jpg
+      external_ids:
+        tmdb: 2298156
+    - name: Александрия Райли
+      character: Camille Sims
+      profile_path: /7rEJ2m0ur4uFPG0YzBQpYQB8Crt.jpg
+      external_ids:
+        tmdb: 2189998
+    - name: Рид Бирни
+      character: Henry
+      profile_path: /dfLgNLUt6Xs2MJJTi6B1iWdXjU6.jpg
+      external_ids:
+        tmdb: 163774
+    - name: Лора Иннес
+      character: Senator Thurman
+      profile_path: /eO6hk2e7rowODSAgAq61mnv62Cv.jpg
+      external_ids:
+        tmdb: 454973
+    - name: Джессика Браун-Финдли
+      character: Charlotte Keene
+      profile_path: /5wNnhFn9hixduXa60Nqygl0Sgev.jpg
+      external_ids:
+        tmdb: 567269
+    - name: Билли Постлетуэйт
+      character: Hank Murphy
+      profile_path: /62omaRURpSOCZZr0yP0KowgrjkE.jpg
+      external_ids:
+        tmdb: 1642036
+    - name: Джессика Хенвик
+      character: Helen Drew
+      profile_path: /ayMJbMeg68uJyirPKmcAtHYML8r.jpg
+      external_ids:
+        tmdb: 1202689
+    assets:
+      poster:
+        provider: tmdb
+        path: /gRkvq6FgiGRdtCwhVIozaUqhoDL.jpg
+      backdrop:
+        provider: tmdb
+        path: /lfxJ4XNXClsJTKhweJtV4644lya.jpg
+      gallery:
+      - provider: tmdb
+        path: /4XccmjsOmQZw8S2iW1wvlvmb5v1.jpg
+      - provider: tmdb
+        path: /fQGrzO0Iwo7CO4b2zVdJLkcnhwK.jpg
+      - provider: tmdb
+        path: /uTWhbLc7Bj4qNSdW3ZvZKL8cOHv.jpg
+      - provider: tmdb
+        path: /n5FPNMJ0eRoiQrKGfUQQRAZeaxg.jpg
+      - provider: tmdb
+        path: /lxtUxUazOvQxRquYLGvRdiQbWXb.jpg
+      - provider: tmdb
+        path: /cAYMSOqsKmi9vdzWh6yv7FCVHzQ.jpg
+      - provider: tmdb
+        path: /p6ZP3Humvo90UXkDeEv5x9aynNH.jpg
+      - provider: tmdb
+        path: /a0rb21UfFTiEoYR1Ct8a4O7M1Id.jpg
+      trailer:
+        provider: youtube
+        key: 3CZlJ5RMUsc
+        language: ru
+    external_metrics:
+      tmdb:
+        score: 8.232
+        votes: 2972
+        observed_at: '2026-12-08'
+    provenance:
+      provider: tmdb
+      provider_id: 125988
+      fetched_at: '2026-12-08T21:18:58.626631Z'
+  semantic:
+    traits:
+    - term: genre.science_fiction
+      source: llm_inferred
+      confidence: high
+    - term: genre.drama
+      source: llm_inferred
+      confidence: high
+    - term: genre.mystery
+      source: llm_inferred
+      confidence: high
+    - term: genre.thriller
+      source: llm_inferred
+      confidence: high
+    - term: structure.mystery
+      source: llm_inferred
+      confidence: high
+    - term: story.intrigue
+      source: llm_inferred
+      confidence: high
+    - term: story.twists
+      source: llm_inferred
+      confidence: high
+    - term: tone.serious
+      source: llm_inferred
+      confidence: high
+    - term: tone.dark
+      source: llm_inferred
+      confidence: high
+    - term: atmosphere.immersive
+      source: llm_inferred
+      confidence: high
+    - term: visuals.strong
+      source: llm_inferred
+      confidence: high
+    - term: pacing.moderate
+      source: llm_inferred
+      confidence: high
+    input_digest: sha256:7d4967c7288b7e3b04a807cf50bd48bd3275bf3bc36807267e10bcdfc45ab0e0
+    vocabulary_digest: sha256:3a84ed82cd767ea408ae0bd3a08e264bcc82fbc4f7e7c12d4c05b4a26b50c493
+    algorithm_version: media-semantic-v1
+provenance:
+  created_at: '2026-12-08'
+  updated_at: '2026-12-08'
+viewer_signals:
+  primary:
+    rating: &id001
+      score: 8
+      source: explicit
+      confidence: exact
+    feedback: &id002
+      summary: 'Сериал неплох, 8/10. Хороший стиль и декорации, хорошо управляют темпом
+        повествования. Основная проблема — инженерное образование зрителя: при внимательном
+        рассмотрении техника, архитектура и устройство мира не выдерживают проверки
+        на логику. Если не вдумываться в детали, смотреть приятно.'
+      signals:
+      - term: visuals.strong
+        sentiment: positive
+        strength: 2
+        source: explicit
+        confidence: high
+      - term: story.logic
+        sentiment: negative
+        strength: 3
+        source: explicit
+        confidence: high
+      - term: worldbuilding.strong
+        sentiment: negative
+        strength: 3
+        source: explicit
+        confidence: high
+      - term: entertainment.engaging
+        sentiment: positive
+        strength: 2
+        source: explicit
+        confidence: high
+    history:
+    - at: '2026-12-08T21:18:58.936171Z'
+      previous: {}
+      current:
+        rating: *id001
+        feedback: *id002
+      event_id: 6f0a8a36-50c5-471c-8bbf-c48dfa86e5e9
+      material_evidence: true
