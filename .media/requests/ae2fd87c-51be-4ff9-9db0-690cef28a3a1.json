@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation_id": "ae2fd87c-51be-4ff9-9db0-690cef28a3a1",
+  "idempotency_key": "28dd8180-5d81-46f2-8176-4c25519a4a8f",
+  "operation": "record_media_entry",
+  "work_ref": {
+    "id": "the-wild-robot-2024"
+  },
+  "create_if_missing": false,
+  "target_updates": [
+    {
+      "target": "primary",
+      "viewing": {
+        "status": "watched"
+      },
+      "rating": {
+        "score": 7.5,
+        "source": "explicit",
+        "confidence": "exact"
+      },
+      "reaction": {
+        "value": "liked",
+        "source": "explicit",
+        "confidence": "high"
+      },
+      "feedback": {
+        "summary": "Хороший мультфильм, в целом интересная идея. Оценка 7,5/10. Скорее всего, второй раз смотреть не буду."
+      }
+    }
+  ],
+  "preconditions": {
+    "expected_viewer_digests": {
+      "primary": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    }
+  }
+}
