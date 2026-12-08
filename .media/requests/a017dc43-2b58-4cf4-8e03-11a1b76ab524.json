@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "operation_id": "a017dc43-2b58-4cf4-8e03-11a1b76ab524",
+  "idempotency_key": "b7305f7c-925e-4bb3-9c52-6de3507289b7",
+  "operation": "record_media_entry",
+  "work_ref": {
+    "id": "arrival-2016"
+  },
+  "create_if_missing": false,
+  "target_updates": [
+    {
+      "target": "primary",
+      "viewing": {
+        "status": "watched"
+      },
+      "rating": {
+        "score": 6,
+        "source": "explicit",
+        "confidence": "exact"
+      },
+      "reaction": {
+        "value": "disliked",
+        "source": "explicit",
+        "confidence": "high"
+      },
+      "feedback": {
+        "summary": "Фильм не очень понравился, 6/10. Показался очень мутным и недостаточно увлекательным: с первой попытки под конец даже заснул. По впечатлению зрителя, в центре истории не научная фантастика, а философский выбор героини — родить дочь, заранее зная, что она умрёт, и принять этот выбор, ценя прожитую жизнь. Пришельцы, язык, предвидение будущего и предопределённость воспринимаются как искусственно выстроенное обоснование этой идеи. Само допущение, что изучение языка позволяет видеть будущее, не кажется убедительным: скорее фэнтези в современном мире, чем научная фантастика. Особенно не понравилось отсутствие внятного, завершённого финала: события просто обрываются титрами, словно закончилась очередная серия сериала.",
+        "signals": [
+          {
+            "term": "entertainment.engaging",
+            "sentiment": "negative",
+            "strength": 3,
+            "source": "explicit",
+            "confidence": "high"
+          },
+          {
+            "term": "story.logic",
+            "sentiment": "negative",
+            "strength": 3,
+            "source": "explicit",
+            "confidence": "high"
+          },
+          {
+            "term": "story.payoff",
+            "sentiment": "negative",
+            "strength": 3,
+            "source": "explicit",
+            "confidence": "high"
+          },
+          {
+            "term": "reaction.pacing_dragging",
+            "sentiment": "negative",
+            "strength": 2,
+            "source": "explicit",
+            "confidence": "high"
+          },
+          {
+            "term": "story.intrigue",
+            "sentiment": "negative",
+            "strength": 2,
+            "source": "explicit",
+            "confidence": "high"
+          }
+        ]
+      }
+    }
+  ],
+  "preconditions": {
+    "expected_viewer_digests": {
+      "primary": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    }
+  }
+}
