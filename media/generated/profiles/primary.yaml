@@ -319,9 +319,9 @@ affinities:
       confidence: high
       weight: 2.7
   entertainment.engaging:
-    score: 0.631579
+    score: 0.65
     confidence: high
-    evidence_count: 24
+    evidence_count: 25
     evidence:
     - entity_id: arrival-2016
       source_target: primary
@@ -411,6 +411,14 @@ affinities:
       source: explicit
       confidence: high
       weight: 1.8
+    - entity_id: kpop-demon-hunters-2025
+      source_target: primary
+      source_kind: feedback
+      sentiment: positive
+      strength: 3
+      source: explicit
+      confidence: high
+      weight: 2.7
     - entity_id: love-death-robots-2019
       source_target: primary
       source_kind: feedback
@@ -518,7 +526,7 @@ affinities:
   genre.action:
     score: 1.0
     confidence: medium
-    evidence_count: 7
+    evidence_count: 8
     evidence:
     - entity_id: deja-vu-2006
       source_target: primary
@@ -556,6 +564,15 @@ affinities:
       trait_source: external_source
       trait_confidence: exact
       weight: 0.3125
+    - entity_id: kpop-demon-hunters-2025
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.5
+      rating_source: explicit_approx
+      rating_confidence: high
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.215156
     - entity_id: minority-report-2002
       source_target: primary
       source_kind: rating_trait
@@ -586,7 +603,7 @@ affinities:
   genre.adventure:
     score: 1.0
     confidence: medium
-    evidence_count: 6
+    evidence_count: 7
     evidence:
     - entity_id: free-guy-2021
       source_target: primary
@@ -606,6 +623,15 @@ affinities:
       trait_source: external_source
       trait_confidence: exact
       weight: 0.5
+    - entity_id: kpop-demon-hunters-2025
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.5
+      rating_source: explicit_approx
+      rating_confidence: high
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.215156
     - entity_id: project-hail-mary-2026
       source_target: primary
       source_kind: rating_trait
@@ -645,7 +671,7 @@ affinities:
   genre.comedy:
     score: 1.0
     confidence: medium
-    evidence_count: 8
+    evidence_count: 9
     evidence:
     - entity_id: chef-2014
       source_target: primary
@@ -691,6 +717,15 @@ affinities:
       trait_source: external_source
       trait_confidence: exact
       weight: 0.1875
+    - entity_id: kpop-demon-hunters-2025
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.5
+      rating_source: explicit_approx
+      rating_confidence: high
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.215156
     - entity_id: ted-lasso-2020
       source_target: primary
       source_kind: rating_trait
@@ -1202,8 +1237,8 @@ affinities:
       weight: 0.100406
   pacing.fast:
     score: 1.0
-    confidence: low
-    evidence_count: 3
+    confidence: medium
+    evidence_count: 5
     evidence:
     - entity_id: edge-of-tomorrow-2014
       source_target: primary
@@ -1223,6 +1258,23 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: medium
       weight: 0.2625
+    - entity_id: kpop-demon-hunters-2025
+      source_target: primary
+      source_kind: feedback
+      sentiment: positive
+      strength: 2
+      source: explicit
+      confidence: high
+      weight: 1.8
+    - entity_id: kpop-demon-hunters-2025
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.5
+      rating_source: explicit_approx
+      rating_confidence: high
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.215156
     - entity_id: source-code-2011
       source_target: primary
       source_kind: rating_trait
@@ -1729,7 +1781,7 @@ affinities:
   structure.ensemble:
     score: 1.0
     confidence: low
-    evidence_count: 4
+    evidence_count: 5
     evidence:
     - entity_id: inside-man-2006
       source_target: primary
@@ -1740,6 +1792,15 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: high
       weight: 0.1125
+    - entity_id: kpop-demon-hunters-2025
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.5
+      rating_source: explicit_approx
+      rating_confidence: high
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.215156
     - entity_id: ted-lasso-2020
       source_target: primary
       source_kind: rating_trait
@@ -1861,7 +1922,7 @@ affinities:
   tone.light:
     score: 1.0
     confidence: high
-    evidence_count: 12
+    evidence_count: 14
     evidence:
     - entity_id: chef-2014
       source_target: primary
@@ -1907,6 +1968,23 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: medium
       weight: 0.13125
+    - entity_id: kpop-demon-hunters-2025
+      source_target: primary
+      source_kind: feedback
+      sentiment: positive
+      strength: 2
+      source: explicit
+      confidence: high
+      weight: 1.8
+    - entity_id: kpop-demon-hunters-2025
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.5
+      rating_source: explicit_approx
+      rating_confidence: high
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.215156
     - entity_id: ready-player-one-2018
       source_target: primary
       source_kind: rating_trait
@@ -2046,9 +2124,9 @@ affinities:
       trait_confidence: high
       weight: 0.129094
   visuals.strong:
-    score: 0.699248
+    score: 0.718223
     confidence: high
-    evidence_count: 20
+    evidence_count: 22
     evidence:
     - entity_id: deja-vu-2006
       source_target: primary
@@ -2133,6 +2211,23 @@ affinities:
       source: explicit
       confidence: high
       weight: 2.7
+    - entity_id: kpop-demon-hunters-2025
+      source_target: primary
+      source_kind: feedback
+      sentiment: positive
+      strength: 2
+      source: explicit
+      confidence: high
+      weight: 1.8
+    - entity_id: kpop-demon-hunters-2025
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.5
+      rating_source: explicit_approx
+      rating_confidence: high
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.215156
     - entity_id: love-death-robots-2019
       source_target: primary
       source_kind: rating_trait
@@ -2320,12 +2415,12 @@ rules:
   confidence: exact
 constraints: []
 summary:
-  ratings_count: 27
-  reactions_count: 20
+  ratings_count: 28
+  reactions_count: 21
   relations_count: 0
-  viewing_count: 26
+  viewing_count: 27
 evidence:
-  entity_count: 33
+  entity_count: 34
 inferred_preferences:
 - id: substantial-science-fiction
   statement: Особенно ценит научную фантастику с содержательной идеей, убедительным
@@ -2586,7 +2681,7 @@ inferred_preferences:
 reanalysis:
   target: primary
   threshold: 5
-  outstanding_count: 4
-  due: false
+  outstanding_count: 5
+  due: true
   checkpoint_valid: true
-  current_evidence_digest: sha256:c3768ed6482edea22504b216435655d1bf9a5f83159cc23855e83f5282315ea5
+  current_evidence_digest: sha256:88f06ea89a2074caa8755ce9e3e4952220f32e68c570fe1a3fa60afd247a3f64

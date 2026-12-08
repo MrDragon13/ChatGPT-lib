@@ -1,0 +1,23 @@
+{
+  "applied_at": "2026-12-08T21:38:27.202450+00:00",
+  "changed_entities": [
+    "kpop-demon-hunters-2025"
+  ],
+  "changed_files": [
+    "media/data/works/kpop-demon-hunters-2025.yaml",
+    "media/generated/index.jsonl",
+    "media/generated/profiles/couple.yaml",
+    "media/generated/profiles/partner.yaml",
+    "media/generated/profiles/primary.yaml",
+    ".media/operations/1da23519-5a56-4f90-bd35-6c8cc2233d78.json"
+  ],
+  "details": {
+    "created": true,
+    "work_id": "kpop-demon-hunters-2025"
+  },
+  "idempotency_key": "41fda477-2ada-4f12-b3c7-8cf9a0a9ce2c",
+  "operation": "record_media_entry",
+  "operation_id": "1da23519-5a56-4f90-bd35-6c8cc2233d78",
+  "request_digest": "sha256:242e024f2a107377bab443e68c650fec3eecd67b3e91aa75e9bf9161e0b6854b",
+  "status": "applied"
+}

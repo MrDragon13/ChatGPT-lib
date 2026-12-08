@@ -1,0 +1,223 @@
+schema_version: 4
+id: kpop-demon-hunters-2025
+entity_type: work
+identity:
+  format: movie
+  title_original: KPop Demon Hunters
+  title_ru: Кейпоп-охотницы на демонов
+  year: 2025
+  release_date: '2025-06-20'
+  external_ids:
+    tmdb:
+      media_type: movie
+      id: 803796
+    imdb: tt14205554
+metadata:
+  external:
+    genres:
+    - genre.comedy
+    runtime_min: 95
+    original_language: en
+    countries:
+    - US
+    production_status: completed
+    synopsis_short: Между концертами на стадионах суперзвёзды кей-попа Руми, Мира
+      и Зои защищают фанатов от сверхъестественных угроз с помощью своих тайных способностей.
+    directors:
+    - name: Maggie Kang
+      profile_path: /8OU7VfVMY7tfxUVFiBuy0zY9V3t.jpg
+      external_ids:
+        tmdb: 3003169
+    - name: Крис Аппельханс
+      profile_path: /33jtvCKnmBTb1pPMTobUMca7BkS.jpg
+      external_ids:
+        tmdb: 1453550
+    writers:
+    - name: Maggie Kang
+      profile_path: /8OU7VfVMY7tfxUVFiBuy0zY9V3t.jpg
+      external_ids:
+        tmdb: 3003169
+    - name: Даня Хименес
+      external_ids:
+        tmdb: 2512183
+    - name: Ханна Макмечан
+      external_ids:
+        tmdb: 2512184
+    - name: Крис Аппельханс
+      profile_path: /33jtvCKnmBTb1pPMTobUMca7BkS.jpg
+      external_ids:
+        tmdb: 1453550
+    main_cast:
+    - name: Арден Чо
+      character: Rumi (voice)
+      profile_path: /9YYeDthohs1Iv7IFG0hs8U3p50Z.jpg
+      external_ids:
+        tmdb: 144279
+    - name: Мэй Хонг
+      character: Mira (voice)
+      profile_path: /md6XxnB2yU4K7qgfpeRPVEnOGyG.jpg
+      external_ids:
+        tmdb: 1948606
+    - name: Джи-Янг Ю
+      character: Zoey (voice)
+      profile_path: /hXBs0hDCHYYsYnW97FHtMRS7UEV.jpg
+      external_ids:
+        tmdb: 2983147
+    - name: Ан Хёсоп
+      character: Jinu (voice)
+      profile_path: /ynu1x6RQnpKvsOLTvB2WhDo26D9.jpg
+      external_ids:
+        tmdb: 1571598
+    - name: Ким Юнджин
+      character: Celine (voice)
+      profile_path: /xS7eco56mUiZGJGWDZ0pwzrUAei.jpg
+      external_ids:
+        tmdb: 28662
+    - name: Кен Джонг
+      character: Bobby (voice)
+      profile_path: /dfuDZ2m2A8nBb0TdyeqmlPOobJA.jpg
+      external_ids:
+        tmdb: 83586
+    - name: Ли Бён Хон
+      character: Gwi-Ma (voice)
+      profile_path: /5p5LDbZtnKhXDZL5227ExukbnRo.jpg
+      external_ids:
+        tmdb: 25002
+    - name: Дэниел Дэ Ким
+      character: Healer Han / Additional Voices (voice)
+      profile_path: /AtKRWsC4UhEjzorWlL2eguzZ9XM.jpg
+      external_ids:
+        tmdb: 18307
+    - name: Джоэл Ким Бустер
+      character: Variety Show Host 1 / Idol Host / Romance Saja (voice)
+      profile_path: /gKJHnWnnEoN85aC9UzAlg7XFnSG.jpg
+      external_ids:
+        tmdb: 2371545
+    - name: Лиза Коши
+      character: Host (voice)
+      profile_path: /1Xs1DqpZTUCPyhHdjFhyFQaajg1.jpg
+      external_ids:
+        tmdb: 1700631
+    - name: Alan Lee
+      character: Pilot Demon / Variety Show Host 2 / Mystery Saja (voice)
+      external_ids:
+        tmdb: 3398415
+    - name: Rumi Oak
+      character: Young Rumi / Young Fan (voice)
+      external_ids:
+        tmdb: 5512024
+    assets:
+      poster:
+        provider: tmdb
+        path: /5Hv0DwPNC1K1goDOVNZowijSZP3.jpg
+      backdrop:
+        provider: tmdb
+        path: /w3Bi0wygeFQctn6AqFTwhGNXRwL.jpg
+      gallery:
+      - provider: tmdb
+        path: /rJjhOuRFldNF0OWSuSk4PiCLmeA.jpg
+      - provider: tmdb
+        path: /l3QLD7oNvckSZLWxPB3yPIXzYqz.jpg
+      - provider: tmdb
+        path: /kvU6qO4VxGVEoYDLRtSTTORo30t.jpg
+      - provider: tmdb
+        path: /4Xen7PebR69sQa3JPw5VONKVOQh.jpg
+      - provider: tmdb
+        path: /6jeXJC80C9W2GX75zv8FvL62C3e.jpg
+      - provider: tmdb
+        path: /wCSj2DfvP6Si7AKxNvdQgYBzJf3.jpg
+      - provider: tmdb
+        path: /naS7GEfnmQamMP4DBlAkobHdGRP.jpg
+      - provider: tmdb
+        path: /pcVrRHBiwTAkaZ7iZ6iXXmQxyiC.jpg
+      trailer:
+        provider: youtube
+        key: AzCAwdp1uIQ
+        language: en
+    external_metrics:
+      tmdb:
+        score: 7.951
+        votes: 3422
+        observed_at: '2026-12-08'
+    provenance:
+      provider: tmdb
+      provider_id: 803796
+      fetched_at: '2026-12-08T21:38:23.391575Z'
+  semantic:
+    traits:
+    - term: genre.action
+      source: llm_inferred
+      confidence: high
+    - term: genre.adventure
+      source: llm_inferred
+      confidence: high
+    - term: genre.comedy
+      source: llm_inferred
+      confidence: high
+    - term: pacing.fast
+      source: llm_inferred
+      confidence: high
+    - term: tone.light
+      source: llm_inferred
+      confidence: high
+    - term: visuals.strong
+      source: llm_inferred
+      confidence: high
+    - term: structure.ensemble
+      source: llm_inferred
+      confidence: high
+    input_digest: sha256:7f60ec43b37f82ab03ae2573061de897cc28ecfb63fd08e3e869a4716235c810
+    vocabulary_digest: sha256:3a84ed82cd767ea408ae0bd3a08e264bcc82fbc4f7e7c12d4c05b4a26b50c493
+    algorithm_version: media-semantic-v1
+provenance:
+  created_at: '2026-12-08'
+  updated_at: '2026-12-08'
+viewer_signals:
+  primary:
+    viewing: &id001
+      status: watched
+    rating: &id002
+      score: 8.5
+      source: explicit_approx
+      confidence: high
+    reaction: &id003
+      value: liked
+      source: explicit
+      confidence: high
+    feedback: &id004
+      summary: На удивление понравился, оценка между 8,5 и 9 из 10 (8,5 или даже 9).
+        Приятная рисовка, понравились песни и лёгкая подача. Местами перебор с азиатской
+        стилистикой, но благодаря плотному повествованию и небольшой продолжительности
+        это не успевает испортить впечатление. Приятный мультфильм, пересмотрел несколько
+        раз.
+      signals:
+      - term: visuals.strong
+        sentiment: positive
+        strength: 2
+        source: explicit
+        confidence: high
+      - term: tone.light
+        sentiment: positive
+        strength: 2
+        source: explicit
+        confidence: high
+      - term: pacing.fast
+        sentiment: positive
+        strength: 2
+        source: explicit
+        confidence: high
+      - term: entertainment.engaging
+        sentiment: positive
+        strength: 3
+        source: explicit
+        confidence: high
+    history:
+    - at: '2026-12-08T21:38:23.777905Z'
+      previous: {}
+      current:
+        viewing: *id001
+        rating: *id002
+        reaction: *id003
+        feedback: *id004
+      event_id: 41fda477-2ada-4f12-b3c7-8cf9a0a9ce2c
+      material_evidence: true
