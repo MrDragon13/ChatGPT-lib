@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation_id": "d463af18-9a03-4c0d-a274-2629fd2234cf",
+  "idempotency_key": "b9d09034-a21f-4787-8cb5-5225d4cb1603",
+  "operation": "record_media_entry",
+  "preconditions": {
+    "expected_viewer_digests": {
+      "primary": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    }
+  },
+  "work_ref": {
+    "id": "silo-2023"
+  },
+  "season_number": 2,
+  "create_if_missing": false,
+  "target_updates": [
+    {
+      "target": "primary",
+      "viewing": {
+        "status": "watched"
+      },
+      "feedback": {
+        "summary": "Второй сезон посмотрел за один заход, без остановок.",
+        "signals": [
+          {
+            "term": "entertainment.engaging",
+            "sentiment": "positive",
+            "strength": 3,
+            "source": "explicit",
+            "confidence": "high"
+          }
+        ]
+      }
+    }
+  ]
+}
