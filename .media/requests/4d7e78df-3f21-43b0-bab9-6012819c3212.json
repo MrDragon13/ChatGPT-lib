@@ -1,9 +1,0 @@
-{
-  "schema_version": 1,
-  "operation_id": "4d7e78df-3f21-43b0-bab9-6012819c3212",
-  "operation": "add_work",
-  "work_ref": {
-    "tmdb_media_type": "movie",
-    "tmdb_id": 568
-  }
-}
