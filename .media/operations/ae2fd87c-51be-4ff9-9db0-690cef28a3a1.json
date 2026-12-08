@@ -1,0 +1,22 @@
+{
+  "applied_at": "2026-12-08T22:21:15.425342+00:00",
+  "changed_entities": [
+    "the-wild-robot-2024"
+  ],
+  "changed_files": [
+    "media/data/works/the-wild-robot-2024.yaml",
+    "media/generated/index.jsonl",
+    "media/generated/profiles/couple.yaml",
+    "media/generated/profiles/primary.yaml",
+    ".media/operations/ae2fd87c-51be-4ff9-9db0-690cef28a3a1.json"
+  ],
+  "details": {
+    "created": false,
+    "work_id": "the-wild-robot-2024"
+  },
+  "idempotency_key": "28dd8180-5d81-46f2-8176-4c25519a4a8f",
+  "operation": "record_media_entry",
+  "operation_id": "ae2fd87c-51be-4ff9-9db0-690cef28a3a1",
+  "request_digest": "sha256:e5eadba08af3f47cebfac83bc84686a4e28028dc7f4a7510e4f509ab1e187c04",
+  "status": "applied"
+}

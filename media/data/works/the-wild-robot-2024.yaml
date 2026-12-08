@@ -136,3 +136,28 @@ metadata:
 provenance:
   created_at: '2026-12-08'
   updated_at: '2026-12-08'
+viewer_signals:
+  primary:
+    viewing: &id001
+      status: watched
+    rating: &id002
+      score: 7.5
+      source: explicit
+      confidence: exact
+    reaction: &id003
+      value: liked
+      source: explicit
+      confidence: high
+    feedback: &id004
+      summary: Хороший мультфильм, в целом интересная идея. Оценка 7,5/10. Скорее
+        всего, второй раз смотреть не буду.
+    history:
+    - at: '2026-12-08T22:21:11.305082Z'
+      previous: {}
+      current:
+        viewing: *id001
+        rating: *id002
+        reaction: *id003
+        feedback: *id004
+      event_id: 28dd8180-5d81-46f2-8176-4c25519a4a8f
+      material_evidence: true
