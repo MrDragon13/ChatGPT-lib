@@ -1,0 +1,23 @@
+{
+  "applied_at": "2026-12-08T22:28:48.972613+00:00",
+  "changed_entities": [
+    "mortal-kombat-ii-2026"
+  ],
+  "changed_files": [
+    "media/data/works/mortal-kombat-ii-2026.yaml",
+    "media/generated/index.jsonl",
+    "media/generated/profiles/couple.yaml",
+    "media/generated/profiles/partner.yaml",
+    "media/generated/profiles/primary.yaml",
+    ".media/operations/dbf3244c-a760-4ce5-8b2e-f34a3273dca2.json"
+  ],
+  "details": {
+    "created": true,
+    "work_id": "mortal-kombat-ii-2026"
+  },
+  "idempotency_key": "6abf23ea-5f8f-47a3-bcf1-7d379215de92",
+  "operation": "record_media_entry",
+  "operation_id": "dbf3244c-a760-4ce5-8b2e-f34a3273dca2",
+  "request_digest": "sha256:4665cc3a5aa803c61a096d017d1f8bba70ee422ee0666887fd31fa40e4c20079",
+  "status": "applied"
+}

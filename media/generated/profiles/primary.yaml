@@ -5,7 +5,7 @@ affinities:
   action.strong:
     score: 1.0
     confidence: high
-    evidence_count: 10
+    evidence_count: 12
     evidence:
     - entity_id: edge-of-tomorrow-2014
       source_target: primary
@@ -76,6 +76,23 @@ affinities:
       confidence: high
       weight: 2.7
     - entity_id: mortal-kombat-2021
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 7.5
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.16875
+    - entity_id: mortal-kombat-ii-2026
+      source_target: primary
+      source_kind: feedback
+      sentiment: positive
+      strength: 3
+      source: explicit
+      confidence: high
+      weight: 2.7
+    - entity_id: mortal-kombat-ii-2026
       source_target: primary
       source_kind: rating_trait
       rating_score: 7.5
@@ -272,9 +289,18 @@ affinities:
   content.gore:
     score: 1.0
     confidence: low
-    evidence_count: 1
+    evidence_count: 2
     evidence:
     - entity_id: mortal-kombat-2021
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 7.5
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.16875
+    - entity_id: mortal-kombat-ii-2026
       source_target: primary
       source_kind: rating_trait
       rating_score: 7.5
@@ -286,7 +312,7 @@ affinities:
   content.violence:
     score: 1.0
     confidence: low
-    evidence_count: 3
+    evidence_count: 4
     evidence:
     - entity_id: deja-vu-2006
       source_target: primary
@@ -307,6 +333,15 @@ affinities:
       trait_confidence: high
       weight: 0.3375
     - entity_id: mortal-kombat-2021
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 7.5
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.16875
+    - entity_id: mortal-kombat-ii-2026
       source_target: primary
       source_kind: rating_trait
       rating_score: 7.5
@@ -359,9 +394,9 @@ affinities:
       confidence: high
       weight: 2.7
   entertainment.engaging:
-    score: 0.66129
+    score: 0.671875
     confidence: high
-    evidence_count: 26
+    evidence_count: 27
     evidence:
     - entity_id: arrival-2016
       source_target: primary
@@ -483,6 +518,14 @@ affinities:
       source: explicit
       confidence: high
       weight: 1.8
+    - entity_id: mortal-kombat-ii-2026
+      source_target: primary
+      source_kind: feedback
+      sentiment: positive
+      strength: 2
+      source: explicit
+      confidence: high
+      weight: 1.8
     - entity_id: obsession-2026
       source_target: primary
       source_kind: feedback
@@ -574,7 +617,7 @@ affinities:
   genre.action:
     score: 1.0
     confidence: medium
-    evidence_count: 9
+    evidence_count: 10
     evidence:
     - entity_id: deja-vu-2006
       source_target: primary
@@ -639,6 +682,15 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: high
       weight: 0.16875
+    - entity_id: mortal-kombat-ii-2026
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 7.5
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.16875
     - entity_id: ready-player-one-2018
       source_target: primary
       source_kind: rating_trait
@@ -660,7 +712,7 @@ affinities:
   genre.adventure:
     score: 1.0
     confidence: medium
-    evidence_count: 8
+    evidence_count: 9
     evidence:
     - entity_id: free-guy-2021
       source_target: primary
@@ -690,6 +742,15 @@ affinities:
       trait_confidence: high
       weight: 0.215156
     - entity_id: mortal-kombat-2021
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 7.5
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.16875
+    - entity_id: mortal-kombat-ii-2026
       source_target: primary
       source_kind: rating_trait
       rating_score: 7.5
@@ -1304,7 +1365,7 @@ affinities:
   pacing.fast:
     score: 1.0
     confidence: medium
-    evidence_count: 5
+    evidence_count: 6
     evidence:
     - entity_id: edge-of-tomorrow-2014
       source_target: primary
@@ -1341,6 +1402,15 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: high
       weight: 0.215156
+    - entity_id: mortal-kombat-ii-2026
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 7.5
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.16875
     - entity_id: source-code-2011
       source_target: primary
       source_kind: rating_trait
@@ -1847,7 +1917,7 @@ affinities:
   structure.ensemble:
     score: 1.0
     confidence: low
-    evidence_count: 5
+    evidence_count: 6
     evidence:
     - entity_id: inside-man-2006
       source_target: primary
@@ -1867,6 +1937,15 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: high
       weight: 0.215156
+    - entity_id: mortal-kombat-ii-2026
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 7.5
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.16875
     - entity_id: ted-lasso-2020
       source_target: primary
       source_kind: rating_trait
@@ -1954,9 +2033,9 @@ affinities:
       trait_confidence: high
       weight: 0.225
   tone.dark:
-    score: 0.733333
+    score: 0.777778
     confidence: low
-    evidence_count: 4
+    evidence_count: 5
     evidence:
     - entity_id: backrooms-2026
       source_target: primary
@@ -1977,6 +2056,15 @@ affinities:
       trait_confidence: high
       weight: 0.3375
     - entity_id: mortal-kombat-2021
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 7.5
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.16875
+    - entity_id: mortal-kombat-ii-2026
       source_target: primary
       source_kind: rating_trait
       rating_score: 7.5
@@ -2490,12 +2578,12 @@ rules:
   confidence: exact
 constraints: []
 summary:
-  ratings_count: 30
-  reactions_count: 23
+  ratings_count: 31
+  reactions_count: 24
   relations_count: 0
-  viewing_count: 29
+  viewing_count: 30
 evidence:
-  entity_count: 38
+  entity_count: 39
 inferred_preferences:
 - id: substantial-science-fiction
   statement: 'Особенно ценит научную фантастику с содержательной идеей, убедительными
@@ -2838,7 +2926,7 @@ inferred_preferences:
 reanalysis:
   target: primary
   threshold: 5
-  outstanding_count: 2
+  outstanding_count: 3
   due: false
   checkpoint_valid: true
-  current_evidence_digest: sha256:a65aa669b4eaae14db786bed550263397a532ba2909119f27421687528fd6edd
+  current_evidence_digest: sha256:1c81026421f3c95f4474f09dd44a2bfd5a430a35e344f81ed54d197b13cb852a
