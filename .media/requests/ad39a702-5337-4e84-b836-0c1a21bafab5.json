@@ -1,0 +1,497 @@
+{
+  "schema_version": 1,
+  "operation_id": "ad39a702-5337-4e84-b836-0c1a21bafab5",
+  "operation": "set_inferred_preferences",
+  "target": "primary",
+  "hypotheses": [
+    {
+      "id": "substantial-science-fiction",
+      "statement": "Особенно ценит научную фантастику с содержательной идеей, убедительными правилами мира, технологической или научной достоверностью и интеллектуальными вопросами. Важна связь концепции с развитием истории: философская тема или сложная фантастическая предпосылка сами по себе не обеспечивают интереса, если механизм кажется искусственным или финал не удовлетворяет.",
+      "affinity": 0.93,
+      "confidence": "high",
+      "terms": [
+        "genre.science_fiction",
+        "worldbuilding.strong",
+        "story.intrigue",
+        "story.logic"
+      ],
+      "evidence": [
+        {
+          "entity_id": "interstellar-2014",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "ready-player-one-2018",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "minority-report-2002",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "source-code-2011",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "arrival-2016",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "silo-2023",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        }
+      ]
+    },
+    {
+      "id": "visual-action-craft",
+      "statement": "Ценит качественную постановку действия, хореографию боёв, ракурсы, графику, зрелищные гонки и визуальную цельность. Эквилибриум — эталон боевых сцен; выразительная картинка важна, но не гарантирует высокой оценки без интересного опыта просмотра.",
+      "affinity": 0.94,
+      "confidence": "high",
+      "terms": [
+        "action.strong",
+        "visuals.strong"
+      ],
+      "evidence": [
+        {
+          "entity_id": "equilibrium-2002",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "edge-of-tomorrow-2014",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "ford-v-ferrari-2019",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "minority-report-2002",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "masters-of-the-universe-2026",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        }
+      ]
+    },
+    {
+      "id": "witty-problem-solving",
+      "statement": "Особенно привлекают находчивые герои, рационально решающие сложные задачи, и остроумный юмор, естественно встроенный в повествование.",
+      "affinity": 0.9,
+      "confidence": "high",
+      "terms": [
+        "story.problem_solving",
+        "humor.witty"
+      ],
+      "evidence": [
+        {
+          "entity_id": "the-martian-2015",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "project-hail-mary-2026",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        }
+      ]
+    },
+    {
+      "id": "temporal-intrigue",
+      "statement": "Нравятся временные петли и расследования с играми со временем, если они содержательно развивают историю; недостаточная глубина, нелогичные действия и неубедительная механика времени могут снизить оценку.",
+      "affinity": 0.76,
+      "confidence": "high",
+      "terms": [
+        "narrative.time_loop",
+        "story.intrigue"
+      ],
+      "evidence": [
+        {
+          "entity_id": "edge-of-tomorrow-2014",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "deja-vu-2006",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "source-code-2011",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "arrival-2016",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        }
+      ]
+    },
+    {
+      "id": "logic-and-payoff",
+      "statement": "Инженерный взгляд делает особенно заметными несостыковки техники, архитектуры, устройства мира и действий персонажей. Ценит последовательные правила мира и убедительную развязку. Техническое неправдоподобие не является абсолютным запретом: стиль и увлекательное повествование способны компенсировать его, как в Укрытии; однако загадочность без развития и обрыв без ответов особенно мешают.",
+      "affinity": 0.91,
+      "confidence": "high",
+      "terms": [
+        "story.logic",
+        "story.payoff",
+        "worldbuilding.strong"
+      ],
+      "evidence": [
+        {
+          "entity_id": "silo-2023",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "arrival-2016",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "inside-man-2006",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "backrooms-2026",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "deja-vu-2006",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "the-odyssey-2026",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "interstellar-2014",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        }
+      ]
+    },
+    {
+      "id": "engaging-not-merely-impressive",
+      "statement": "Смотрит кино ради интереса и удовольствия от процесса. Признанное качество постановки не компенсирует неприятное впечатление или отсутствие развития. Увлекательность может компенсировать отдельные сюжетные и стилистические недостатки; повторные просмотры — дополнительный признак особенно приятного опыта, а не обязательный критерий качества.",
+      "affinity": 0.91,
+      "confidence": "high",
+      "terms": [
+        "entertainment.engaging"
+      ],
+      "evidence": [
+        {
+          "entity_id": "obsession-2026",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "backrooms-2026",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "arrival-2016",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "silo-2023",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "silo-2023#season-2",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "kpop-demon-hunters-2025",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "ready-player-one-2018",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "project-hail-mary-2026",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        }
+      ]
+    },
+    {
+      "id": "meaningful-relationships",
+      "statement": "Ценит доброту, человечные поступки, развитие отношений и убедительную химию героев; такие элементы могут быть важнее основного сюжета. При длительном повторении ограниченного набора эмоциональных приёмов возникает перенасыщение даже от очень приятного сериала.",
+      "affinity": 0.85,
+      "confidence": "high",
+      "terms": [
+        "characters.depth",
+        "emotion.impact",
+        "tone.light"
+      ],
+      "evidence": [
+        {
+          "entity_id": "ted-lasso-2020",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "green-book-2018",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "intouchables-2011",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "chef-2014",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "the-sheep-detectives-2026",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        }
+      ]
+    },
+    {
+      "id": "dragging-pacing",
+      "statement": "Затянутость ухудшает впечатление даже от интересного или визуально сильного фильма. Важна не скорость сама по себе, а плотность содержательного развития и управление вниманием; длительность особенно заметна, когда повествование повторяется или не оправдывает ожидание.",
+      "affinity": -0.85,
+      "confidence": "high",
+      "terms": [
+        "reaction.pacing_dragging"
+      ],
+      "evidence": [
+        {
+          "entity_id": "project-hail-mary-2026",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "the-odyssey-2026",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "arrival-2016",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "ted-lasso-2020",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        }
+      ]
+    },
+    {
+      "id": "compact-engaging-pacing",
+      "statement": "Плотное повествование, удачное управление темпом и умеренная продолжительность помогают сохранять удовольствие и даже сглаживают отдельные недостатки. Быстрый темп предпочтителен, когда не мешает содержанию; непрерывный просмотр второго сезона Укрытия подтверждает важность удержания внимания, но не устанавливает отдельную оценку или семантику сезона.",
+      "affinity": 0.88,
+      "confidence": "high",
+      "terms": [
+        "pacing.fast",
+        "entertainment.engaging"
+      ],
+      "evidence": [
+        {
+          "entity_id": "kpop-demon-hunters-2025",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "silo-2023",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "silo-2023#season-2",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "equilibrium-2002",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "project-hail-mary-2026",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "ted-lasso-2020",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        }
+      ]
+    },
+    {
+      "id": "context-dependent-absurdity",
+      "statement": "Абсурдный юмор зависит от контекста: сатира на узнаваемую реальность киноиндустрии может быть интересной, тогда как абсурд сам по себе не обязательно нравится. Не считать его запретом на рекомендации.",
+      "affinity": 0.05,
+      "confidence": "medium",
+      "terms": [
+        "humor.absurd"
+      ],
+      "evidence": [
+        {
+          "entity_id": "the-grand-budapest-hotel-2014",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "the-franchise-2024",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        }
+      ]
+    },
+    {
+      "id": "gamer-culture-and-light-entertainment",
+      "statement": "Игровые и гик-культурные отсылки, лёгкий юмор и виртуальные миры заметно усиливают удовольствие. Лёгкое развлекательное кино может быть как удачным вариантом на вечер, так и любимым произведением для повторных просмотров.",
+      "affinity": 0.87,
+      "confidence": "high",
+      "terms": [
+        "genre.science_fiction",
+        "genre.comedy",
+        "tone.light",
+        "entertainment.engaging"
+      ],
+      "evidence": [
+        {
+          "entity_id": "ready-player-one-2018",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "free-guy-2021",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "the-sheep-detectives-2026",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "kpop-demon-hunters-2025",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        }
+      ]
+    },
+    {
+      "id": "immersive-cinematic-experience",
+      "statement": "Ценит погружающую атмосферу и выразительную визуальную постановку, особенно вместе с интересной историей. Музыка и песни могут существенно усиливать удовольствие, как в Интерстелларе и Кейпоп-охотницах; анимация не препятствует высокой оценке. Возраст фильма сам по себе не проблема, если визуал и концепция сохраняют убедительность. Отдельная нелюбимая стилистика не является общим запретом.",
+      "affinity": 0.9,
+      "confidence": "high",
+      "terms": [
+        "visuals.strong",
+        "atmosphere.immersive",
+        "entertainment.engaging"
+      ],
+      "evidence": [
+        {
+          "entity_id": "interstellar-2014",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "equilibrium-2002",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "project-hail-mary-2026",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "minority-report-2002",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "green-book-2018",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "inside-man-2006",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "silo-2023",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "kpop-demon-hunters-2025",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        }
+      ]
+    },
+    {
+      "id": "interesting-real-world-stories",
+      "statement": "Может высоко оценивать реальные и исторические истории, если их интересно узнавать, а актёрская игра, отношения и постановка делают повествование убедительным. Художественная адаптация сама по себе не минус.",
+      "affinity": 0.7,
+      "confidence": "medium",
+      "terms": [
+        "genre.drama",
+        "characters.depth",
+        "entertainment.engaging"
+      ],
+      "evidence": [
+        {
+          "entity_id": "ford-v-ferrari-2019",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "green-book-2018",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        },
+        {
+          "entity_id": "intouchables-2011",
+          "kind": "explicit_feedback",
+          "source_target": "primary"
+        }
+      ]
+    }
+  ],
+  "analysis": {
+    "evidence_checkpoint": {
+      "material_event_count": 30,
+      "material_event_prefix_digest": "sha256:86051761568ef805d7956defa1a5bfdb2ead9d57a2bc62320e2ca7a4a0ad610f"
+    },
+    "evidence_digest": "sha256:88f06ea89a2074caa8755ce9e3e4952220f32e68c570fe1a3fa60afd247a3f64",
+    "algorithm_version": "media-taste-v1"
+  }
+}
