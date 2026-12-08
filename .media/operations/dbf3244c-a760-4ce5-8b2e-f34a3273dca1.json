@@ -1,0 +1,23 @@
+{
+  "applied_at": "2026-12-08T22:28:08.440527+00:00",
+  "changed_entities": [
+    "mortal-kombat-2021"
+  ],
+  "changed_files": [
+    "media/data/works/mortal-kombat-2021.yaml",
+    "media/generated/index.jsonl",
+    "media/generated/profiles/couple.yaml",
+    "media/generated/profiles/partner.yaml",
+    "media/generated/profiles/primary.yaml",
+    ".media/operations/dbf3244c-a760-4ce5-8b2e-f34a3273dca1.json"
+  ],
+  "details": {
+    "created": true,
+    "work_id": "mortal-kombat-2021"
+  },
+  "idempotency_key": "6abf23ea-5f8f-47a3-bcf1-7d379215de91",
+  "operation": "record_media_entry",
+  "operation_id": "dbf3244c-a760-4ce5-8b2e-f34a3273dca1",
+  "request_digest": "sha256:6f860c91ffe65a927e179d8a5e95b78693de88d055714c58413deefd5b9de50c",
+  "status": "applied"
+}

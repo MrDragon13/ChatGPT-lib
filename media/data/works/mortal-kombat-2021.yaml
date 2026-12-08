@@ -1,0 +1,205 @@
+schema_version: 4
+id: mortal-kombat-2021
+entity_type: work
+identity:
+  format: movie
+  title_original: Mortal Kombat
+  title_ru: Мортал Комбат
+  year: 2021
+  release_date: '2021-04-07'
+  external_ids:
+    tmdb:
+      media_type: movie
+      id: 460465
+    imdb: tt0293429
+metadata:
+  external:
+    genres:
+    - genre.action
+    - genre.adventure
+    runtime_min: 110
+    original_language: en
+    countries:
+    - US
+    production_status: completed
+    synopsis_short: 'Избранный боец Коул Янг узнаёт о своём предназначении участвовать
+      в древнем турнире между Землёй и Внешним миром. Чтобы спасти человечество, он
+      объединяется с легендарными воинами: Лю Каном, Соней Блейд и Джаксоном Бриггсом.
+      Им предстоит дать отпор тёмным силам Внешнего мира во главе с коварным Шан Цзуном
+      и ледяным убийцей Саб-Зиро.'
+    directors:
+    - name: Саймон МакКуойд
+      profile_path: /tETDfHV9cd8DOeOoO5VITv2ki0t.jpg
+      external_ids:
+        tmdb: 1828590
+    writers:
+    - name: Грег Руссо
+      profile_path: /vczdMv4ElrZ5Z3KvLaTnCOzzGJ2.jpg
+      external_ids:
+        tmdb: 1828555
+    - name: Дэйв Каллахэм
+      profile_path: /mbppbv25p2o2W6FAtPbFNSUeGLj.jpg
+      external_ids:
+        tmdb: 57264
+    main_cast:
+    - name: Льюис Тан
+      character: Cole Young
+      profile_path: /yMr3mwHHBpfbXwDDkahOzFtTCak.jpg
+      external_ids:
+        tmdb: 1610940
+    - name: Джессика Макнэми
+      character: Sonya Blade
+      profile_path: /xX1WxRZyJqVAx24Q3ziziGq2T8A.jpg
+      external_ids:
+        tmdb: 136347
+    - name: Мехкад Брукс
+      character: Jax
+      profile_path: /s7Cu6Si9n5qsH64eLBVGXaf55bE.jpg
+      external_ids:
+        tmdb: 51684
+    - name: Джош Лоусон
+      character: Kano
+      profile_path: /Am9vM77uZd9bGODugwmWtOfzx6E.jpg
+      external_ids:
+        tmdb: 189230
+    - name: Луди Линь
+      character: Liu Kang
+      profile_path: /9Ila4K8POeuVWRO9hzyekFjvCDk.jpg
+      external_ids:
+        tmdb: 1525689
+    - name: Макс Хуанг
+      character: Kung Lao
+      profile_path: /pHntB82hNVVKZtTAUgUKr2KE1Zt.jpg
+      external_ids:
+        tmdb: 1358974
+    - name: Таданобу Асано
+      character: Lord Raiden
+      profile_path: /3CBpfGRcPq1jEeYr51TiOiNbZzT.jpg
+      external_ids:
+        tmdb: 13275
+    - name: Чин Хан
+      character: Shang Tsung
+      profile_path: /3XJXmYm6r4Hvm3izOArU58fhQrT.jpg
+      external_ids:
+        tmdb: 101015
+    - name: Хироюки Санада
+      character: Hanzo Hasashi / Scorpion
+      profile_path: /SOwDxhGnRccP2lAtssQ7TxCzOe.jpg
+      external_ids:
+        tmdb: 9195
+    - name: Джо Таслим
+      character: Bi-Han / Sub-Zero
+      profile_path: /bk2j6Oa8T02KtvpD4qOXXGJe4Vy.jpg
+      external_ids:
+        tmdb: 592496
+    - name: СиСи Стрингер
+      character: Mileena
+      profile_path: /nVMftj8BSVuWZaLptYfsibw8eKi.jpg
+      external_ids:
+        tmdb: 2388882
+    - name: Дэниел Нельсон
+      character: Kabal
+      profile_path: /jfVtAqELfncHRHomUrTuVVYXrg.jpg
+      external_ids:
+        tmdb: 2881089
+    assets:
+      poster:
+        provider: tmdb
+        path: /pMIixvHwsD5RZxbvgsDSNkpKy0R.jpg
+      backdrop:
+        provider: tmdb
+        path: /6ELCZlTA5lGUops70hKdB83WJxH.jpg
+      gallery:
+      - provider: tmdb
+        path: /9yBVqNruk6Ykrwc32qrK2TIE5xw.jpg
+      - provider: tmdb
+        path: /A2g2Ogh5dLBMNQxcuu6QfS1YR3s.jpg
+      - provider: tmdb
+        path: /3phkepIrEHnTNGE6ajEGdBfRxki.jpg
+      - provider: tmdb
+        path: /hHF8FMuwUEkaklS7i3mpSBeSMOc.jpg
+      - provider: tmdb
+        path: /dxdlARGMjnvaW5lRxxd3XDOMhhX.jpg
+      - provider: tmdb
+        path: /mPBI506o7gITnjoSkcyPneK9s8n.jpg
+      - provider: tmdb
+        path: /wYy8Yqj4VAoboNtYcbGumsuM7Fp.jpg
+      - provider: tmdb
+        path: /oFbn2IaVGwCfnG1JAvp8GrAbsRt.jpg
+      trailer:
+        provider: youtube
+        key: N9412Dy2e9A
+        language: ru
+    external_metrics:
+      tmdb:
+        score: 7.01
+        votes: 7195
+        observed_at: '2026-12-08'
+    provenance:
+      provider: tmdb
+      provider_id: 460465
+      fetched_at: '2026-12-08T22:28:05.735010Z'
+  semantic:
+    traits:
+    - term: genre.action
+      source: llm_inferred
+      confidence: high
+    - term: genre.adventure
+      source: llm_inferred
+      confidence: high
+    - term: action.strong
+      source: llm_inferred
+      confidence: high
+    - term: content.violence
+      source: llm_inferred
+      confidence: high
+    - term: content.gore
+      source: llm_inferred
+      confidence: high
+    - term: tone.dark
+      source: llm_inferred
+      confidence: high
+    input_digest: sha256:4c422c849bcb32b2145846aa7dd15593041e79ded5c8bfadc7c94aee1c23bad7
+    vocabulary_digest: sha256:3a84ed82cd767ea408ae0bd3a08e264bcc82fbc4f7e7c12d4c05b4a26b50c493
+    algorithm_version: media-semantic-v1
+provenance:
+  created_at: '2026-12-08'
+  updated_at: '2026-12-08'
+viewer_signals:
+  primary:
+    viewing: &id001
+      status: watched
+    rating: &id002
+      score: 7.5
+      source: explicit
+      confidence: exact
+    reaction: &id003
+      value: liked
+      source: explicit
+      confidence: high
+    feedback: &id004
+      summary: 7,5/10, как и у другого фильма современной серии Mortal Kombat. Сюжет
+        в данном случае совершенно не важен. Понравились хорошие экшен-сцены, большое
+        количество фан-сервиса по актуальным играм и узнаваемая музыкальная тема —
+        особенно как ребёнку 90-х.
+      signals:
+      - term: action.strong
+        sentiment: positive
+        strength: 3
+        source: explicit
+        confidence: high
+      - term: entertainment.engaging
+        sentiment: positive
+        strength: 2
+        source: explicit
+        confidence: high
+    history:
+    - at: '2026-12-08T22:28:06.006567Z'
+      previous: {}
+      current:
+        viewing: *id001
+        rating: *id002
+        reaction: *id003
+        feedback: *id004
+      event_id: 6abf23ea-5f8f-47a3-bcf1-7d379215de91
+      material_evidence: true
