@@ -1,0 +1,201 @@
+schema_version: 4
+id: ted-lasso-2020
+entity_type: work
+identity:
+  format: series
+  title_original: Ted Lasso
+  title_ru: Тед Лассо
+  year: 2020
+  release_date: '2020-08-14'
+  external_ids:
+    tmdb:
+      media_type: tv
+      id: 97546
+    imdb: tt10986410
+metadata:
+  external:
+    genres:
+    - genre.drama
+    - genre.comedy
+    runtime_min: null
+    original_language: en
+    countries:
+    - US
+    production_status: ongoing
+    synopsis_short: Тренер по американскому футболу Тед Лассо неожиданно переезжает
+      в Англию, чтобы возглавить профессиональный футбольный клуб, хотя почти ничего
+      не знает о европейском футболе. Несмотря на скептицизм игроков, болельщиков
+      и руководства, он покоряет окружающих своим оптимизмом, добротой и необычным
+      подходом к работе. Постепенно Тед помогает команде стать сильнее не только на
+      поле, но и за его пределами, пока каждый из её участников проходит собственный
+      путь, сталкиваясь с трудностями, победами и важными жизненными переменами.
+    directors: []
+    writers: []
+    main_cast:
+    - name: Джейсон Судейкис
+      character: Ted Lasso
+      profile_path: /uuacnP9DOHMsmj8FhBi0cWWDgrn.jpg
+      external_ids:
+        tmdb: 58224
+    - name: Ханна Уоддингем
+      character: Rebecca Welton
+      profile_path: /eHAICyhvjiRZCgzKyJCk9hWnnjr.jpg
+      external_ids:
+        tmdb: 1278487
+    - name: Джереми Свифт
+      character: Leslie Higgins
+      profile_path: /muRh4WbyEE4S2763bv777ywpKP3.jpg
+      external_ids:
+        tmdb: 3555
+    - name: Бретт Голдстин
+      character: Roy Kent
+      profile_path: /xYdFNE7EkncE8uiPJzT3RrkqcAQ.jpg
+      external_ids:
+        tmdb: 21422
+    - name: Брендан Хант
+      character: Coach Beard
+      profile_path: /7Z8q2WUop3q5BdyaBD6YvweGWrZ.jpg
+      external_ids:
+        tmdb: 1113365
+    - name: Джуно Темпл
+      character: Keeley Jones
+      profile_path: /n20TNExAma6q9iVcWtPRxLl7pEc.jpg
+      external_ids:
+        tmdb: 36594
+    - name: Таня Рейнольдс
+      character: Alice Chilton
+      profile_path: /vvuOMMdNCizVvclhDb6ZAZa9BOR.jpg
+      external_ids:
+        tmdb: 1731959
+    - name: Рекс Хейс
+      character: Siobhan Harrigan
+      external_ids:
+        tmdb: 6406927
+    - name: Джуд Мак
+      character: Katie 'Boots' Quinn
+      profile_path: /iZbW7IkBCFkt164Hh3Oa2PBpNr8.jpg
+      external_ids:
+        tmdb: 3593833
+    - name: Эйслинг Шарки
+      character: Niamh Harrigan
+      profile_path: /5jZWUV3VyKwEzxIOsffgk8lJLrM.jpg
+      external_ids:
+        tmdb: 2458098
+    - name: Эбби Херн
+      character: Gemma Jay
+      profile_path: /duZ7DxzjMxOeFPB7VyIFuHtczAM.jpg
+      external_ids:
+        tmdb: 2692493
+    - name: Фэй Марсей
+      character: Lizzie Davis
+      profile_path: /63vFGISlg0mD1c0tAjxlMMPgWVj.jpg
+      external_ids:
+        tmdb: 1204956
+    assets:
+      poster:
+        provider: tmdb
+        path: /htV1GTyatTXJB589hjiqUQPegjd.jpg
+      backdrop:
+        provider: tmdb
+        path: /nE94ejEbzNCU48bW1oju0dqBONz.jpg
+      gallery:
+      - provider: tmdb
+        path: /4bG49jVR7NrCNQjahDUsDqvIwle.jpg
+      - provider: tmdb
+        path: /gEQkOMmnJcoh9Hh1vk7fpVYnksR.jpg
+      - provider: tmdb
+        path: /8rDij8tYynUfu2hMVXynAp2pSjY.jpg
+      - provider: tmdb
+        path: /wImNeqxKsqmJ5OBw8j3I37GNFN3.jpg
+      - provider: tmdb
+        path: /3KLmx6nLaiYe07kSwuWdpTEHJgE.jpg
+      - provider: tmdb
+        path: /ppKr7H0UyAcNY1fvQppx4e1yhMX.jpg
+      - provider: tmdb
+        path: /rzxIrPYoykAfmFelQ23L6ouKOfe.jpg
+      - provider: tmdb
+        path: /1V75DgImFylI3Abn5WaoH92nfxg.jpg
+      trailer:
+        provider: youtube
+        key: m5keZCmBdtI
+        language: ru
+    external_metrics:
+      tmdb:
+        score: 8.369
+        votes: 2919
+        observed_at: '2026-12-08'
+    provenance:
+      provider: tmdb
+      provider_id: 97546
+      fetched_at: '2026-12-08T21:30:56.939861Z'
+  semantic:
+    traits:
+    - term: genre.comedy
+      source: llm_inferred
+      confidence: high
+    - term: genre.drama
+      source: llm_inferred
+      confidence: high
+    - term: tone.light
+      source: llm_inferred
+      confidence: high
+    - term: structure.ensemble
+      source: llm_inferred
+      confidence: high
+    - term: characters.depth
+      source: llm_inferred
+      confidence: high
+    - term: dialogue.strong
+      source: llm_inferred
+      confidence: high
+    - term: humor.witty
+      source: llm_inferred
+      confidence: high
+    - term: pacing.moderate
+      source: llm_inferred
+      confidence: high
+    input_digest: sha256:e6a3b3d4e40e9bf42879463d78cf1c10e98fa03edac793d14c1e5dd0f4734f86
+    vocabulary_digest: sha256:3a84ed82cd767ea408ae0bd3a08e264bcc82fbc4f7e7c12d4c05b4a26b50c493
+    algorithm_version: media-semantic-v1
+provenance:
+  created_at: '2026-12-08'
+  updated_at: '2026-12-08'
+viewer_signals:
+  primary:
+    viewing: &id001
+      status: partial
+    rating: &id002
+      score: 8.5
+      source: explicit
+      confidence: exact
+    feedback: &id003
+      summary: Очень добрый сериал, непроизвольно вызывает улыбку и умиление. Хочется
+        смотреть из-за человечных поступков героев. Посмотрел не отрываясь два с половиной
+        сезона, остановился от перенасыщения. Ограниченный набор приёмов, вызывающих
+        эти чувства, — главное достояние сериала, а не сюжет; со временем возникает
+        привыкание и эмоциональное воздействие ослабевает.
+      signals:
+      - term: emotion.impact
+        sentiment: mixed
+        strength: 3
+        source: explicit
+        confidence: high
+      - term: entertainment.engaging
+        sentiment: mixed
+        strength: 3
+        source: explicit
+        confidence: high
+      - term: tone.light
+        sentiment: positive
+        strength: 3
+        source: explicit
+        confidence: high
+    history:
+    - at: '2026-12-08T21:30:57.264369Z'
+      previous: {}
+      current:
+        viewing: *id001
+        rating: *id002
+        feedback: *id003
+      event_id: aabddbc7-5ce2-4893-97ac-b75384697ef0
+      material_evidence: true

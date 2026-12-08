@@ -1,0 +1,23 @@
+{
+  "applied_at": "2026-12-08T21:31:00.063541+00:00",
+  "changed_entities": [
+    "ted-lasso-2020"
+  ],
+  "changed_files": [
+    "media/data/works/ted-lasso-2020.yaml",
+    "media/generated/index.jsonl",
+    "media/generated/profiles/couple.yaml",
+    "media/generated/profiles/partner.yaml",
+    "media/generated/profiles/primary.yaml",
+    ".media/operations/7dc3c68a-e038-4687-b0d7-08eac2c049e4.json"
+  ],
+  "details": {
+    "created": true,
+    "work_id": "ted-lasso-2020"
+  },
+  "idempotency_key": "aabddbc7-5ce2-4893-97ac-b75384697ef0",
+  "operation": "record_media_entry",
+  "operation_id": "7dc3c68a-e038-4687-b0d7-08eac2c049e4",
+  "request_digest": "sha256:f6ae1c5d052efd4e1fee65827a3bcde47264f62469cf1291b9f49339986adb53",
+  "status": "applied"
+}
