@@ -1,0 +1,138 @@
+schema_version: 4
+id: the-wild-robot-2024
+entity_type: work
+identity:
+  format: movie
+  title_original: The Wild Robot
+  title_ru: Дикий робот
+  year: 2024
+  release_date: '2024-09-12'
+  external_ids:
+    tmdb:
+      media_type: movie
+      id: 1184918
+    imdb: tt29623480
+metadata:
+  external:
+    genres:
+    - genre.science_fiction
+    - genre.adventure
+    runtime_min: 102
+    original_language: en
+    countries:
+    - US
+    production_status: completed
+    synopsis_short: После кораблекрушения, умный робот по имени Роз оказывается на
+      необитаемом острове. Чтобы выжить в суровых условиях, Роз налаживает связь с
+      животными острова и заботится об одиноком гусенке-сироте.
+    directors:
+    - name: Крис Сандерс
+      profile_path: /mrUm1agSL9Kj6dhV6ABVJvrwlie.jpg
+      external_ids:
+        tmdb: 66193
+    writers:
+    - name: Крис Сандерс
+      profile_path: /mrUm1agSL9Kj6dhV6ABVJvrwlie.jpg
+      external_ids:
+        tmdb: 66193
+    main_cast:
+    - name: Лупита Нионго
+      character: Roz / Rummage (voice)
+      profile_path: /y40Wu1T742kynOqtwXASc5Qgm49.jpg
+      external_ids:
+        tmdb: 1267329
+    - name: Педро Паскаль
+      character: Fink (voice)
+      profile_path: /oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg
+      external_ids:
+        tmdb: 1253360
+    - name: Кит Коннор
+      character: Brightbill (voice)
+      profile_path: /1zx8xbJd8cUmNBertjzSuajCIGx.jpg
+      external_ids:
+        tmdb: 1538851
+    - name: Билл Найи
+      character: Longneck (voice)
+      profile_path: /ixFI2YCGNGJfwlpI8iyhvVZRg8C.jpg
+      external_ids:
+        tmdb: 2440
+    - name: Стефани Сюй
+      character: Vontra (voice)
+      profile_path: /8gb3lfIHKQAGOQyeC4ynQPsCiHr.jpg
+      external_ids:
+        tmdb: 1381186
+    - name: Мэтт Берри
+      character: Paddler (voice)
+      profile_path: /1UCAuXgzQfeANlLnZFVSuq0OFhR.jpg
+      external_ids:
+        tmdb: 1488236
+    - name: Винг Реймз
+      character: Thunderbolt (voice)
+      profile_path: /tOVDvu1EQP78AwaUw6uh1wN818E.jpg
+      external_ids:
+        tmdb: 10182
+    - name: Марк Хэмилл
+      character: Thorn (voice)
+      profile_path: /zMQ93JTLW8KxusKhOlHFZhih3YQ.jpg
+      external_ids:
+        tmdb: 2
+    - name: Кэтрин О’Хара
+      character: Pinktail (voice)
+      profile_path: /gI2RyymLJ9ZrhEyJSD5EqSvFpCX.jpg
+      external_ids:
+        tmdb: 11514
+    - name: Boone Storm
+      character: Baby Brightbill (voice)
+      profile_path: /kn5JY9C0oHq09MFLB5vFpoqgop7.jpg
+      external_ids:
+        tmdb: 4967567
+    - name: Alexandra Novelle
+      character: Snowdown (voice)
+      profile_path: /bMO0vFS6HpDG7J1PTbAEJ8jRKub.jpg
+      external_ids:
+        tmdb: 3745698
+    - name: Рафаэль Алехандро
+      character: Peck (voice)
+      profile_path: /cBS5Sin0fATnHWS4ofYIYQG8suH.jpg
+      external_ids:
+        tmdb: 1368512
+    assets:
+      poster:
+        provider: tmdb
+        path: /sDTumQBxhIyYbZ9acsTtoLfb5ZG.jpg
+      backdrop:
+        provider: tmdb
+        path: /1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg
+      gallery:
+      - provider: tmdb
+        path: /mQZJoIhTEkNhCYAqcHrQqhENLdu.jpg
+      - provider: tmdb
+        path: /62zw627mH74rng9zc4tFfaR54KW.jpg
+      - provider: tmdb
+        path: /9mJ9dxCGpudxyBtlC0M9Y4pTyXN.jpg
+      - provider: tmdb
+        path: /eK8HiCLv4zo6iZ0NbjZnmD9LZkd.jpg
+      - provider: tmdb
+        path: /4zlOPT9CrtIX05bBIkYxNZsm5zN.jpg
+      - provider: tmdb
+        path: /v9acaWVVFdZT5yAU7J2QjwfhXyD.jpg
+      - provider: tmdb
+        path: /3acoxXDDXPWW0AUm0OEwzIa18sB.jpg
+      - provider: tmdb
+        path: /qx5H1qhRdGktN7uCH09wtLJRl3g.jpg
+      trailer:
+        provider: youtube
+        key: dnYMdlt1vCU
+        language: ru
+    external_metrics:
+      tmdb:
+        score: 8.305
+        votes: 6942
+        observed_at: '2026-12-08'
+    provenance:
+      provider: tmdb
+      provider_id: 1184918
+      fetched_at: '2026-12-08T22:17:06.162512Z'
+provenance:
+  created_at: '2026-12-08'
+  updated_at: '2026-12-08'
