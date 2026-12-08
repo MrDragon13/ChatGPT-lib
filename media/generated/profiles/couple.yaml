@@ -158,7 +158,7 @@ affinities:
   characters.depth:
     score: 1.0
     confidence: high
-    evidence_count: 8
+    evidence_count: 9
     evidence:
     - entity_id: chef-2014
       source_target: primary
@@ -229,6 +229,15 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: high
       weight: 0.16875
+    - entity_id: ted-lasso-2020
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.5
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.28125
   content.frightening:
     score: -1.0
     confidence: low
@@ -275,10 +284,24 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: high
       weight: 0.3375
+  dialogue.strong:
+    score: 1.0
+    confidence: low
+    evidence_count: 1
+    evidence:
+    - entity_id: ted-lasso-2020
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.5
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.28125
   emotion.impact:
-    score: -0.266304
-    confidence: medium
-    evidence_count: 2
+    score: -0.153605
+    confidence: high
+    evidence_count: 3
     evidence:
     - entity_id: chef-2014
       source_target: primary
@@ -296,10 +319,18 @@ affinities:
       source: explicit
       confidence: high
       weight: 2.7
+    - entity_id: ted-lasso-2020
+      source_target: primary
+      source_kind: feedback
+      sentiment: mixed
+      strength: 3
+      source: explicit
+      confidence: high
+      weight: 2.7
   entertainment.engaging:
-    score: 0.694915
+    score: 0.66129
     confidence: high
-    evidence_count: 25
+    evidence_count: 26
     evidence:
     - entity_id: arrival-2016
       source_target: primary
@@ -469,6 +500,14 @@ affinities:
       source: explicit
       confidence: high
       weight: 1.8
+    - entity_id: ted-lasso-2020
+      source_target: primary
+      source_kind: feedback
+      sentiment: mixed
+      strength: 3
+      source: explicit
+      confidence: high
+      weight: 2.7
     - entity_id: the-franchise-2024
       source_target: primary
       source_kind: feedback
@@ -658,7 +697,7 @@ affinities:
   genre.comedy:
     score: 1.0
     confidence: medium
-    evidence_count: 8
+    evidence_count: 9
     evidence:
     - entity_id: chef-2014
       source_target: primary
@@ -704,6 +743,15 @@ affinities:
       trait_source: external_source
       trait_confidence: exact
       weight: 0.1875
+    - entity_id: ted-lasso-2020
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.5
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.28125
     - entity_id: the-franchise-2024
       source_target: primary
       source_kind: rating_trait
@@ -748,7 +796,7 @@ affinities:
   genre.drama:
     score: 1.0
     confidence: medium
-    evidence_count: 10
+    evidence_count: 11
     evidence:
     - entity_id: chef-2014
       source_target: primary
@@ -822,6 +870,15 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: high
       weight: 0.225
+    - entity_id: ted-lasso-2020
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.5
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.28125
     - entity_id: the-grand-budapest-hotel-2014
       source_target: partner
       source_kind: rating_trait
@@ -1147,7 +1204,7 @@ affinities:
   humor.witty:
     score: 1.0
     confidence: high
-    evidence_count: 6
+    evidence_count: 7
     evidence:
     - entity_id: free-guy-2021
       source_target: primary
@@ -1167,6 +1224,15 @@ affinities:
       confidence: high
       weight: 2.7
     - entity_id: project-hail-mary-2026
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.5
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.28125
+    - entity_id: ted-lasso-2020
       source_target: primary
       source_kind: rating_trait
       rating_score: 8.5
@@ -1275,7 +1341,7 @@ affinities:
   pacing.moderate:
     score: 1.0
     confidence: low
-    evidence_count: 4
+    evidence_count: 5
     evidence:
     - entity_id: chef-2014
       source_target: primary
@@ -1304,6 +1370,15 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: high
       weight: 0.225
+    - entity_id: ted-lasso-2020
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.5
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.28125
     - entity_id: the-martian-2015
       source_target: primary
       source_kind: rating_trait
@@ -1813,7 +1888,7 @@ affinities:
   structure.ensemble:
     score: 1.0
     confidence: low
-    evidence_count: 4
+    evidence_count: 5
     evidence:
     - entity_id: inside-man-2006
       source_target: primary
@@ -1824,6 +1899,15 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: high
       weight: 0.1125
+    - entity_id: ted-lasso-2020
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.5
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.28125
     - entity_id: the-franchise-2024
       source_target: primary
       source_kind: rating_trait
@@ -1954,7 +2038,7 @@ affinities:
   tone.light:
     score: 1.0
     confidence: high
-    evidence_count: 12
+    evidence_count: 14
     evidence:
     - entity_id: chef-2014
       source_target: primary
@@ -2018,6 +2102,23 @@ affinities:
       trait_source: llm_inferred
       trait_confidence: medium
       weight: 0.35
+    - entity_id: ted-lasso-2020
+      source_target: primary
+      source_kind: feedback
+      sentiment: positive
+      strength: 3
+      source: explicit
+      confidence: high
+      weight: 2.7
+    - entity_id: ted-lasso-2020
+      source_target: primary
+      source_kind: rating_trait
+      rating_score: 8.5
+      rating_source: explicit
+      rating_confidence: exact
+      trait_source: llm_inferred
+      trait_confidence: high
+      weight: 0.28125
     - entity_id: the-franchise-2024
       source_target: primary
       source_kind: rating_trait
@@ -2449,9 +2550,9 @@ explicit_preferences: []
 rules: []
 constraints: []
 summary:
-  ratings_count: 29
+  ratings_count: 30
   reactions_count: 23
   relations_count: 0
-  viewing_count: 28
+  viewing_count: 29
 evidence:
-  entity_count: 32
+  entity_count: 33
