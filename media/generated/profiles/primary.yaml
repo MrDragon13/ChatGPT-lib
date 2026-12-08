@@ -279,10 +279,18 @@ affinities:
       confidence: high
       weight: 2.7
   entertainment.engaging:
-    score: 0.73913
+    score: 0.632653
     confidence: high
-    evidence_count: 20
+    evidence_count: 21
     evidence:
+    - entity_id: arrival-2016
+      source_target: primary
+      source_kind: feedback
+      sentiment: negative
+      strength: 3
+      source: explicit
+      confidence: high
+      weight: 2.7
     - entity_id: backrooms-2026
       source_target: primary
       source_kind: feedback
@@ -1145,9 +1153,17 @@ affinities:
       weight: 0.100406
   reaction.pacing_dragging:
     score: -1.0
-    confidence: medium
-    evidence_count: 2
+    confidence: high
+    evidence_count: 3
     evidence:
+    - entity_id: arrival-2016
+      source_target: primary
+      source_kind: feedback
+      sentiment: negative
+      strength: 2
+      source: explicit
+      confidence: high
+      weight: 1.8
     - entity_id: project-hail-mary-2026
       source_target: primary
       source_kind: feedback
@@ -1165,10 +1181,18 @@ affinities:
       confidence: high
       weight: 2.7
   story.intrigue:
-    score: 0.72788
+    score: 0.584183
     confidence: high
-    evidence_count: 19
+    evidence_count: 20
     evidence:
+    - entity_id: arrival-2016
+      source_target: primary
+      source_kind: feedback
+      sentiment: negative
+      strength: 2
+      source: explicit
+      confidence: high
+      weight: 1.8
     - entity_id: backrooms-2026
       source_target: primary
       source_kind: feedback
@@ -1332,10 +1356,18 @@ affinities:
       trait_confidence: high
       weight: 0.225
   story.logic:
-    score: -0.6
-    confidence: medium
-    evidence_count: 2
+    score: -0.75
+    confidence: high
+    evidence_count: 3
     evidence:
+    - entity_id: arrival-2016
+      source_target: primary
+      source_kind: feedback
+      sentiment: negative
+      strength: 3
+      source: explicit
+      confidence: high
+      weight: 2.7
     - entity_id: deja-vu-2006
       source_target: primary
       source_kind: feedback
@@ -1353,10 +1385,18 @@ affinities:
       confidence: high
       weight: 2.7
   story.payoff:
-    score: -0.428571
+    score: -0.6
     confidence: high
-    evidence_count: 3
+    evidence_count: 4
     evidence:
+    - entity_id: arrival-2016
+      source_target: primary
+      source_kind: feedback
+      sentiment: negative
+      strength: 3
+      source: explicit
+      confidence: high
+      weight: 2.7
     - entity_id: backrooms-2026
       source_target: primary
       source_kind: feedback
@@ -2031,10 +2071,10 @@ rules:
   confidence: exact
 constraints: []
 summary:
-  ratings_count: 24
-  reactions_count: 19
+  ratings_count: 25
+  reactions_count: 20
   relations_count: 0
-  viewing_count: 23
+  viewing_count: 24
 evidence:
   entity_count: 31
 inferred_preferences:
@@ -2297,7 +2337,7 @@ inferred_preferences:
 reanalysis:
   target: primary
   threshold: 5
-  outstanding_count: 0
+  outstanding_count: 1
   due: false
   checkpoint_valid: true
-  current_evidence_digest: sha256:66423b9f69a9d5612207176c30713754cc4f1ff5fc402f7165f1d49edc7a3127
+  current_evidence_digest: sha256:9965eaff37154241a6fdb280cfc03622de1afcf23377285d56aab3d6e1d885bf
