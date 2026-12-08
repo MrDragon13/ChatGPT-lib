@@ -1,0 +1,143 @@
+schema_version: 4
+id: palm-springs-2020
+entity_type: work
+identity:
+  format: movie
+  title_original: Palm Springs
+  title_ru: Зависнуть в Палм-Спрингс
+  year: 2020
+  release_date: '2020-07-10'
+  external_ids:
+    tmdb:
+      media_type: movie
+      id: 587792
+    imdb: tt9484998
+metadata:
+  external:
+    genres:
+    - genre.comedy
+    - genre.science_fiction
+    runtime_min: 90
+    original_language: en
+    countries:
+    - US
+    production_status: completed
+    synopsis_short: 9 ноября неподалёку от Палм-Спрингс идёт подготовка к свадьбе.
+      Найлз, парень одной из подружек невесты, не торопится облачаться в смокинг -
+      в шортах и гавайской рубашке он запрыгивает в бассейн и целый день расслабленно
+      выпивает, а вечером произносит трогательную речь для молодожёнов. Последнее
+      особенно впечатляет старшую сестру невесты Сару, и вот уже девушка оказывается
+      с Найлзом наедине под звёздным небом. Но тут события принимают неожиданный поворот,
+      и Сара вслед за своим новым приятелем заходит в загадочную пещеру, а на следующий
+      день обнаруживает, что на календаре снова 9 ноября.
+    directors:
+    - name: Max Barbakow
+      profile_path: /nJjznElTpKtQNOoGRaFtDIgcnqi.jpg
+      external_ids:
+        tmdb: 1704882
+    writers:
+    - name: Andy Siara
+      profile_path: /pPRk0OxadBiNbGCXHn2pGOhptGf.jpg
+      external_ids:
+        tmdb: 2475993
+    main_cast:
+    - name: Энди Сэмберг
+      character: Nyles
+      profile_path: /jMXU5oG3i93SH1yhkpbBGskFiJl.jpg
+      external_ids:
+        tmdb: 62861
+    - name: Кристин Милиоти
+      character: Sarah
+      profile_path: /aiOOWmej3qYSiR9cUs3lm5x5SkB.jpg
+      external_ids:
+        tmdb: 204392
+    - name: Джей Кей Симмонс
+      character: Roy
+      profile_path: /ScmKoJ9eiSUOthAt1PDNLi8Fkw.jpg
+      external_ids:
+        tmdb: 18999
+    - name: Питер Галлахер
+      character: Howard
+      profile_path: /vD6q6Ja6bAhbfqlXS4ybCtyXtdA.jpg
+      external_ids:
+        tmdb: 8212
+    - name: Мередит Хагнер
+      character: Misty
+      profile_path: /cRXnuFmhZ1FpuuixGaslHZ0B5op.jpg
+      external_ids:
+        tmdb: 449513
+    - name: Камила Мендес
+      character: Tala
+      profile_path: /pZAWRHdJtJlDcWuQHlgIwX12s02.jpg
+      external_ids:
+        tmdb: 1721740
+    - name: Тайлер Хеклин
+      character: Abe
+      profile_path: /9AAjJeq9b0GyO0LmKQ9LHb9rzw0.jpg
+      external_ids:
+        tmdb: 78198
+    - name: Крис Пан
+      character: Trevor
+      profile_path: /rd1ScdIuW0Wo4qdjIDsnXeZDr8a.jpg
+      external_ids:
+        tmdb: 145248
+    - name: Jacqueline Obradors
+      character: Pia
+      profile_path: /ehB4tbbnfOcWGtvz4aNdYUzUZhZ.jpg
+      external_ids:
+        tmdb: 49818
+    - name: Джун Скуибб
+      character: Nana Schlieffen
+      profile_path: /957mbkkXpezKmAKpf63WuYeEADJ.jpg
+      external_ids:
+        tmdb: 35515
+    - name: Тонгай Чириса
+      character: Jerry
+      profile_path: /iNUnPz0fcz2kGYZ5lhkXo042iAl.jpg
+      external_ids:
+        tmdb: 105875
+    - name: Дейл Дикки
+      character: Darla
+      profile_path: /588WXHw17JYi2rAqIVQXzgYENu3.jpg
+      external_ids:
+        tmdb: 46814
+    assets:
+      poster:
+        provider: tmdb
+        path: /z2gIGxxJ1OV64pJQ3DaOtMpy7I.jpg
+      backdrop:
+        provider: tmdb
+        path: /d7JUXVvjvVCXWs1mlpyO5ESdWdT.jpg
+      gallery:
+      - provider: tmdb
+        path: /AtKnrwzzxmeucypi8Fx9vzoJvcf.jpg
+      - provider: tmdb
+        path: /upybe5efxWc3lHgCfq6uTY7ypLF.jpg
+      - provider: tmdb
+        path: /jPJPMnaS2AFF8ZOehoxznoNl3T6.jpg
+      - provider: tmdb
+        path: /ygAIWvwmlIH3ZSks9Tcc2jRw8Kd.jpg
+      - provider: tmdb
+        path: /db5zxaOpemk1e2zxRn03FvDgyKh.jpg
+      - provider: tmdb
+        path: /itTbAatedhCdreyBT55nww8UNIE.jpg
+      - provider: tmdb
+        path: /grLr92mG1ooA9RjYYj4pXu0RKI9.jpg
+      - provider: tmdb
+        path: /eajJinOF2O6vw20aDmukFpvEUoM.jpg
+      trailer:
+        provider: youtube
+        key: CpBLtXduh_k
+        language: en
+    external_metrics:
+      tmdb:
+        score: 7.338
+        votes: 4061
+        observed_at: '2026-12-08'
+    provenance:
+      provider: tmdb
+      provider_id: 587792
+      fetched_at: '2026-12-08T22:17:45.415158Z'
+provenance:
+  created_at: '2026-12-08'
+  updated_at: '2026-12-08'
