@@ -209,3 +209,25 @@ viewer_signals:
         feedback: *id002
       event_id: 6f0a8a36-50c5-471c-8bbf-c48dfa86e5e9
       material_evidence: true
+seasons:
+- number: 2
+  viewer_signals:
+    primary:
+      viewing: &id003
+        status: watched
+      feedback: &id004
+        summary: Второй сезон посмотрел за один заход, без остановок.
+        signals:
+        - term: entertainment.engaging
+          sentiment: positive
+          strength: 3
+          source: explicit
+          confidence: high
+      history:
+      - at: '2026-12-08T21:30:19.438397Z'
+        previous: {}
+        current:
+          viewing: *id003
+          feedback: *id004
+        event_id: b9d09034-a21f-4787-8cb5-5225d4cb1603
+        material_evidence: true

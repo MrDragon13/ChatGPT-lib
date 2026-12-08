@@ -1,0 +1,22 @@
+{
+  "applied_at": "2026-12-08T21:30:21.573751+00:00",
+  "changed_entities": [
+    "silo-2023"
+  ],
+  "changed_files": [
+    "media/data/works/silo-2023.yaml",
+    "media/generated/index.jsonl",
+    "media/generated/profiles/couple.yaml",
+    "media/generated/profiles/primary.yaml",
+    ".media/operations/d463af18-9a03-4c0d-a274-2629fd2234cf.json"
+  ],
+  "details": {
+    "created": false,
+    "work_id": "silo-2023"
+  },
+  "idempotency_key": "b9d09034-a21f-4787-8cb5-5225d4cb1603",
+  "operation": "record_media_entry",
+  "operation_id": "d463af18-9a03-4c0d-a274-2629fd2234cf",
+  "request_digest": "sha256:6ce4892edb738bf499293cb1a1f8ab1863e9662fcedd43b08158a1835a48cc06",
+  "status": "applied"
+}

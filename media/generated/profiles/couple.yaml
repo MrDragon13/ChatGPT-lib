@@ -297,9 +297,9 @@ affinities:
       confidence: high
       weight: 2.7
   entertainment.engaging:
-    score: 0.678571
+    score: 0.694915
     confidence: high
-    evidence_count: 24
+    evidence_count: 25
     evidence:
     - entity_id: arrival-2016
       source_target: primary
@@ -453,6 +453,14 @@ affinities:
       source: explicit
       confidence: high
       weight: 1.8
+    - entity_id: silo-2023#season-2
+      source_target: primary
+      source_kind: feedback
+      sentiment: positive
+      strength: 3
+      source: explicit
+      confidence: high
+      weight: 2.7
     - entity_id: source-code-2011
       source_target: primary
       source_kind: feedback
@@ -2444,6 +2452,6 @@ summary:
   ratings_count: 29
   reactions_count: 23
   relations_count: 0
-  viewing_count: 27
+  viewing_count: 28
 evidence:
   entity_count: 32
