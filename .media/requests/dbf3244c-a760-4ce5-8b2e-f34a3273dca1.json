@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "operation_id": "dbf3244c-a760-4ce5-8b2e-f34a3273dca1",
+  "idempotency_key": "6abf23ea-5f8f-47a3-bcf1-7d379215de91",
+  "operation": "record_media_entry",
+  "work_ref": {
+    "tmdb_media_type": "movie",
+    "tmdb_id": 460465
+  },
+  "create_if_missing": true,
+  "creation_context": {
+    "provider_identity": {
+      "media_type": "movie",
+      "id": 460465
+    }
+  },
+  "semantic_snapshot": {
+    "traits": [
+      {
+        "term": "genre.action",
+        "source": "llm_inferred",
+        "confidence": "high"
+      },
+      {
+        "term": "genre.adventure",
+        "source": "llm_inferred",
+        "confidence": "high"
+      },
+      {
+        "term": "action.strong",
+        "source": "llm_inferred",
+        "confidence": "high"
+      },
+      {
+        "term": "content.violence",
+        "source": "llm_inferred",
+        "confidence": "high"
+      },
+      {
+        "term": "content.gore",
+        "source": "llm_inferred",
+        "confidence": "high"
+      },
+      {
+        "term": "tone.dark",
+        "source": "llm_inferred",
+        "confidence": "high"
+      }
+    ]
+  },
+  "target_updates": [
+    {
+      "target": "primary",
+      "viewing": {
+        "status": "watched"
+      },
+      "rating": {
+        "score": 7.5,
+        "source": "explicit",
+        "confidence": "exact"
+      },
+      "reaction": {
+        "value": "liked",
+        "source": "explicit",
+        "confidence": "high"
+      },
+      "feedback": {
+        "summary": "7,5/10, как и у другого фильма современной серии Mortal Kombat. Сюжет в данном случае совершенно не важен. Понравились хорошие экшен-сцены, большое количество фан-сервиса по актуальным играм и узнаваемая музыкальная тема — особенно как ребёнку 90-х.",
+        "signals": [
+          {
+            "term": "action.strong",
+            "sentiment": "positive",
+            "strength": 3,
+            "source": "explicit",
+            "confidence": "high"
+          },
+          {
+            "term": "entertainment.engaging",
+            "sentiment": "positive",
+            "strength": 2,
+            "source": "explicit",
+            "confidence": "high"
+          }
+        ]
+      }
+    }
+  ],
+  "preconditions": {
+    "expected_viewer_digests": {
+      "primary": "sha256:74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    }
+  }
+}
