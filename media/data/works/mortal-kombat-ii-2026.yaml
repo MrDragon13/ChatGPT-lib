@@ -1,0 +1,204 @@
+schema_version: 4
+id: mortal-kombat-ii-2026
+entity_type: work
+identity:
+  format: movie
+  title_original: Mortal Kombat II
+  title_ru: Мортал Комбат 2
+  year: 2026
+  release_date: '2026-05-06'
+  external_ids:
+    tmdb:
+      media_type: movie
+      id: 931285
+    imdb: tt17490712
+metadata:
+  external:
+    genres:
+    - genre.action
+    - genre.adventure
+    runtime_min: 116
+    original_language: en
+    countries:
+    - US
+    production_status: completed
+    synopsis_short: Чемпионы Земного царства вместе с Джонни Кейджем вступают в схватку
+      друг с другом, чтобы предотвратить тёмное правление Шао Кана.
+    directors:
+    - name: Саймон МакКуойд
+      profile_path: /tETDfHV9cd8DOeOoO5VITv2ki0t.jpg
+      external_ids:
+        tmdb: 1828590
+    writers:
+    - name: Джереми Слейтер
+      profile_path: /iRey6rQs0C2Dd8HAfY6IkDnzqQu.jpg
+      external_ids:
+        tmdb: 1147923
+    main_cast:
+    - name: Карл Урбан
+      character: Johnny Cage
+      profile_path: /7Y96dAfg0HcFrcLjlD5eD9N0uj4.jpg
+      external_ids:
+        tmdb: 1372
+    - name: Аделин Рудольф
+      character: Kitana
+      profile_path: /rkcZTtTTqTe8QK4UMIjHHVefdnN.jpg
+      external_ids:
+        tmdb: 2168270
+    - name: Луди Линь
+      character: Liu Kang
+      profile_path: /9Ila4K8POeuVWRO9hzyekFjvCDk.jpg
+      external_ids:
+        tmdb: 1525689
+    - name: Джессика Макнэми
+      character: Sonya Blade
+      profile_path: /xX1WxRZyJqVAx24Q3ziziGq2T8A.jpg
+      external_ids:
+        tmdb: 136347
+    - name: Мартин Форд
+      character: Shao Kahn
+      profile_path: /nt1gfbZPSywrHX1XnuZhQ0gU5BS.jpg
+      external_ids:
+        tmdb: 1510237
+    - name: Джош Лоусон
+      character: Kano
+      profile_path: /Am9vM77uZd9bGODugwmWtOfzx6E.jpg
+      external_ids:
+        tmdb: 189230
+    - name: Тати Габриэль
+      character: Jade
+      profile_path: /txZTL1HkPVxliTilbjlwR51VIt6.jpg
+      external_ids:
+        tmdb: 1859934
+    - name: Мехкад Брукс
+      character: Jax Briggs
+      profile_path: /s7Cu6Si9n5qsH64eLBVGXaf55bE.jpg
+      external_ids:
+        tmdb: 51684
+    - name: Таданобу Асано
+      character: Lord Raiden
+      profile_path: /3CBpfGRcPq1jEeYr51TiOiNbZzT.jpg
+      external_ids:
+        tmdb: 13275
+    - name: Чин Хан
+      character: Shang Tsung
+      profile_path: /3XJXmYm6r4Hvm3izOArU58fhQrT.jpg
+      external_ids:
+        tmdb: 101015
+    - name: Дэймон Херриман
+      character: Quan Chi
+      profile_path: /hzh9i0BlAEQDAhJxEgkEcBxMlJv.jpg
+      external_ids:
+        tmdb: 62752
+    - name: Джо Таслим
+      character: Bi-Han
+      profile_path: /bk2j6Oa8T02KtvpD4qOXXGJe4Vy.jpg
+      external_ids:
+        tmdb: 592496
+    assets:
+      poster:
+        provider: tmdb
+        path: /4WgJ5Dk0JhPdCdJkwHNVyJyQYdH.jpg
+      backdrop:
+        provider: tmdb
+        path: /4EAAwpylq313qrDqpCxulUrXBNF.jpg
+      gallery:
+      - provider: tmdb
+        path: /ybmfvoIPxQ9Ivy2tEhi6JxufMJL.jpg
+      - provider: tmdb
+        path: /kKffDryQNDBNvj1tllxKDrAUZ3w.jpg
+      - provider: tmdb
+        path: /sdA65q3D2NjM0zsThoOxuoq7a5V.jpg
+      - provider: tmdb
+        path: /xqk38PWupGGQoKpRxJTYvwwj6Ar.jpg
+      - provider: tmdb
+        path: /sRyFntbzywb7Z2cbwf7YfhEzziP.jpg
+      - provider: tmdb
+        path: /qjv21Iu0nHQ0crJpy6KKiW8LX1Y.jpg
+      - provider: tmdb
+        path: /j8IgGggMxHyYCwMedK3imDTR1kl.jpg
+      - provider: tmdb
+        path: /GpxSsMA0n4p8FvxCPMG7bssyxU.jpg
+      trailer:
+        provider: youtube
+        key: PimLf-HdQ20
+        language: ru
+    external_metrics:
+      tmdb:
+        score: 7.697
+        votes: 2853
+        observed_at: '2026-12-08'
+    provenance:
+      provider: tmdb
+      provider_id: 931285
+      fetched_at: '2026-12-08T22:28:43.493449Z'
+  semantic:
+    traits:
+    - term: genre.action
+      source: llm_inferred
+      confidence: high
+    - term: genre.adventure
+      source: llm_inferred
+      confidence: high
+    - term: action.strong
+      source: llm_inferred
+      confidence: high
+    - term: content.violence
+      source: llm_inferred
+      confidence: high
+    - term: content.gore
+      source: llm_inferred
+      confidence: high
+    - term: structure.ensemble
+      source: llm_inferred
+      confidence: high
+    - term: tone.dark
+      source: llm_inferred
+      confidence: high
+    - term: pacing.fast
+      source: llm_inferred
+      confidence: high
+    input_digest: sha256:509be911d48f8c313a559cfb9bfc95b8cfcc0439345e4e9ce531522f352e1961
+    vocabulary_digest: sha256:3a84ed82cd767ea408ae0bd3a08e264bcc82fbc4f7e7c12d4c05b4a26b50c493
+    algorithm_version: media-semantic-v1
+provenance:
+  created_at: '2026-12-08'
+  updated_at: '2026-12-08'
+viewer_signals:
+  primary:
+    viewing: &id001
+      status: watched
+    rating: &id002
+      score: 7.5
+      source: explicit
+      confidence: exact
+    reaction: &id003
+      value: liked
+      source: explicit
+      confidence: high
+    feedback: &id004
+      summary: 7,5/10, как и у другого фильма современной серии Mortal Kombat. Сюжет
+        в данном случае совершенно не важен. Понравились хорошие экшен-сцены, большое
+        количество фан-сервиса по актуальным играм и узнаваемая музыкальная тема —
+        особенно как ребёнку 90-х.
+      signals:
+      - term: action.strong
+        sentiment: positive
+        strength: 3
+        source: explicit
+        confidence: high
+      - term: entertainment.engaging
+        sentiment: positive
+        strength: 2
+        source: explicit
+        confidence: high
+    history:
+    - at: '2026-12-08T22:28:44.042888Z'
+      previous: {}
+      current:
+        viewing: *id001
+        rating: *id002
+        reaction: *id003
+        feedback: *id004
+      event_id: 6abf23ea-5f8f-47a3-bcf1-7d379215de92
+      material_evidence: true
