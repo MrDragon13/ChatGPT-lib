@@ -1,0 +1,17 @@
+{
+  "applied_at": "2026-12-08T22:17:50.713617+00:00",
+  "changed_entities": [
+    "palm-springs-2020"
+  ],
+  "changed_files": [
+    "media/data/works/palm-springs-2020.yaml",
+    "media/generated/index.jsonl",
+    "media/generated/profiles/couple.yaml",
+    "media/generated/profiles/partner.yaml",
+    "media/generated/profiles/primary.yaml",
+    ".media/operations/4d7e78df-3f21-43b0-bab9-6012819c3211.json"
+  ],
+  "operation": "add_work",
+  "operation_id": "4d7e78df-3f21-43b0-bab9-6012819c3211",
+  "status": "applied"
+}
