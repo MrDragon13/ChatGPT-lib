@@ -1,0 +1,22 @@
+{
+  "applied_at": "2026-12-08T18:35:19.591565+00:00",
+  "changed_entities": [
+    "arrival-2016"
+  ],
+  "changed_files": [
+    "media/data/works/arrival-2016.yaml",
+    "media/generated/index.jsonl",
+    "media/generated/profiles/couple.yaml",
+    "media/generated/profiles/primary.yaml",
+    ".media/operations/a017dc43-2b58-4cf4-8e03-11a1b76ab524.json"
+  ],
+  "details": {
+    "created": false,
+    "work_id": "arrival-2016"
+  },
+  "idempotency_key": "b7305f7c-925e-4bb3-9c52-6de3507289b7",
+  "operation": "record_media_entry",
+  "operation_id": "a017dc43-2b58-4cf4-8e03-11a1b76ab524",
+  "request_digest": "sha256:ca27d85e76b3a0ed992806fb81c9400f334298dfff89400540f42fafab0f982c",
+  "status": "applied"
+}
